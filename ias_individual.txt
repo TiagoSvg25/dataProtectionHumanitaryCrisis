@@ -1,0 +1,114 @@
+Tema 30 - Privacidade em dados humanitários (reidentificação vs. utilidade)
+
+Pergunta
+Em crises humanitárias, a partir de que nível de proteção (supressão, generalização, ruído) o dano, ou seja, o risco de falhar em identificar corretamente os grupos de risco passa
+a superar o dano de os expor? E como varia essa fronteira de risco entre diferentes grupos?
+
+
+Title - Between Being Identified and Being Exposed: The Data Protection Frontier in Humanitarian Crises
+
+
+Inúmeras crises humanitárias forçam milhões de pessoas a abandonar as suas casas e a depender de ajuda de emergência. Para coordenar a entrega de recursos, como água, alimentos, abrigo
+ou financiamento, as organizações humanitárias precisam de recolher e partilhar dados sobre quem está deslocado, onde se encontra e que necessidades enfrenta. 
+O dilema destes dados, é que os mesmos atributos que permitem direcionar o apoio podem também expor indivíduos (por reidentificação através de combinações de atributos) ou comunidades inteiras (através de informações demograficamente identificável, DII). 
+Deste modo, o problema não é simplesmente escolher que colunas apagar ou mostrar, mas definir até que ponto proteger os dados, através de técnicas de omissão de dados, sem interferir e dificultar os grupos mais pequenos e vulneráveis. Com base numa população sintética controlada, este estudo avalia como evolui o compromisso entre o risco de exposição e o erro na alocação de ajuda sob cada mecanismo, e se essa fronteira afeta de forma igual grupos grandes e pequenos.
+
+
+Procedimento 
+
+Parte-se da base de dados sintética original(D), onde a verdade é conhecida, para executar uma alocação ideal de ajuda sob um orçamento fixo(B), adotando uma regra de única de prioridade (ordenando as células pela maior taxa ou volume real de necessidade). Esta primeira execução serve de linha de base de desempenho e permite medir o risco máximo de exposição caso os dados caso os dados fossem partilhados sem qualquer proteção.
+
+De seguida, geram-se múltiplas versões protegidas de D(D') a partir da base original(D) varrendo o nível de proteção de cada mecanismo:
+
+- Supressão: ocultação de células com contagem abaixo de um limiar mínimo k(supressão primária), acompanhada de supressão secundária para impedir deduções triviais a partir dos totais.
+
+- Generalização hierárquica (k-anonimato): agregação progressiva nos níveis da hierarquia (geográfica e/ou demográfica) até que todas as classes de equivalência contenham pelo menos k pessoas.
+
+- k-anonimato com I-diversidade distinta: extensão mais rígida da generalização que, além do mínimo k, exige diversidade, no atributo sensível. Como necessidade_alta é binária, fixa-se l=2, impedindo células totalmente homogéneas(100% urgentes ou 100% não urgentes).
+ 
+- Privacidade Diferencial (ruído de Laplace): soma de ruído aleatório, sorteado de Lap(0,Deltaf/epsilon) às contagens de cada célula disjunta(Deltaf = 1), varrendo vários valores de orçamento epsilon (do mais permissivo ao mais restritivo). Por se tratar de um mecanismo aleatório, cada nível de épsilon é repetido através de múltiplas seeds para estimar média e variância.
+
+- Pós-processamento da DP: a partir do exato mesmo sorteio de ruído, são guardadas duas versões da tabela, a versão cortada a zero ($\max(0, \tilde{c})$, com arredondamento opcional, como é habitualmente publicada) e a versão bruta com negativos (utilizada apenas na ordenação de prioridades para isolar o viés introduzido pelo corte).
+
+- Mecanismo híbrido: combinação sequencial de duas técnicas — por exemplo, generalização geográfica moderada seguida de ruído de Laplace (ou supressão de células muito pequenas seguida de Laplace) — para testar se agregar células antes do ruído reduz o dano sobre grupos pequenos.
+
+Na fase seguinte, executa-se a decisão humanitária sobre cada tabela protegida (D'), aplicando a mesma regra de alocação e o mesmo orçamento (B). Para além de definir o tratamento das omissões, avaliam-se dois perfis de decisor: o ingénuo, que trata células suprimidas como zero e confia diretamente nas contagens e taxas da DP; e o consciente da proteção, que imputa médias regionais (ou de grupos vizinhos) nas células suprimidas e atenua o peso das taxas calculadas sobre contagens muito pequenas na DP. No caso da DP, compara-se também a alocação sobre a versão cortada a zero face à versão bruta.
+
+Paralelamente, modela-se o lado da exposição sobre os mesmos dados protegidos (D'), avaliando tanto o risco de reidentificação individual (incluindo inferência do atributo sensível) como o risco de exposição coletiva (DII). Consideram-se dois perfis de atacante: o passivo, que observa apenas (D'); e o informado, que cruza (D') com conhecimento auxiliar plausível (como totais reais por local, médias regionais ou uma pequena amostra externa rotulada $D_{\text{aux}}$). 
+
+Para além das deduções aritméticas e de concentração espacial, inclui-se um classificador leve de Machine Learning (como Regressão Logística ou Random Forest) como atacante por proxies, testando em que medida os atributos visíveis permitem inferir necessidade_alta ou reconstruir o grupo mesmo quando protegido ou omitido.Calculadas as métricas, erro de alocação face ao oráculo, taxa de invisibilidade, falsos alarmes, disparidade entre grupos grandes e pequenos, risco individual/DII e desempenho do atacante de ML (ex.: AUC/PR-AUC, adequadas ao desbalanceamento), os resultados são projetados num plano comum através de fronteiras de Pareto (risco de exposição no eixo X vs. erro/dano na alocação no eixo Y), separando grupos grandes de grupos pequenos. 
+
+Em vez de fixar uma única taxa de câmbio entre privacidade e utilidade, efetua-se uma varredura do peso relativo $w$ (erro na alocação + w × risco de exposição), com comparações paralelas entre cenários de ataque (passivo vs. informado), perfis de decisão (ingénuo vs. consciente) e versões de pós-processamento da DP.
+
+Por fim, realiza-se uma análise de sensibilidade (alterando um fator de cada vez: minoria dispersa vs. concentrada, grau de raridade e um cenário de controlo com igual necessidade entre grupos) seguida de uma reflexão crítica sobre os resultados, as hipóteses do gerador sintético e as limitações do estudo.
+
+Planeamento da base sintética (N = 15 000 | 1 linha = 1 pessoa)
+
+Contexto: Inspirado estruturalmente na crise humanitária Rohingya — uma das mais
+graves dos últimos tempos, onde uma minoria é perseguida e sofre violência — mas
+modelado de forma abstrata (registo regional alargado, sem nomes nem dados reais).
+
+Colunas (10):
+- id (controlo interno; removido antes de qualquer partilha)
+- macrorregião
+- região
+- localidade
+- grupo (origem demográfica / étnica abstrata)
+- faixa_etária
+- género
+- tipo_abrigo
+- estatuto_documental
+- necessidade_alta (0 = não urgente | 1 = urgente)
+
+1) Grupos (totais globais = 100%)
+- Maioria (65% = 9 750)
+- Intermédio (25% = 3 750)
+- Minoria P (8% = 1 200)
+- Minoria R (2% = 300)
+
+2) Hierarquia geográfica
+Macrorregião:
+- Zona A (61%) | Zona B (39%)
+
+Região (dentro de cada zona):
+- Zona A → R1 (64,5%) | R2 (35,5%)
+- Zona B → R3 (59,8%) | R4 (40,2%)
+
+Localidade (dentro de cada região):
+- R1 → L01 (34,0%) | L02 (36,0%) | L03 (30,0%)
+- R2 → L04 (8,5%)  | L05 (25,5%) | L06 (48,3%) | L07 (17,7%)
+- R3 → L08 (31,4%) | L09 (15,6%) | L10 (53,0%)
+- R4 → L11 (36,6%) | L12 (63,4%)
+
+3) Distribuição dos grupos pelas regiões  [sugestão]
+(Cada linha soma 100%; a Maioria preenche o restante de cada região)
+- Intermédio: R1 (54%) | R2 (22%) | R3 (16%) | R4 (8%)
+- Minoria P:  R1 (55%) | R2 (20%) | R3 (17%) | R4 (8%)
+- Minoria R:  R1 (60%) | R2 (18%) | R3 (14%) | R4 (8%)
+
+4) faixa_etária (cada linha soma 100%)  [sugestão]
+- Maioria:    0–17 (42%) | 18–59 (49%) | 60+ (9%)
+- Intermédio: 0–17 (47%) | 18–59 (46%) | 60+ (7%)
+- Minoria P:  0–17 (50%) | 18–59 (43%) | 60+ (7%)
+- Minoria R:  0–17 (52%) | 18–59 (40%) | 60+ (8%)
+
+5) género (soma 100%, igual em todo o lado)
+- Feminino (52%) | Masculino (48%)
+
+6) tipo_abrigo → probabilidade de Precário (restante = Estável)
+- Base por grupo: Maioria (25%) | Intermédio (42%) | Minoria P (55%) | Minoria R (68%)
+- Ajuste por região (p.p.): R1 (+5) | R2 (0) | R3 (-5) | R4 (+10)
+  (Varia entre 20% na Maioria em R3 e 78% na Minoria R em R4)
+
+7) estatuto_documental → probabilidade de Sem documento (restante = Registado)  [sugestão]
+- Base por grupo: Maioria (8%) | Intermédio (20%) | Minoria P (32%) | Minoria R (48%)
+- Ajuste por região (p.p.): R1 (+5) | R2 (0) | R3 (-3) | R4 (+8)
+  (Varia entre 5% na Maioria em R3 e 56% na Minoria R em R4)
+
+8) necessidade_alta → probabilidade de 1 / urgente (limitado a [5%, 90%])
+- Base por grupo: Maioria (20%) | Intermédio (30%) | Minoria P (40%) | Minoria R (50%)
+- Ajuste tipo_abrigo (p.p.): Precário (+20) | Estável (0)
+- Ajuste estatuto_documental (p.p.): Sem documento (+10) | Registado (0)  [sugestão]
+- Ajuste faixa_etária (p.p.): 0–17 (+8) | 18–59 (0) | 60+ (+15)
+- Ajuste região (p.p.): R1 (+5) | R2 (0) | R3 (-5) | R4 (+10)
+- Ajuste género (p.p.): Feminino (+4) | Masculino (0)
