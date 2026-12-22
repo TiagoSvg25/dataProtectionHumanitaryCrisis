@@ -1,6 +1,7 @@
-def main():
-    print("Hello World")
+import databaseGenerator
 
+def main():
+    databaseGenerator.generateDatabase()
 
 
 
