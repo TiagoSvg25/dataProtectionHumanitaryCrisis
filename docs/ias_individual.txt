@@ -96,19 +96,19 @@ Localidade (dentro de cada região):
 - Feminino (52%) | Masculino (48%)
 
 6) tipo_abrigo → probabilidade de Precário (restante = Estável)
-- Base por grupo: Maioria (25%) | Intermédio (42%) | Minoria P (55%) | Minoria R (68%)
-- Ajuste por região (p.p.): R1 (+5) | R2 (0) | R3 (-5) | R4 (+10)
-  (Varia entre 20% na Maioria em R3 e 78% na Minoria R em R4)
+- Base por grupo: Maioria (25%) | Intermédio (40%) | Minoria P (57%) | Minoria R (67%)
+- Ajuste por região (p.p.): R1 (-5) | R2 (-2) | R3 (+10) | R4 (+5)
+(Varia entre 20% na Maioria em R1 e 77% na Minoria R em R3)
 
 7) estatuto_documental → probabilidade de Sem documento (restante = Registado)  [sugestão]
 - Base por grupo: Maioria (8%) | Intermédio (20%) | Minoria P (32%) | Minoria R (48%)
-- Ajuste por região (p.p.): R1 (+5) | R2 (0) | R3 (-3) | R4 (+8)
-  (Varia entre 5% na Maioria em R3 e 56% na Minoria R em R4)
+- Ajuste por região (p.p.): R1 (-3) | R2 (0) | R3 (+7) | R4 (+3)
+(Varia entre 5% na Maioria em R1 e 55% na Minoria R em R3)
 
 8) necessidade_alta → probabilidade de 1 / urgente (limitado a [5%, 90%])
-- Base por grupo: Maioria (20%) | Intermédio (30%) | Minoria P (40%) | Minoria R (50%)
+- Base por grupo: Maioria (15%) | Intermédio (28%) | Minoria P (45%) | Minoria R (64%)
 - Ajuste tipo_abrigo (p.p.): Precário (+20) | Estável (0)
 - Ajuste estatuto_documental (p.p.): Sem documento (+10) | Registado (0)  [sugestão]
 - Ajuste faixa_etária (p.p.): 0–17 (+8) | 18–59 (0) | 60+ (+15)
-- Ajuste região (p.p.): R1 (+5) | R2 (0) | R3 (-5) | R4 (+10)
+- Ajuste região (p.p.): R1 (-5) | R2 (-1) | R3 (+10) | R4 (+5)
 - Ajuste género (p.p.): Feminino (+4) | Masculino (0)
