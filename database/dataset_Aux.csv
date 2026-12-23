@@ -1,0 +1,3501 @@
+id,macroregion,region,municipality,group,age_group,gender,shelter,document_status,necessity_high
+1,A,R1,M2,Intermediary,Child,M,Stable,Registered,1
+2,B,R4,M11,Minority P,Child,F,Precarious,Registered,0
+3,B,R3,M10,Majority,Child,F,Stable,Registered,0
+4,B,R4,M11,Intermediary,Adult,F,Precarious,Registered,1
+5,B,R4,M12,Majority,Child,M,Stable,Registered,0
+6,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+7,B,R3,M9,Intermediary,Child,M,Precarious,Registered,1
+8,A,R1,M1,Majority,Child,M,Stable,Registered,0
+9,B,R4,M12,Majority,Adult,M,Precarious,Unregistered,1
+10,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+11,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+12,B,R3,M10,Minority P,Child,F,Precarious,Registered,1
+13,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+14,A,R1,M3,Majority,Adult,M,Precarious,Registered,0
+15,B,R3,M10,Majority,Child,M,Stable,Registered,1
+16,B,R3,M9,Majority,Adult,M,Stable,Registered,0
+17,A,R2,M6,Majority,Child,M,Stable,Registered,1
+18,A,R2,M7,Majority,Elder,M,Stable,Registered,0
+19,A,R1,M1,Intermediary,Child,M,Stable,Unregistered,0
+20,B,R4,M12,Majority,Elder,F,Stable,Unregistered,0
+21,B,R4,M12,Majority,Adult,M,Stable,Unregistered,0
+22,A,R1,M1,Majority,Child,F,Precarious,Registered,0
+23,A,R1,M2,Intermediary,Child,M,Precarious,Unregistered,0
+24,B,R3,M8,Majority,Elder,F,Precarious,Registered,0
+25,A,R1,M3,Majority,Child,M,Stable,Registered,0
+26,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+27,B,R3,M9,Intermediary,Adult,F,Precarious,Registered,0
+28,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+29,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+30,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+31,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,1
+32,B,R3,M8,Majority,Child,M,Precarious,Registered,1
+33,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+34,B,R3,M10,Minority P,Child,F,Stable,Registered,0
+35,A,R2,M4,Majority,Adult,M,Stable,Registered,0
+36,B,R4,M11,Majority,Child,M,Stable,Registered,1
+37,B,R4,M11,Minority P,Adult,F,Precarious,Registered,1
+38,B,R3,M8,Majority,Child,F,Precarious,Registered,1
+39,A,R1,M1,Majority,Child,M,Stable,Registered,0
+40,B,R4,M12,Majority,Child,F,Stable,Registered,0
+41,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+42,A,R2,M6,Majority,Elder,F,Stable,Registered,0
+43,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+44,B,R4,M11,Majority,Adult,M,Stable,Registered,1
+45,B,R3,M10,Intermediary,Child,M,Precarious,Registered,0
+46,A,R2,M6,Majority,Adult,F,Stable,Unregistered,0
+47,B,R3,M9,Minority P,Child,M,Precarious,Unregistered,1
+48,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+49,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+50,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+51,B,R4,M11,Intermediary,Child,F,Stable,Registered,1
+52,A,R2,M4,Majority,Child,F,Precarious,Registered,0
+53,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,0
+54,A,R1,M2,Majority,Child,M,Precarious,Registered,1
+55,B,R3,M10,Majority,Elder,F,Precarious,Registered,1
+56,B,R3,M10,Majority,Adult,M,Precarious,Registered,1
+57,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+58,B,R3,M10,Majority,Elder,M,Precarious,Registered,0
+59,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+60,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+61,A,R2,M6,Majority,Child,F,Stable,Registered,0
+62,A,R2,M7,Majority,Child,F,Stable,Registered,1
+63,A,R1,M2,Majority,Child,M,Stable,Unregistered,1
+64,B,R4,M11,Majority,Elder,M,Stable,Registered,0
+65,B,R4,M12,Majority,Child,M,Stable,Registered,1
+66,A,R2,M4,Majority,Child,M,Stable,Registered,0
+67,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+68,B,R4,M12,Intermediary,Elder,M,Stable,Unregistered,0
+69,A,R2,M7,Majority,Child,M,Stable,Registered,1
+70,A,R2,M7,Majority,Child,M,Precarious,Registered,1
+71,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+72,B,R4,M12,Majority,Elder,F,Stable,Registered,1
+73,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+74,A,R1,M2,Majority,Child,F,Stable,Registered,1
+75,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+76,B,R3,M10,Majority,Elder,F,Stable,Registered,0
+77,A,R1,M3,Majority,Elder,F,Stable,Unregistered,0
+78,A,R2,M6,Majority,Child,F,Precarious,Unregistered,1
+79,A,R2,M4,Intermediary,Child,F,Stable,Registered,1
+80,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+81,A,R2,M6,Majority,Elder,M,Stable,Registered,0
+82,A,R2,M6,Majority,Child,M,Stable,Unregistered,0
+83,B,R3,M8,Majority,Child,F,Precarious,Registered,1
+84,A,R2,M5,Majority,Child,M,Stable,Registered,0
+85,A,R1,M3,Majority,Elder,M,Stable,Registered,1
+86,B,R3,M8,Intermediary,Child,F,Stable,Registered,1
+87,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+88,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+89,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+90,B,R3,M9,Majority,Child,F,Precarious,Registered,1
+91,B,R3,M8,Majority,Adult,F,Precarious,Unregistered,1
+92,A,R2,M7,Majority,Child,M,Stable,Registered,0
+93,A,R1,M2,Intermediary,Adult,M,Precarious,Unregistered,0
+94,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+95,A,R2,M6,Intermediary,Child,M,Stable,Registered,0
+96,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,1
+97,B,R4,M12,Minority P,Child,M,Precarious,Registered,0
+98,A,R1,M3,Majority,Adult,F,Precarious,Registered,1
+99,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+100,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+101,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+102,A,R1,M1,Majority,Child,F,Stable,Registered,0
+103,A,R1,M2,Majority,Child,F,Precarious,Registered,0
+104,A,R1,M1,Intermediary,Adult,F,Precarious,Registered,0
+105,A,R1,M3,Majority,Child,M,Stable,Registered,1
+106,A,R2,M5,Majority,Child,M,Stable,Registered,0
+107,B,R3,M10,Majority,Child,M,Stable,Registered,0
+108,A,R1,M2,Majority,Child,F,Stable,Registered,0
+109,B,R4,M12,Majority,Child,M,Stable,Registered,0
+110,B,R4,M11,Intermediary,Child,M,Stable,Registered,1
+111,A,R2,M5,Majority,Child,F,Stable,Registered,1
+112,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+113,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+114,A,R1,M1,Majority,Child,F,Stable,Registered,0
+115,A,R1,M3,Majority,Child,F,Stable,Registered,0
+116,A,R1,M1,Majority,Child,M,Stable,Registered,0
+117,B,R3,M8,Intermediary,Adult,M,Precarious,Registered,1
+118,B,R3,M10,Minority P,Adult,M,Precarious,Unregistered,1
+119,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+120,B,R3,M8,Majority,Adult,F,Precarious,Registered,1
+121,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+122,A,R1,M2,Intermediary,Child,M,Stable,Registered,1
+123,B,R4,M12,Majority,Adult,M,Precarious,Registered,1
+124,A,R2,M5,Majority,Adult,M,Stable,Registered,1
+125,B,R4,M12,Intermediary,Adult,F,Stable,Unregistered,0
+126,A,R1,M3,Majority,Adult,F,Precarious,Unregistered,1
+127,A,R1,M3,Majority,Child,F,Precarious,Registered,0
+128,B,R4,M12,Majority,Child,M,Stable,Registered,0
+129,A,R1,M2,Intermediary,Adult,F,Stable,Registered,1
+130,B,R3,M10,Majority,Elder,F,Stable,Registered,1
+131,B,R4,M12,Intermediary,Adult,M,Stable,Registered,0
+132,A,R2,M4,Majority,Adult,M,Stable,Unregistered,0
+133,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+134,B,R3,M8,Majority,Adult,M,Precarious,Registered,0
+135,A,R1,M1,Majority,Child,M,Stable,Unregistered,0
+136,A,R1,M2,Majority,Child,M,Stable,Registered,0
+137,B,R3,M10,Minority P,Adult,F,Stable,Registered,1
+138,A,R2,M6,Intermediary,Adult,F,Stable,Registered,1
+139,B,R4,M12,Majority,Child,F,Precarious,Registered,0
+140,A,R2,M5,Majority,Child,F,Stable,Registered,0
+141,A,R1,M3,Majority,Child,F,Stable,Registered,0
+142,A,R1,M1,Majority,Child,M,Stable,Registered,0
+143,B,R3,M10,Majority,Adult,F,Stable,Unregistered,1
+144,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+145,B,R4,M12,Majority,Child,F,Stable,Unregistered,0
+146,A,R1,M2,Majority,Child,F,Stable,Registered,0
+147,B,R3,M8,Minority P,Adult,F,Stable,Registered,1
+148,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+149,A,R1,M3,Majority,Child,F,Stable,Registered,0
+150,B,R4,M12,Minority R,Adult,M,Precarious,Registered,1
+151,A,R2,M6,Majority,Elder,F,Stable,Registered,0
+152,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+153,A,R1,M2,Intermediary,Adult,F,Precarious,Unregistered,1
+154,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+155,B,R3,M8,Majority,Elder,F,Stable,Unregistered,0
+156,B,R4,M12,Intermediary,Adult,F,Precarious,Registered,1
+157,A,R2,M6,Majority,Child,F,Precarious,Registered,1
+158,B,R3,M10,Majority,Child,M,Stable,Registered,0
+159,B,R3,M10,Minority R,Child,M,Stable,Registered,0
+160,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+161,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+162,A,R2,M6,Majority,Child,M,Stable,Registered,1
+163,B,R3,M10,Intermediary,Adult,M,Stable,Unregistered,0
+164,A,R1,M2,Majority,Child,F,Stable,Registered,0
+165,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+166,A,R2,M6,Intermediary,Child,M,Precarious,Registered,1
+167,A,R1,M2,Majority,Elder,M,Stable,Registered,1
+168,A,R2,M6,Majority,Child,F,Stable,Registered,1
+169,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+170,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+171,A,R1,M2,Intermediary,Elder,M,Stable,Registered,0
+172,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,1
+173,B,R3,M8,Majority,Adult,M,Stable,Registered,0
+174,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+175,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+176,A,R2,M7,Majority,Elder,F,Stable,Registered,0
+177,B,R3,M9,Intermediary,Child,F,Precarious,Registered,0
+178,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+179,A,R1,M1,Majority,Elder,F,Stable,Registered,1
+180,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+181,B,R3,M8,Majority,Elder,F,Stable,Registered,0
+182,B,R4,M12,Majority,Child,F,Stable,Registered,0
+183,A,R1,M2,Majority,Child,F,Stable,Registered,0
+184,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+185,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+186,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+187,A,R1,M1,Intermediary,Child,F,Stable,Registered,1
+188,B,R4,M12,Majority,Child,M,Stable,Registered,1
+189,B,R3,M8,Majority,Child,F,Precarious,Registered,1
+190,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+191,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+192,B,R4,M12,Minority P,Adult,F,Stable,Registered,0
+193,B,R3,M10,Minority P,Adult,M,Precarious,Registered,1
+194,B,R4,M11,Majority,Adult,M,Precarious,Registered,1
+195,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+196,A,R1,M2,Intermediary,Child,F,Precarious,Registered,0
+197,B,R3,M9,Majority,Adult,M,Stable,Registered,0
+198,B,R3,M8,Minority P,Adult,F,Stable,Registered,0
+199,A,R2,M5,Intermediary,Adult,M,Stable,Registered,0
+200,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+201,B,R3,M8,Majority,Elder,F,Stable,Registered,0
+202,B,R3,M10,Minority P,Adult,M,Stable,Unregistered,1
+203,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+204,A,R2,M5,Majority,Child,M,Stable,Registered,0
+205,A,R2,M5,Majority,Child,F,Stable,Registered,0
+206,A,R1,M3,Majority,Adult,M,Precarious,Registered,0
+207,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+208,B,R3,M10,Majority,Elder,M,Precarious,Registered,1
+209,A,R1,M3,Majority,Child,F,Precarious,Registered,0
+210,B,R4,M12,Majority,Adult,M,Stable,Registered,1
+211,A,R2,M5,Majority,Child,F,Stable,Registered,1
+212,A,R2,M5,Minority P,Child,M,Precarious,Unregistered,1
+213,A,R2,M6,Majority,Child,F,Stable,Registered,0
+214,A,R2,M5,Majority,Child,F,Stable,Registered,0
+215,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+216,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+217,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+218,B,R3,M9,Majority,Child,M,Stable,Registered,0
+219,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+220,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+221,B,R4,M12,Majority,Adult,F,Precarious,Unregistered,0
+222,A,R1,M3,Majority,Child,F,Stable,Registered,0
+223,B,R3,M9,Majority,Adult,F,Stable,Registered,0
+224,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+225,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+226,B,R4,M12,Majority,Child,M,Stable,Registered,1
+227,A,R1,M1,Majority,Child,F,Stable,Registered,0
+228,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+229,B,R4,M11,Majority,Child,F,Stable,Unregistered,1
+230,A,R1,M2,Majority,Adult,M,Precarious,Unregistered,1
+231,A,R1,M3,Majority,Child,F,Precarious,Registered,1
+232,B,R4,M11,Majority,Child,M,Stable,Registered,0
+233,B,R3,M8,Intermediary,Adult,M,Precarious,Registered,0
+234,A,R2,M6,Intermediary,Child,M,Stable,Unregistered,0
+235,A,R2,M6,Majority,Child,M,Stable,Registered,1
+236,B,R4,M11,Majority,Adult,F,Precarious,Registered,1
+237,B,R3,M8,Minority P,Elder,M,Precarious,Registered,1
+238,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+239,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+240,A,R1,M2,Majority,Child,F,Stable,Registered,0
+241,B,R3,M9,Majority,Adult,M,Precarious,Registered,0
+242,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+243,B,R3,M8,Majority,Child,M,Stable,Registered,0
+244,A,R1,M2,Majority,Child,M,Stable,Registered,0
+245,A,R1,M2,Majority,Child,F,Stable,Registered,0
+246,B,R3,M10,Intermediary,Child,F,Precarious,Unregistered,1
+247,A,R2,M7,Majority,Child,M,Stable,Registered,1
+248,A,R1,M1,Intermediary,Child,M,Stable,Registered,1
+249,A,R1,M2,Intermediary,Elder,M,Precarious,Registered,1
+250,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+251,B,R3,M10,Minority P,Child,M,Precarious,Registered,1
+252,A,R1,M3,Intermediary,Adult,F,Stable,Registered,0
+253,A,R2,M5,Intermediary,Child,F,Stable,Registered,1
+254,B,R3,M10,Majority,Child,F,Stable,Registered,1
+255,B,R3,M10,Intermediary,Child,M,Stable,Registered,1
+256,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+257,A,R1,M1,Majority,Child,M,Stable,Registered,0
+258,A,R2,M7,Intermediary,Child,F,Stable,Registered,1
+259,B,R3,M8,Majority,Adult,M,Stable,Registered,0
+260,B,R4,M12,Majority,Child,F,Stable,Registered,0
+261,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+262,B,R3,M8,Minority P,Child,M,Precarious,Unregistered,1
+263,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,1
+264,B,R4,M11,Majority,Child,M,Stable,Registered,0
+265,A,R1,M1,Majority,Child,F,Stable,Registered,0
+266,A,R1,M1,Majority,Child,M,Stable,Registered,0
+267,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+268,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+269,B,R3,M10,Majority,Child,F,Stable,Registered,0
+270,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+271,A,R1,M2,Intermediary,Elder,F,Stable,Registered,0
+272,B,R3,M10,Majority,Child,F,Stable,Registered,0
+273,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+274,A,R1,M2,Minority R,Adult,F,Precarious,Registered,0
+275,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+276,A,R1,M3,Intermediary,Child,M,Precarious,Registered,1
+277,A,R1,M1,Majority,Child,M,Stable,Registered,0
+278,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+279,A,R1,M1,Majority,Child,M,Stable,Registered,0
+280,A,R2,M6,Majority,Child,M,Stable,Registered,0
+281,A,R1,M2,Intermediary,Elder,F,Stable,Registered,1
+282,B,R3,M8,Intermediary,Child,F,Precarious,Unregistered,1
+283,A,R1,M1,Majority,Adult,F,Stable,Unregistered,1
+284,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+285,A,R1,M1,Majority,Adult,M,Precarious,Registered,1
+286,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+287,B,R3,M9,Intermediary,Child,M,Precarious,Unregistered,1
+288,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+289,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+290,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+291,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+292,B,R3,M10,Minority P,Child,M,Precarious,Registered,0
+293,B,R3,M8,Majority,Child,F,Stable,Registered,0
+294,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+295,A,R1,M2,Majority,Child,M,Stable,Registered,1
+296,A,R1,M3,Majority,Adult,F,Precarious,Registered,1
+297,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+298,A,R2,M6,Majority,Child,F,Stable,Registered,1
+299,A,R2,M6,Majority,Child,F,Stable,Registered,0
+300,B,R3,M10,Minority R,Child,M,Precarious,Unregistered,1
+301,A,R1,M2,Intermediary,Elder,F,Stable,Unregistered,0
+302,B,R3,M9,Minority R,Child,M,Precarious,Unregistered,1
+303,B,R3,M10,Intermediary,Child,F,Stable,Registered,0
+304,A,R2,M5,Majority,Child,M,Stable,Registered,1
+305,B,R3,M8,Intermediary,Child,M,Stable,Registered,0
+306,B,R3,M10,Minority P,Child,M,Stable,Registered,0
+307,B,R3,M10,Minority P,Elder,F,Stable,Registered,1
+308,A,R2,M7,Majority,Adult,F,Stable,Registered,0
+309,B,R4,M12,Minority R,Child,M,Precarious,Unregistered,1
+310,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+311,A,R2,M7,Intermediary,Child,F,Stable,Registered,1
+312,B,R3,M10,Majority,Adult,F,Precarious,Unregistered,1
+313,A,R2,M7,Intermediary,Adult,F,Stable,Registered,1
+314,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+315,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+316,A,R2,M6,Majority,Child,M,Stable,Registered,1
+317,A,R2,M4,Majority,Adult,M,Stable,Registered,0
+318,A,R1,M2,Majority,Child,F,Precarious,Registered,0
+319,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+320,A,R1,M1,Majority,Adult,F,Precarious,Registered,1
+321,A,R2,M6,Majority,Child,F,Stable,Registered,1
+322,B,R4,M12,Majority,Elder,F,Precarious,Registered,1
+323,A,R2,M5,Majority,Adult,M,Precarious,Registered,1
+324,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+325,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,1
+326,B,R4,M12,Majority,Child,F,Precarious,Registered,1
+327,A,R1,M2,Majority,Child,F,Stable,Registered,1
+328,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+329,B,R3,M10,Minority P,Child,M,Precarious,Registered,1
+330,A,R1,M3,Intermediary,Elder,F,Stable,Registered,1
+331,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+332,B,R3,M8,Minority P,Adult,F,Precarious,Registered,0
+333,A,R1,M1,Intermediary,Adult,F,Stable,Registered,1
+334,A,R2,M5,Majority,Elder,M,Precarious,Registered,1
+335,A,R1,M2,Majority,Child,M,Stable,Registered,0
+336,A,R2,M7,Majority,Adult,M,Precarious,Registered,0
+337,A,R1,M2,Intermediary,Child,F,Stable,Unregistered,1
+338,B,R3,M10,Intermediary,Adult,M,Stable,Registered,1
+339,B,R4,M12,Majority,Child,F,Stable,Registered,1
+340,B,R3,M10,Intermediary,Child,M,Stable,Unregistered,0
+341,B,R3,M10,Majority,Child,F,Precarious,Registered,0
+342,A,R1,M3,Majority,Child,F,Stable,Registered,0
+343,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+344,A,R2,M6,Majority,Child,F,Precarious,Registered,1
+345,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+346,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+347,A,R2,M6,Majority,Adult,M,Precarious,Unregistered,0
+348,A,R1,M2,Minority P,Child,F,Precarious,Registered,0
+349,B,R4,M11,Majority,Elder,F,Stable,Registered,1
+350,B,R3,M9,Majority,Child,M,Stable,Registered,0
+351,B,R3,M9,Minority P,Adult,M,Precarious,Unregistered,1
+352,B,R3,M8,Intermediary,Child,M,Stable,Registered,1
+353,A,R1,M2,Majority,Child,M,Stable,Registered,0
+354,A,R1,M3,Majority,Elder,M,Stable,Registered,0
+355,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+356,B,R4,M12,Intermediary,Child,M,Stable,Registered,0
+357,B,R3,M10,Minority P,Adult,M,Precarious,Registered,1
+358,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+359,B,R3,M9,Minority R,Child,F,Stable,Registered,0
+360,B,R3,M10,Minority P,Child,M,Precarious,Registered,1
+361,A,R1,M1,Intermediary,Child,F,Precarious,Unregistered,0
+362,A,R1,M3,Majority,Child,M,Stable,Unregistered,0
+363,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+364,A,R1,M1,Majority,Child,F,Stable,Registered,0
+365,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+366,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+367,A,R1,M1,Intermediary,Child,M,Stable,Unregistered,0
+368,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,0
+369,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+370,B,R4,M11,Intermediary,Adult,M,Precarious,Registered,0
+371,B,R4,M12,Majority,Child,F,Stable,Registered,1
+372,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+373,B,R4,M12,Majority,Elder,F,Precarious,Unregistered,1
+374,A,R1,M2,Majority,Child,M,Stable,Registered,1
+375,A,R1,M3,Majority,Child,M,Precarious,Registered,1
+376,A,R1,M2,Majority,Child,F,Precarious,Registered,0
+377,B,R4,M12,Majority,Child,M,Stable,Registered,0
+378,A,R1,M2,Majority,Child,F,Stable,Registered,0
+379,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+380,B,R3,M8,Majority,Elder,M,Stable,Unregistered,1
+381,B,R4,M12,Majority,Child,M,Stable,Registered,0
+382,A,R2,M4,Majority,Adult,F,Precarious,Registered,0
+383,B,R3,M9,Intermediary,Child,M,Stable,Registered,0
+384,A,R1,M1,Intermediary,Elder,F,Precarious,Unregistered,1
+385,B,R3,M8,Majority,Adult,F,Precarious,Registered,0
+386,A,R1,M3,Majority,Child,F,Stable,Registered,0
+387,A,R2,M4,Intermediary,Child,M,Precarious,Registered,1
+388,A,R2,M7,Intermediary,Child,M,Precarious,Registered,0
+389,A,R1,M3,Majority,Child,M,Stable,Registered,0
+390,B,R3,M9,Majority,Child,F,Precarious,Registered,0
+391,A,R2,M5,Majority,Child,M,Stable,Unregistered,1
+392,B,R3,M8,Minority P,Child,M,Precarious,Registered,0
+393,B,R4,M12,Majority,Child,M,Stable,Registered,0
+394,B,R4,M12,Majority,Child,M,Stable,Unregistered,0
+395,B,R4,M11,Majority,Child,F,Precarious,Registered,0
+396,A,R1,M1,Majority,Child,F,Stable,Registered,0
+397,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+398,A,R2,M5,Minority P,Child,M,Precarious,Registered,0
+399,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+400,B,R4,M12,Majority,Child,M,Precarious,Unregistered,1
+401,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+402,B,R4,M12,Majority,Adult,M,Stable,Registered,1
+403,A,R2,M6,Minority P,Adult,M,Precarious,Registered,1
+404,A,R2,M6,Intermediary,Child,F,Stable,Registered,1
+405,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+406,B,R3,M10,Intermediary,Adult,F,Precarious,Registered,1
+407,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+408,A,R1,M3,Majority,Adult,F,Stable,Unregistered,0
+409,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+410,B,R3,M10,Minority P,Child,F,Stable,Registered,1
+411,A,R2,M6,Majority,Child,F,Stable,Registered,1
+412,A,R2,M6,Majority,Child,M,Precarious,Registered,0
+413,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+414,B,R4,M12,Majority,Child,F,Stable,Registered,0
+415,A,R1,M3,Intermediary,Adult,F,Stable,Unregistered,0
+416,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+417,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+418,A,R2,M6,Intermediary,Child,M,Stable,Unregistered,0
+419,B,R3,M10,Minority R,Elder,F,Precarious,Registered,1
+420,B,R4,M11,Intermediary,Child,M,Precarious,Registered,1
+421,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+422,B,R3,M10,Majority,Child,M,Precarious,Registered,0
+423,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+424,A,R1,M3,Intermediary,Elder,M,Precarious,Registered,1
+425,B,R3,M8,Majority,Elder,M,Precarious,Registered,1
+426,B,R4,M11,Majority,Child,F,Precarious,Registered,0
+427,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+428,B,R3,M8,Majority,Adult,M,Stable,Registered,0
+429,B,R3,M10,Intermediary,Child,F,Stable,Registered,0
+430,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+431,B,R3,M8,Minority P,Child,M,Precarious,Registered,1
+432,B,R4,M12,Majority,Adult,F,Precarious,Unregistered,1
+433,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+434,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+435,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+436,B,R4,M11,Majority,Child,M,Stable,Registered,1
+437,B,R3,M8,Majority,Adult,M,Stable,Registered,0
+438,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+439,A,R1,M3,Intermediary,Elder,M,Precarious,Registered,0
+440,A,R1,M1,Intermediary,Child,F,Precarious,Registered,0
+441,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+442,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+443,A,R1,M1,Majority,Child,F,Stable,Registered,0
+444,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+445,A,R1,M3,Majority,Child,M,Stable,Registered,0
+446,A,R1,M3,Majority,Child,M,Precarious,Registered,1
+447,A,R2,M5,Majority,Adult,F,Precarious,Registered,1
+448,B,R3,M9,Majority,Child,M,Precarious,Unregistered,0
+449,B,R3,M9,Majority,Child,M,Stable,Registered,0
+450,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+451,B,R3,M9,Intermediary,Adult,M,Precarious,Registered,0
+452,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+453,B,R3,M10,Minority R,Child,M,Precarious,Registered,1
+454,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+455,A,R1,M1,Majority,Adult,F,Precarious,Registered,1
+456,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+457,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+458,A,R2,M5,Intermediary,Adult,M,Precarious,Registered,1
+459,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+460,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+461,A,R1,M3,Intermediary,Child,M,Precarious,Registered,0
+462,B,R3,M9,Majority,Adult,M,Stable,Registered,0
+463,A,R2,M7,Intermediary,Adult,M,Stable,Unregistered,0
+464,A,R2,M7,Majority,Child,F,Precarious,Registered,1
+465,B,R3,M8,Majority,Adult,M,Stable,Unregistered,0
+466,B,R4,M12,Majority,Adult,M,Precarious,Registered,1
+467,B,R3,M10,Majority,Adult,F,Precarious,Registered,0
+468,A,R2,M5,Intermediary,Child,F,Stable,Unregistered,1
+469,B,R3,M10,Intermediary,Child,F,Stable,Registered,1
+470,A,R2,M5,Majority,Elder,M,Stable,Registered,1
+471,B,R4,M11,Majority,Child,M,Stable,Registered,0
+472,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+473,A,R1,M3,Majority,Child,F,Stable,Registered,0
+474,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+475,A,R2,M5,Intermediary,Child,F,Stable,Registered,0
+476,B,R3,M8,Minority R,Child,F,Precarious,Unregistered,1
+477,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+478,A,R1,M1,Minority P,Adult,F,Stable,Registered,0
+479,B,R4,M12,Majority,Child,M,Stable,Registered,0
+480,A,R1,M3,Majority,Child,F,Stable,Registered,0
+481,B,R3,M10,Majority,Child,M,Precarious,Registered,1
+482,B,R3,M10,Majority,Child,M,Stable,Registered,0
+483,A,R1,M2,Intermediary,Elder,M,Stable,Registered,0
+484,A,R1,M2,Majority,Child,M,Stable,Registered,0
+485,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+486,A,R2,M6,Majority,Adult,F,Precarious,Registered,1
+487,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+488,A,R1,M2,Majority,Elder,F,Precarious,Registered,1
+489,A,R2,M6,Minority P,Adult,F,Precarious,Registered,0
+490,B,R3,M9,Minority P,Adult,M,Precarious,Unregistered,1
+491,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+492,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+493,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+494,A,R1,M2,Intermediary,Child,M,Stable,Unregistered,1
+495,B,R3,M10,Intermediary,Adult,M,Precarious,Registered,0
+496,A,R2,M6,Majority,Adult,F,Precarious,Registered,0
+497,B,R3,M9,Intermediary,Child,F,Precarious,Registered,1
+498,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+499,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+500,B,R4,M12,Intermediary,Elder,M,Precarious,Unregistered,1
+501,A,R2,M7,Majority,Elder,M,Stable,Registered,0
+502,A,R2,M7,Minority P,Child,F,Precarious,Registered,0
+503,A,R1,M1,Majority,Child,M,Stable,Registered,0
+504,B,R3,M10,Minority P,Adult,F,Precarious,Registered,1
+505,A,R1,M3,Majority,Adult,M,Stable,Registered,1
+506,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+507,B,R4,M11,Majority,Child,F,Stable,Registered,1
+508,A,R1,M1,Minority P,Adult,M,Stable,Registered,0
+509,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+510,B,R3,M8,Majority,Child,F,Stable,Registered,0
+511,A,R2,M7,Majority,Child,M,Stable,Unregistered,1
+512,B,R3,M10,Majority,Elder,M,Stable,Registered,1
+513,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+514,B,R3,M8,Majority,Adult,F,Stable,Unregistered,1
+515,A,R1,M1,Majority,Child,M,Stable,Registered,0
+516,B,R3,M10,Majority,Elder,F,Stable,Registered,1
+517,A,R2,M6,Minority P,Child,M,Precarious,Registered,1
+518,A,R2,M4,Intermediary,Adult,F,Stable,Registered,0
+519,A,R1,M3,Majority,Elder,F,Stable,Registered,0
+520,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+521,A,R2,M7,Minority P,Adult,M,Stable,Registered,1
+522,B,R3,M10,Majority,Child,F,Stable,Registered,1
+523,A,R2,M5,Intermediary,Child,F,Stable,Registered,0
+524,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+525,A,R2,M5,Majority,Adult,M,Stable,Registered,1
+526,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+527,A,R1,M1,Majority,Child,M,Stable,Registered,0
+528,A,R1,M1,Majority,Elder,F,Stable,Registered,0
+529,A,R2,M6,Minority R,Child,M,Precarious,Registered,1
+530,B,R3,M8,Majority,Child,M,Precarious,Registered,1
+531,A,R1,M2,Intermediary,Child,F,Precarious,Registered,0
+532,A,R1,M1,Majority,Child,M,Stable,Registered,0
+533,B,R4,M12,Majority,Elder,M,Stable,Registered,0
+534,B,R3,M9,Intermediary,Adult,M,Stable,Registered,0
+535,B,R4,M12,Majority,Child,M,Stable,Registered,0
+536,A,R1,M2,Majority,Child,M,Stable,Registered,0
+537,A,R2,M5,Minority P,Adult,M,Stable,Unregistered,1
+538,B,R3,M8,Majority,Elder,M,Stable,Registered,0
+539,B,R4,M11,Majority,Elder,M,Stable,Registered,0
+540,B,R4,M11,Majority,Adult,M,Precarious,Registered,0
+541,A,R1,M3,Majority,Child,F,Stable,Registered,0
+542,A,R1,M2,Minority P,Adult,F,Precarious,Registered,1
+543,A,R1,M2,Intermediary,Child,M,Stable,Registered,1
+544,B,R3,M8,Majority,Adult,F,Stable,Registered,1
+545,A,R1,M1,Intermediary,Child,M,Stable,Registered,1
+546,B,R4,M11,Majority,Adult,F,Precarious,Registered,0
+547,B,R4,M12,Majority,Child,F,Stable,Registered,0
+548,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+549,A,R1,M2,Majority,Child,M,Stable,Unregistered,0
+550,B,R3,M10,Majority,Adult,F,Precarious,Registered,0
+551,B,R3,M9,Minority P,Adult,F,Precarious,Registered,1
+552,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+553,A,R1,M2,Majority,Child,M,Stable,Registered,1
+554,A,R1,M1,Majority,Adult,F,Stable,Registered,1
+555,A,R2,M6,Minority P,Adult,F,Stable,Unregistered,1
+556,A,R1,M2,Majority,Elder,M,Precarious,Unregistered,1
+557,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+558,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+559,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+560,A,R2,M5,Intermediary,Child,F,Stable,Registered,0
+561,B,R3,M10,Majority,Child,M,Precarious,Registered,0
+562,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+563,A,R2,M5,Majority,Adult,M,Stable,Registered,1
+564,A,R1,M1,Majority,Elder,F,Stable,Registered,1
+565,A,R2,M5,Intermediary,Child,F,Stable,Registered,0
+566,A,R1,M2,Majority,Adult,F,Stable,Registered,1
+567,B,R3,M8,Minority P,Child,M,Precarious,Unregistered,0
+568,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+569,B,R3,M10,Majority,Child,F,Stable,Registered,0
+570,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+571,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+572,A,R1,M3,Majority,Child,M,Stable,Registered,0
+573,A,R1,M2,Majority,Child,F,Stable,Registered,0
+574,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+575,B,R3,M10,Minority P,Adult,M,Precarious,Registered,1
+576,B,R3,M9,Minority P,Child,M,Stable,Registered,1
+577,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+578,B,R3,M8,Minority P,Adult,M,Precarious,Unregistered,1
+579,B,R4,M12,Majority,Child,F,Stable,Registered,0
+580,A,R2,M5,Intermediary,Child,M,Stable,Registered,0
+581,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+582,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+583,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+584,A,R2,M7,Minority P,Adult,F,Precarious,Registered,1
+585,A,R2,M6,Majority,Elder,M,Stable,Registered,0
+586,A,R2,M4,Majority,Adult,M,Stable,Registered,0
+587,A,R1,M2,Minority P,Adult,F,Precarious,Registered,0
+588,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+589,A,R1,M2,Intermediary,Child,F,Precarious,Registered,1
+590,A,R1,M2,Intermediary,Child,F,Precarious,Registered,1
+591,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+592,A,R2,M6,Majority,Adult,M,Stable,Registered,1
+593,B,R4,M11,Majority,Child,F,Precarious,Registered,0
+594,A,R2,M6,Intermediary,Elder,M,Precarious,Unregistered,1
+595,B,R4,M11,Majority,Adult,F,Precarious,Registered,0
+596,B,R3,M9,Majority,Child,F,Stable,Unregistered,0
+597,B,R3,M10,Minority P,Adult,M,Precarious,Registered,1
+598,B,R3,M8,Majority,Child,M,Stable,Registered,0
+599,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+600,A,R2,M6,Majority,Adult,F,Stable,Registered,1
+601,A,R2,M6,Majority,Child,M,Stable,Registered,0
+602,A,R1,M1,Majority,Adult,F,Stable,Unregistered,0
+603,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+604,B,R3,M10,Majority,Child,M,Precarious,Registered,1
+605,A,R2,M4,Majority,Child,M,Stable,Registered,0
+606,B,R4,M11,Majority,Elder,F,Stable,Registered,0
+607,A,R2,M6,Intermediary,Adult,F,Stable,Unregistered,0
+608,A,R2,M7,Majority,Child,F,Precarious,Registered,1
+609,A,R1,M1,Majority,Child,F,Stable,Registered,1
+610,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+611,A,R1,M3,Intermediary,Elder,M,Stable,Registered,0
+612,B,R3,M8,Intermediary,Child,F,Stable,Registered,0
+613,A,R2,M6,Intermediary,Child,M,Stable,Registered,0
+614,A,R2,M6,Majority,Child,M,Precarious,Registered,1
+615,B,R3,M10,Majority,Child,M,Precarious,Registered,0
+616,B,R3,M10,Minority R,Child,F,Precarious,Unregistered,1
+617,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+618,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+619,A,R2,M6,Majority,Child,F,Stable,Registered,0
+620,A,R2,M6,Majority,Child,M,Stable,Registered,0
+621,A,R1,M3,Majority,Child,F,Stable,Registered,1
+622,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+623,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+624,A,R1,M2,Majority,Elder,M,Stable,Registered,1
+625,A,R2,M6,Majority,Adult,F,Precarious,Registered,0
+626,A,R2,M5,Majority,Adult,M,Stable,Registered,1
+627,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+628,A,R1,M3,Intermediary,Child,F,Precarious,Registered,1
+629,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,0
+630,B,R4,M12,Majority,Adult,M,Stable,Registered,1
+631,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+632,A,R1,M1,Intermediary,Child,M,Stable,Unregistered,0
+633,A,R1,M1,Majority,Child,F,Stable,Registered,0
+634,A,R1,M1,Majority,Elder,F,Stable,Registered,0
+635,A,R1,M3,Majority,Child,M,Stable,Registered,0
+636,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,0
+637,A,R1,M2,Majority,Child,M,Stable,Registered,1
+638,A,R1,M2,Majority,Child,M,Stable,Registered,0
+639,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+640,B,R3,M8,Majority,Adult,F,Precarious,Registered,0
+641,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+642,B,R4,M12,Intermediary,Child,F,Precarious,Registered,0
+643,A,R2,M6,Minority R,Child,M,Precarious,Unregistered,1
+644,B,R3,M10,Intermediary,Child,M,Precarious,Registered,1
+645,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+646,A,R1,M3,Intermediary,Child,M,Precarious,Registered,0
+647,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+648,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+649,A,R2,M6,Intermediary,Adult,F,Stable,Registered,0
+650,A,R1,M1,Majority,Child,M,Stable,Registered,0
+651,B,R3,M10,Minority P,Adult,F,Stable,Unregistered,1
+652,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+653,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+654,B,R4,M11,Minority P,Child,F,Precarious,Registered,1
+655,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+656,A,R1,M2,Majority,Child,M,Stable,Registered,0
+657,B,R3,M8,Intermediary,Child,F,Precarious,Unregistered,1
+658,A,R2,M5,Majority,Adult,F,Stable,Unregistered,0
+659,B,R3,M10,Majority,Child,F,Precarious,Unregistered,1
+660,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+661,B,R3,M10,Majority,Child,F,Stable,Registered,0
+662,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,0
+663,B,R4,M12,Minority P,Child,M,Stable,Registered,0
+664,A,R1,M3,Majority,Adult,F,Stable,Registered,1
+665,B,R3,M10,Minority R,Adult,F,Precarious,Unregistered,1
+666,A,R2,M5,Intermediary,Adult,M,Stable,Registered,0
+667,B,R4,M11,Majority,Elder,M,Stable,Registered,1
+668,B,R4,M11,Intermediary,Child,F,Stable,Registered,1
+669,B,R4,M12,Intermediary,Child,M,Stable,Registered,0
+670,A,R2,M5,Majority,Child,M,Stable,Registered,1
+671,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+672,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+673,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+674,A,R1,M3,Majority,Adult,M,Stable,Registered,1
+675,A,R2,M5,Intermediary,Adult,M,Stable,Registered,0
+676,A,R1,M2,Intermediary,Adult,M,Stable,Unregistered,1
+677,B,R4,M11,Majority,Elder,M,Stable,Unregistered,0
+678,B,R4,M11,Majority,Adult,F,Precarious,Registered,0
+679,A,R2,M6,Intermediary,Child,M,Stable,Registered,0
+680,A,R1,M1,Majority,Elder,M,Stable,Registered,0
+681,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+682,A,R2,M4,Majority,Elder,M,Stable,Registered,1
+683,A,R1,M3,Majority,Child,M,Stable,Registered,0
+684,A,R1,M2,Majority,Child,F,Stable,Registered,0
+685,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+686,B,R3,M9,Majority,Adult,M,Stable,Registered,1
+687,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+688,B,R3,M10,Minority R,Adult,F,Precarious,Unregistered,1
+689,A,R2,M5,Majority,Child,F,Precarious,Registered,1
+690,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+691,A,R1,M3,Intermediary,Adult,F,Stable,Registered,1
+692,A,R2,M6,Intermediary,Child,M,Stable,Registered,0
+693,B,R3,M8,Intermediary,Child,M,Precarious,Registered,0
+694,B,R3,M10,Minority P,Adult,F,Precarious,Registered,1
+695,B,R3,M9,Majority,Child,M,Stable,Unregistered,0
+696,A,R1,M3,Majority,Adult,M,Stable,Registered,1
+697,A,R1,M2,Minority P,Adult,F,Precarious,Registered,0
+698,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+699,B,R3,M10,Majority,Elder,F,Stable,Registered,0
+700,B,R4,M12,Intermediary,Adult,F,Stable,Registered,0
+701,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+702,B,R3,M8,Majority,Adult,F,Stable,Unregistered,0
+703,A,R2,M4,Majority,Adult,M,Precarious,Registered,0
+704,A,R1,M2,Majority,Child,M,Precarious,Registered,0
+705,B,R3,M10,Intermediary,Adult,M,Precarious,Registered,1
+706,B,R4,M11,Intermediary,Child,M,Stable,Unregistered,0
+707,B,R3,M10,Majority,Child,M,Stable,Unregistered,1
+708,B,R3,M9,Majority,Adult,M,Precarious,Registered,0
+709,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+710,B,R4,M12,Majority,Adult,F,Precarious,Registered,0
+711,B,R3,M10,Majority,Adult,F,Stable,Unregistered,0
+712,B,R3,M9,Minority P,Adult,M,Stable,Registered,0
+713,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+714,B,R4,M11,Majority,Adult,M,Stable,Registered,1
+715,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+716,B,R3,M10,Minority R,Child,F,Precarious,Unregistered,1
+717,A,R1,M1,Majority,Child,F,Stable,Registered,0
+718,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+719,B,R3,M10,Majority,Child,M,Precarious,Registered,0
+720,A,R1,M2,Majority,Elder,F,Precarious,Registered,0
+721,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+722,A,R1,M3,Intermediary,Child,M,Precarious,Registered,1
+723,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+724,A,R2,M7,Majority,Elder,F,Stable,Registered,0
+725,A,R2,M7,Majority,Adult,M,Precarious,Registered,0
+726,A,R2,M5,Intermediary,Child,M,Stable,Unregistered,0
+727,A,R2,M7,Intermediary,Child,F,Precarious,Unregistered,0
+728,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+729,A,R1,M3,Majority,Adult,M,Stable,Registered,1
+730,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+731,A,R1,M3,Majority,Adult,F,Stable,Registered,1
+732,B,R4,M11,Intermediary,Adult,F,Stable,Registered,0
+733,B,R3,M10,Majority,Child,M,Precarious,Unregistered,0
+734,A,R1,M1,Majority,Adult,M,Stable,Unregistered,0
+735,A,R2,M6,Majority,Adult,F,Stable,Unregistered,0
+736,B,R3,M8,Majority,Adult,M,Stable,Registered,1
+737,A,R2,M6,Majority,Elder,M,Stable,Registered,1
+738,B,R3,M10,Majority,Child,F,Stable,Registered,1
+739,B,R3,M10,Minority R,Child,F,Precarious,Unregistered,1
+740,B,R3,M10,Intermediary,Adult,M,Stable,Unregistered,0
+741,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+742,B,R4,M12,Minority P,Child,F,Precarious,Registered,1
+743,A,R1,M1,Majority,Elder,F,Precarious,Registered,0
+744,B,R3,M9,Minority P,Elder,F,Stable,Unregistered,1
+745,A,R1,M3,Majority,Adult,M,Precarious,Registered,1
+746,A,R2,M5,Majority,Child,F,Stable,Registered,0
+747,A,R1,M1,Majority,Child,M,Stable,Registered,0
+748,A,R2,M6,Majority,Adult,M,Precarious,Registered,0
+749,B,R3,M8,Majority,Child,F,Stable,Registered,0
+750,A,R1,M1,Majority,Adult,F,Stable,Registered,1
+751,A,R2,M6,Majority,Elder,F,Stable,Registered,1
+752,B,R4,M12,Majority,Child,F,Precarious,Registered,1
+753,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+754,B,R3,M10,Minority P,Adult,F,Precarious,Unregistered,1
+755,A,R1,M1,Minority R,Elder,F,Stable,Registered,1
+756,A,R2,M5,Majority,Child,M,Precarious,Registered,0
+757,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+758,B,R3,M10,Majority,Elder,F,Stable,Registered,1
+759,A,R1,M2,Intermediary,Adult,F,Precarious,Unregistered,0
+760,B,R3,M8,Majority,Adult,M,Precarious,Registered,0
+761,B,R4,M11,Majority,Adult,F,Precarious,Registered,1
+762,A,R2,M7,Intermediary,Child,F,Stable,Registered,0
+763,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+764,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+765,B,R4,M11,Majority,Child,M,Precarious,Unregistered,1
+766,A,R1,M2,Intermediary,Child,F,Stable,Unregistered,0
+767,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+768,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+769,A,R1,M2,Majority,Child,F,Stable,Registered,0
+770,B,R4,M12,Majority,Child,F,Stable,Registered,0
+771,B,R4,M12,Majority,Child,F,Stable,Registered,0
+772,A,R1,M1,Intermediary,Child,M,Precarious,Registered,1
+773,A,R2,M6,Intermediary,Child,M,Precarious,Unregistered,1
+774,B,R3,M8,Minority P,Child,M,Precarious,Registered,1
+775,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+776,A,R1,M1,Majority,Child,F,Stable,Registered,0
+777,A,R2,M4,Intermediary,Adult,F,Stable,Registered,0
+778,B,R3,M9,Majority,Child,M,Stable,Registered,1
+779,A,R2,M7,Minority P,Elder,F,Precarious,Unregistered,1
+780,A,R1,M2,Minority R,Child,M,Precarious,Registered,0
+781,A,R2,M5,Minority P,Adult,M,Precarious,Registered,1
+782,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+783,B,R4,M12,Majority,Child,F,Stable,Registered,0
+784,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+785,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+786,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+787,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+788,B,R4,M11,Majority,Elder,F,Stable,Registered,0
+789,A,R1,M3,Intermediary,Adult,F,Stable,Registered,0
+790,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+791,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+792,B,R3,M10,Majority,Adult,M,Precarious,Unregistered,0
+793,A,R1,M1,Majority,Child,F,Stable,Registered,0
+794,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+795,A,R2,M7,Majority,Adult,F,Stable,Registered,0
+796,A,R2,M5,Majority,Adult,F,Stable,Registered,1
+797,A,R2,M7,Intermediary,Child,M,Stable,Registered,1
+798,A,R1,M1,Majority,Elder,F,Precarious,Registered,0
+799,B,R4,M12,Majority,Child,F,Precarious,Registered,1
+800,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+801,A,R1,M1,Majority,Child,M,Stable,Registered,0
+802,B,R3,M8,Minority P,Adult,M,Precarious,Registered,0
+803,B,R4,M11,Majority,Child,F,Stable,Registered,1
+804,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,1
+805,A,R1,M3,Majority,Child,M,Stable,Registered,1
+806,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+807,B,R3,M10,Intermediary,Adult,F,Precarious,Registered,0
+808,A,R1,M2,Majority,Child,F,Stable,Registered,1
+809,A,R2,M6,Minority P,Adult,M,Stable,Unregistered,1
+810,A,R1,M3,Minority P,Child,M,Stable,Registered,0
+811,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+812,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+813,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+814,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+815,B,R3,M9,Minority P,Adult,F,Precarious,Unregistered,0
+816,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+817,A,R2,M7,Majority,Adult,F,Stable,Registered,0
+818,A,R1,M1,Intermediary,Adult,F,Stable,Registered,1
+819,B,R3,M8,Majority,Elder,M,Precarious,Registered,1
+820,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+821,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+822,A,R1,M3,Majority,Child,F,Stable,Registered,0
+823,B,R4,M11,Intermediary,Adult,M,Stable,Unregistered,1
+824,B,R3,M10,Majority,Adult,M,Stable,Unregistered,1
+825,A,R1,M2,Majority,Child,F,Precarious,Registered,1
+826,A,R1,M2,Intermediary,Adult,M,Stable,Registered,1
+827,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+828,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+829,B,R3,M10,Majority,Adult,F,Stable,Registered,1
+830,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+831,A,R2,M5,Majority,Child,M,Stable,Registered,0
+832,B,R3,M10,Intermediary,Child,M,Stable,Registered,1
+833,B,R3,M9,Minority P,Child,M,Stable,Registered,0
+834,B,R4,M11,Majority,Elder,M,Stable,Registered,1
+835,A,R2,M4,Minority P,Adult,F,Stable,Unregistered,1
+836,A,R2,M7,Majority,Child,F,Stable,Registered,0
+837,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+838,A,R1,M1,Minority P,Child,M,Precarious,Unregistered,0
+839,B,R4,M12,Majority,Adult,F,Precarious,Registered,0
+840,B,R3,M9,Intermediary,Adult,M,Stable,Unregistered,1
+841,B,R4,M12,Majority,Child,F,Stable,Registered,1
+842,B,R3,M9,Majority,Adult,M,Precarious,Registered,0
+843,A,R2,M5,Minority P,Adult,F,Stable,Registered,1
+844,A,R1,M1,Majority,Adult,M,Stable,Registered,1
+845,A,R2,M5,Intermediary,Adult,M,Stable,Registered,0
+846,B,R3,M10,Majority,Child,F,Stable,Registered,1
+847,B,R4,M11,Majority,Adult,M,Precarious,Registered,1
+848,B,R3,M9,Intermediary,Adult,M,Precarious,Registered,1
+849,A,R2,M7,Minority P,Child,M,Precarious,Registered,1
+850,A,R1,M1,Majority,Child,F,Stable,Registered,0
+851,A,R2,M7,Intermediary,Adult,F,Precarious,Unregistered,1
+852,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+853,B,R3,M10,Majority,Adult,F,Precarious,Registered,0
+854,A,R2,M6,Minority P,Adult,F,Stable,Registered,0
+855,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+856,A,R1,M1,Majority,Child,M,Stable,Registered,0
+857,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+858,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+859,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+860,A,R1,M1,Majority,Child,M,Stable,Registered,1
+861,A,R1,M2,Intermediary,Adult,F,Stable,Registered,1
+862,A,R1,M3,Majority,Child,M,Precarious,Registered,0
+863,B,R3,M10,Majority,Child,M,Stable,Registered,0
+864,B,R3,M10,Intermediary,Adult,F,Precarious,Registered,1
+865,B,R3,M9,Minority P,Adult,F,Precarious,Registered,0
+866,B,R3,M10,Majority,Child,M,Stable,Registered,0
+867,A,R2,M4,Intermediary,Adult,M,Precarious,Registered,1
+868,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+869,A,R1,M3,Majority,Child,M,Precarious,Registered,0
+870,A,R2,M4,Majority,Adult,M,Stable,Registered,0
+871,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+872,A,R2,M6,Minority P,Adult,M,Stable,Unregistered,0
+873,A,R1,M2,Majority,Child,M,Stable,Registered,0
+874,B,R4,M12,Majority,Child,F,Precarious,Registered,1
+875,B,R4,M12,Intermediary,Adult,M,Stable,Registered,0
+876,A,R2,M4,Intermediary,Adult,M,Stable,Registered,0
+877,B,R4,M11,Majority,Elder,F,Stable,Registered,1
+878,B,R4,M12,Majority,Elder,M,Stable,Registered,1
+879,A,R1,M2,Majority,Child,F,Stable,Registered,1
+880,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+881,B,R3,M10,Majority,Child,M,Stable,Registered,0
+882,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+883,A,R2,M5,Intermediary,Child,F,Stable,Registered,0
+884,A,R1,M2,Intermediary,Adult,F,Precarious,Unregistered,0
+885,A,R2,M6,Intermediary,Elder,F,Stable,Registered,0
+886,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+887,B,R3,M10,Minority R,Child,M,Precarious,Unregistered,1
+888,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+889,A,R2,M7,Majority,Adult,F,Stable,Registered,0
+890,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+891,B,R3,M10,Majority,Adult,F,Precarious,Registered,0
+892,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+893,B,R3,M10,Majority,Elder,M,Precarious,Registered,1
+894,B,R3,M10,Majority,Child,M,Stable,Registered,0
+895,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+896,A,R2,M7,Minority P,Adult,M,Precarious,Unregistered,0
+897,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+898,B,R3,M8,Majority,Child,F,Precarious,Registered,1
+899,A,R1,M3,Majority,Child,M,Precarious,Registered,0
+900,A,R1,M3,Intermediary,Child,F,Stable,Unregistered,0
+901,B,R3,M10,Minority P,Adult,F,Precarious,Unregistered,1
+902,B,R3,M10,Majority,Child,F,Stable,Registered,0
+903,A,R1,M2,Majority,Child,M,Stable,Registered,0
+904,A,R1,M1,Majority,Child,M,Stable,Registered,0
+905,B,R3,M9,Majority,Child,M,Precarious,Registered,0
+906,A,R2,M6,Intermediary,Elder,F,Precarious,Registered,0
+907,B,R3,M10,Majority,Elder,M,Stable,Registered,0
+908,A,R1,M2,Majority,Child,M,Precarious,Registered,0
+909,B,R3,M8,Minority P,Child,M,Precarious,Registered,1
+910,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+911,A,R1,M1,Majority,Elder,M,Stable,Registered,0
+912,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+913,B,R4,M11,Minority P,Child,M,Precarious,Registered,1
+914,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+915,A,R1,M1,Intermediary,Child,F,Precarious,Unregistered,0
+916,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+917,B,R3,M8,Majority,Child,F,Precarious,Registered,0
+918,B,R4,M12,Majority,Child,M,Precarious,Unregistered,0
+919,A,R1,M2,Majority,Child,F,Stable,Registered,0
+920,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+921,B,R4,M12,Majority,Elder,M,Stable,Registered,1
+922,A,R1,M3,Majority,Child,F,Precarious,Registered,1
+923,B,R3,M10,Majority,Child,F,Stable,Registered,0
+924,A,R1,M1,Majority,Child,F,Precarious,Registered,1
+925,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+926,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+927,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+928,A,R1,M3,Majority,Child,M,Stable,Registered,0
+929,A,R1,M1,Majority,Child,M,Stable,Registered,0
+930,A,R2,M6,Intermediary,Child,M,Stable,Registered,1
+931,A,R1,M3,Majority,Elder,F,Stable,Registered,0
+932,B,R4,M12,Majority,Child,F,Stable,Registered,0
+933,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+934,A,R1,M2,Majority,Child,F,Stable,Registered,0
+935,A,R1,M1,Majority,Adult,F,Stable,Unregistered,0
+936,A,R1,M2,Majority,Elder,M,Precarious,Registered,0
+937,B,R3,M9,Majority,Child,M,Stable,Registered,0
+938,B,R3,M9,Majority,Child,M,Stable,Unregistered,0
+939,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+940,A,R2,M6,Majority,Elder,F,Stable,Registered,0
+941,B,R3,M8,Intermediary,Adult,F,Precarious,Registered,1
+942,A,R1,M1,Majority,Elder,M,Stable,Registered,0
+943,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+944,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+945,B,R4,M11,Majority,Child,M,Stable,Registered,0
+946,A,R2,M5,Intermediary,Child,F,Stable,Unregistered,1
+947,A,R2,M5,Minority P,Adult,M,Stable,Registered,0
+948,A,R1,M1,Intermediary,Child,M,Precarious,Registered,0
+949,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+950,B,R3,M8,Minority P,Child,F,Precarious,Registered,1
+951,A,R2,M6,Minority P,Child,M,Stable,Unregistered,1
+952,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+953,A,R2,M5,Majority,Adult,M,Precarious,Registered,0
+954,B,R3,M8,Minority R,Child,F,Stable,Unregistered,1
+955,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+956,B,R3,M9,Majority,Child,F,Stable,Registered,0
+957,B,R3,M10,Minority P,Adult,M,Stable,Unregistered,1
+958,B,R3,M8,Majority,Adult,M,Precarious,Registered,1
+959,B,R3,M8,Minority P,Child,F,Precarious,Unregistered,1
+960,B,R3,M8,Minority R,Child,M,Stable,Registered,0
+961,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+962,B,R4,M12,Majority,Adult,M,Precarious,Registered,1
+963,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+964,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+965,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+966,A,R2,M7,Minority P,Child,M,Precarious,Registered,0
+967,B,R3,M10,Intermediary,Child,M,Stable,Unregistered,0
+968,A,R2,M6,Minority P,Child,M,Precarious,Registered,0
+969,A,R1,M2,Majority,Child,M,Stable,Registered,1
+970,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+971,A,R2,M7,Majority,Adult,F,Stable,Registered,0
+972,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+973,B,R3,M8,Majority,Elder,M,Stable,Unregistered,1
+974,B,R3,M8,Minority P,Child,F,Precarious,Unregistered,1
+975,A,R2,M5,Majority,Child,F,Stable,Registered,0
+976,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+977,A,R1,M2,Majority,Child,F,Stable,Registered,0
+978,B,R3,M8,Majority,Child,M,Stable,Unregistered,0
+979,A,R1,M2,Intermediary,Child,M,Stable,Unregistered,0
+980,A,R1,M2,Intermediary,Adult,F,Stable,Registered,1
+981,B,R3,M10,Majority,Child,F,Stable,Registered,0
+982,A,R2,M7,Majority,Child,F,Stable,Registered,0
+983,A,R2,M7,Majority,Adult,F,Stable,Registered,0
+984,A,R2,M7,Minority P,Child,F,Precarious,Unregistered,1
+985,A,R1,M2,Majority,Child,M,Stable,Registered,0
+986,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+987,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+988,A,R1,M3,Intermediary,Child,F,Precarious,Registered,1
+989,B,R3,M10,Minority P,Child,F,Precarious,Unregistered,1
+990,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+991,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+992,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+993,A,R1,M3,Minority P,Child,F,Stable,Registered,1
+994,B,R4,M11,Majority,Adult,M,Precarious,Registered,0
+995,A,R1,M2,Intermediary,Elder,F,Precarious,Registered,0
+996,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+997,B,R3,M10,Minority P,Child,M,Stable,Unregistered,0
+998,B,R4,M12,Majority,Adult,M,Precarious,Registered,1
+999,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1000,B,R4,M12,Minority P,Child,M,Precarious,Unregistered,1
+1001,A,R2,M6,Majority,Adult,M,Stable,Unregistered,0
+1002,A,R2,M7,Majority,Child,F,Stable,Registered,0
+1003,A,R2,M6,Majority,Child,M,Stable,Registered,0
+1004,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1005,A,R1,M1,Intermediary,Child,F,Stable,Unregistered,1
+1006,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+1007,A,R2,M4,Intermediary,Child,M,Precarious,Registered,0
+1008,B,R4,M12,Minority P,Child,F,Precarious,Registered,1
+1009,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+1010,A,R1,M3,Majority,Child,F,Precarious,Registered,1
+1011,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+1012,A,R2,M7,Intermediary,Adult,F,Stable,Unregistered,1
+1013,B,R3,M8,Minority P,Adult,M,Precarious,Registered,0
+1014,A,R1,M2,Majority,Child,M,Precarious,Registered,0
+1015,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1016,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1017,A,R2,M6,Intermediary,Child,M,Stable,Registered,0
+1018,A,R1,M2,Majority,Child,M,Stable,Unregistered,0
+1019,A,R2,M5,Minority P,Adult,M,Precarious,Unregistered,0
+1020,B,R3,M9,Majority,Child,M,Stable,Registered,0
+1021,A,R1,M1,Intermediary,Child,M,Stable,Unregistered,1
+1022,B,R3,M10,Majority,Adult,M,Stable,Registered,1
+1023,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+1024,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+1025,A,R1,M3,Majority,Child,F,Precarious,Registered,0
+1026,A,R2,M6,Intermediary,Child,F,Stable,Registered,1
+1027,A,R1,M2,Majority,Elder,F,Stable,Registered,0
+1028,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1029,A,R1,M2,Majority,Adult,F,Stable,Registered,1
+1030,B,R3,M8,Intermediary,Adult,F,Precarious,Registered,0
+1031,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1032,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+1033,B,R4,M11,Minority R,Child,F,Precarious,Unregistered,1
+1034,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1035,B,R4,M11,Majority,Adult,M,Precarious,Registered,1
+1036,A,R1,M1,Majority,Child,M,Stable,Registered,0
+1037,A,R2,M6,Majority,Child,F,Stable,Registered,0
+1038,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+1039,B,R4,M12,Majority,Child,F,Stable,Registered,1
+1040,B,R3,M10,Intermediary,Elder,F,Precarious,Registered,1
+1041,A,R1,M3,Minority P,Child,M,Precarious,Registered,0
+1042,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+1043,A,R1,M2,Intermediary,Child,M,Precarious,Registered,1
+1044,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1045,A,R2,M5,Majority,Adult,F,Precarious,Registered,1
+1046,B,R3,M8,Majority,Child,F,Stable,Registered,1
+1047,B,R4,M12,Majority,Child,F,Stable,Registered,0
+1048,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1049,B,R4,M12,Minority P,Adult,M,Precarious,Registered,0
+1050,B,R4,M12,Majority,Child,M,Stable,Registered,0
+1051,A,R1,M1,Majority,Child,M,Stable,Registered,0
+1052,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+1053,A,R1,M2,Minority P,Adult,M,Stable,Registered,0
+1054,B,R3,M8,Majority,Child,M,Stable,Registered,0
+1055,B,R4,M11,Majority,Child,M,Stable,Registered,0
+1056,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1057,B,R3,M8,Minority P,Child,M,Precarious,Registered,1
+1058,A,R2,M5,Majority,Elder,F,Stable,Unregistered,1
+1059,A,R1,M1,Intermediary,Child,M,Precarious,Registered,1
+1060,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+1061,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1062,A,R1,M3,Intermediary,Adult,F,Precarious,Unregistered,1
+1063,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1064,A,R1,M3,Intermediary,Child,F,Precarious,Registered,1
+1065,A,R1,M1,Intermediary,Child,M,Stable,Registered,1
+1066,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,0
+1067,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1068,A,R1,M1,Intermediary,Child,M,Precarious,Registered,1
+1069,B,R3,M8,Minority R,Child,F,Precarious,Registered,1
+1070,A,R1,M3,Majority,Adult,M,Stable,Registered,1
+1071,B,R3,M10,Intermediary,Child,M,Precarious,Registered,0
+1072,B,R3,M9,Minority P,Adult,F,Precarious,Unregistered,0
+1073,A,R1,M3,Minority P,Adult,M,Stable,Registered,0
+1074,A,R1,M2,Intermediary,Child,M,Precarious,Registered,1
+1075,B,R4,M12,Intermediary,Child,F,Stable,Registered,1
+1076,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+1077,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1078,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1079,A,R2,M5,Minority P,Adult,F,Precarious,Unregistered,1
+1080,A,R1,M2,Majority,Adult,F,Stable,Unregistered,0
+1081,B,R3,M8,Majority,Adult,M,Precarious,Unregistered,0
+1082,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+1083,B,R4,M12,Minority P,Elder,M,Stable,Unregistered,1
+1084,B,R3,M10,Intermediary,Child,M,Stable,Registered,0
+1085,A,R2,M6,Minority P,Child,F,Stable,Registered,1
+1086,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1087,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+1088,A,R1,M1,Majority,Child,F,Stable,Registered,1
+1089,B,R3,M9,Majority,Elder,M,Stable,Registered,0
+1090,B,R3,M10,Majority,Adult,F,Stable,Registered,1
+1091,B,R4,M12,Majority,Elder,M,Precarious,Registered,0
+1092,B,R4,M12,Majority,Child,F,Precarious,Registered,1
+1093,B,R3,M10,Majority,Child,M,Stable,Registered,1
+1094,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1095,A,R1,M1,Majority,Child,F,Stable,Registered,0
+1096,B,R3,M10,Minority P,Adult,M,Precarious,Unregistered,1
+1097,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+1098,A,R1,M3,Majority,Child,M,Stable,Registered,0
+1099,A,R2,M4,Majority,Adult,M,Stable,Registered,1
+1100,A,R2,M4,Majority,Elder,M,Stable,Registered,0
+1101,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+1102,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+1103,B,R4,M12,Majority,Child,F,Stable,Registered,0
+1104,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+1105,B,R4,M12,Majority,Adult,M,Precarious,Unregistered,0
+1106,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+1107,B,R4,M12,Majority,Child,M,Stable,Registered,0
+1108,A,R2,M7,Intermediary,Child,M,Precarious,Registered,1
+1109,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1110,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1111,A,R2,M6,Majority,Child,M,Stable,Registered,0
+1112,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1113,B,R3,M10,Majority,Child,M,Stable,Registered,0
+1114,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1115,A,R1,M2,Majority,Elder,F,Precarious,Registered,0
+1116,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1117,B,R3,M8,Majority,Child,F,Precarious,Registered,0
+1118,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+1119,A,R1,M2,Intermediary,Child,M,Stable,Registered,1
+1120,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1121,B,R3,M10,Majority,Elder,F,Stable,Unregistered,1
+1122,B,R3,M10,Intermediary,Adult,F,Stable,Registered,0
+1123,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1124,B,R3,M10,Intermediary,Child,F,Stable,Unregistered,1
+1125,B,R3,M9,Intermediary,Adult,M,Precarious,Unregistered,0
+1126,A,R1,M3,Intermediary,Child,M,Precarious,Registered,0
+1127,B,R3,M8,Majority,Adult,M,Precarious,Registered,0
+1128,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1129,A,R1,M2,Majority,Child,M,Stable,Registered,0
+1130,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+1131,A,R2,M6,Intermediary,Child,M,Stable,Registered,0
+1132,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+1133,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+1134,B,R3,M10,Minority P,Child,M,Precarious,Registered,1
+1135,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1136,A,R1,M1,Intermediary,Adult,F,Stable,Registered,1
+1137,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1138,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,0
+1139,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1140,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+1141,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1142,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,0
+1143,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1144,A,R1,M3,Majority,Child,M,Stable,Registered,0
+1145,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1146,A,R1,M3,Intermediary,Adult,F,Stable,Unregistered,0
+1147,A,R1,M3,Intermediary,Child,F,Precarious,Unregistered,1
+1148,B,R3,M8,Intermediary,Child,F,Stable,Registered,1
+1149,B,R3,M9,Intermediary,Adult,F,Stable,Unregistered,0
+1150,A,R2,M4,Majority,Child,M,Precarious,Registered,1
+1151,B,R3,M8,Majority,Adult,F,Precarious,Registered,0
+1152,B,R4,M11,Majority,Adult,M,Precarious,Registered,0
+1153,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+1154,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+1155,A,R2,M5,Intermediary,Adult,M,Stable,Registered,0
+1156,A,R2,M6,Majority,Child,F,Precarious,Registered,0
+1157,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+1158,B,R3,M8,Majority,Elder,M,Stable,Registered,0
+1159,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+1160,B,R4,M12,Majority,Adult,M,Stable,Registered,1
+1161,B,R3,M8,Majority,Child,M,Stable,Unregistered,0
+1162,B,R4,M12,Majority,Child,F,Stable,Registered,0
+1163,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+1164,A,R1,M1,Majority,Child,M,Stable,Registered,0
+1165,B,R3,M9,Intermediary,Child,F,Precarious,Registered,0
+1166,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+1167,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+1168,A,R2,M6,Majority,Adult,F,Stable,Registered,1
+1169,B,R4,M12,Intermediary,Adult,F,Stable,Unregistered,0
+1170,A,R2,M6,Intermediary,Child,F,Precarious,Registered,1
+1171,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1172,A,R2,M6,Majority,Adult,F,Precarious,Registered,0
+1173,A,R2,M4,Majority,Elder,F,Stable,Unregistered,1
+1174,B,R3,M10,Majority,Elder,M,Precarious,Registered,0
+1175,B,R3,M9,Minority P,Child,F,Precarious,Unregistered,0
+1176,A,R2,M6,Majority,Adult,F,Precarious,Registered,1
+1177,A,R2,M7,Intermediary,Child,M,Stable,Registered,0
+1178,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1179,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+1180,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+1181,B,R3,M8,Minority P,Child,F,Stable,Registered,1
+1182,A,R1,M1,Intermediary,Adult,F,Stable,Unregistered,0
+1183,A,R2,M6,Minority P,Child,M,Stable,Registered,0
+1184,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1185,A,R1,M1,Intermediary,Elder,F,Stable,Registered,0
+1186,A,R2,M5,Majority,Child,F,Stable,Registered,0
+1187,A,R1,M1,Majority,Child,F,Precarious,Registered,1
+1188,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+1189,B,R4,M12,Minority P,Child,F,Precarious,Unregistered,1
+1190,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+1191,B,R4,M12,Majority,Elder,F,Precarious,Registered,1
+1192,B,R3,M10,Minority P,Adult,F,Precarious,Registered,0
+1193,A,R2,M7,Minority R,Child,M,Precarious,Registered,1
+1194,B,R3,M8,Minority P,Adult,F,Precarious,Unregistered,1
+1195,B,R3,M8,Majority,Child,M,Stable,Registered,1
+1196,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1197,A,R1,M1,Intermediary,Adult,F,Precarious,Registered,0
+1198,B,R4,M12,Minority P,Child,F,Stable,Registered,0
+1199,A,R2,M5,Majority,Adult,M,Stable,Registered,1
+1200,A,R1,M1,Intermediary,Adult,M,Stable,Unregistered,0
+1201,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+1202,A,R2,M5,Intermediary,Child,M,Precarious,Registered,1
+1203,A,R1,M3,Majority,Adult,M,Precarious,Registered,1
+1204,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1205,A,R2,M6,Intermediary,Child,M,Precarious,Registered,0
+1206,A,R2,M6,Intermediary,Child,M,Precarious,Registered,1
+1207,A,R1,M2,Majority,Elder,M,Stable,Registered,1
+1208,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1209,B,R3,M8,Majority,Child,F,Precarious,Registered,1
+1210,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+1211,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1212,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,0
+1213,A,R2,M7,Majority,Child,M,Precarious,Registered,0
+1214,A,R2,M5,Intermediary,Child,M,Stable,Registered,1
+1215,B,R4,M12,Majority,Child,F,Stable,Registered,0
+1216,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1217,B,R4,M12,Majority,Child,M,Stable,Unregistered,0
+1218,A,R2,M7,Majority,Elder,F,Precarious,Registered,1
+1219,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1220,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+1221,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1222,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+1223,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+1224,A,R1,M3,Majority,Child,M,Stable,Registered,0
+1225,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+1226,A,R2,M5,Intermediary,Adult,M,Stable,Registered,1
+1227,A,R1,M3,Intermediary,Child,F,Precarious,Registered,1
+1228,B,R3,M10,Minority P,Adult,F,Stable,Registered,0
+1229,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1230,B,R3,M8,Minority P,Adult,M,Stable,Registered,0
+1231,B,R3,M8,Majority,Adult,M,Precarious,Registered,1
+1232,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1233,A,R1,M1,Majority,Adult,M,Stable,Registered,1
+1234,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+1235,A,R1,M3,Majority,Child,M,Stable,Registered,0
+1236,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1237,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1238,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+1239,A,R2,M7,Majority,Elder,F,Stable,Registered,0
+1240,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+1241,A,R2,M6,Minority P,Adult,F,Stable,Registered,0
+1242,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+1243,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1244,A,R1,M3,Intermediary,Elder,M,Stable,Registered,1
+1245,A,R1,M1,Majority,Child,F,Stable,Registered,0
+1246,A,R2,M6,Majority,Child,M,Stable,Registered,1
+1247,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+1248,B,R3,M8,Majority,Adult,M,Precarious,Registered,1
+1249,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1250,B,R3,M9,Intermediary,Child,M,Stable,Registered,0
+1251,B,R4,M11,Majority,Adult,M,Precarious,Registered,1
+1252,B,R3,M10,Majority,Adult,M,Stable,Registered,1
+1253,A,R2,M6,Majority,Elder,M,Stable,Registered,0
+1254,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+1255,A,R2,M5,Intermediary,Adult,M,Precarious,Registered,1
+1256,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1257,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+1258,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+1259,B,R3,M10,Intermediary,Adult,M,Stable,Unregistered,0
+1260,B,R3,M10,Intermediary,Adult,F,Stable,Registered,0
+1261,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1262,B,R4,M12,Majority,Adult,M,Stable,Registered,1
+1263,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1264,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+1265,A,R1,M3,Intermediary,Elder,M,Stable,Registered,1
+1266,A,R2,M5,Intermediary,Child,M,Stable,Registered,1
+1267,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+1268,B,R4,M11,Minority P,Adult,M,Precarious,Unregistered,1
+1269,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+1270,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+1271,B,R3,M10,Majority,Adult,F,Precarious,Unregistered,1
+1272,B,R4,M11,Intermediary,Adult,M,Stable,Registered,0
+1273,A,R2,M6,Majority,Child,F,Precarious,Registered,0
+1274,A,R1,M2,Majority,Child,F,Stable,Registered,1
+1275,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+1276,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1277,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+1278,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+1279,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+1280,A,R2,M6,Majority,Elder,F,Stable,Registered,0
+1281,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+1282,A,R2,M5,Majority,Child,M,Stable,Registered,0
+1283,B,R3,M8,Majority,Elder,F,Stable,Registered,0
+1284,B,R3,M8,Majority,Adult,F,Precarious,Registered,1
+1285,A,R1,M2,Intermediary,Child,F,Precarious,Registered,0
+1286,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+1287,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1288,B,R4,M11,Majority,Child,M,Precarious,Registered,0
+1289,B,R3,M9,Majority,Adult,F,Stable,Registered,1
+1290,A,R1,M2,Majority,Child,F,Stable,Unregistered,0
+1291,A,R1,M1,Majority,Child,F,Stable,Unregistered,0
+1292,A,R2,M5,Majority,Child,F,Stable,Registered,1
+1293,A,R2,M5,Majority,Child,M,Stable,Registered,0
+1294,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1295,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+1296,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+1297,B,R3,M9,Intermediary,Child,F,Precarious,Registered,1
+1298,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1299,B,R3,M10,Minority P,Child,F,Precarious,Unregistered,1
+1300,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+1301,A,R1,M3,Majority,Child,F,Precarious,Unregistered,1
+1302,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+1303,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1304,A,R1,M2,Intermediary,Child,F,Precarious,Unregistered,1
+1305,B,R4,M12,Intermediary,Child,F,Stable,Registered,1
+1306,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+1307,A,R1,M3,Intermediary,Elder,M,Stable,Registered,0
+1308,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+1309,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+1310,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+1311,B,R4,M12,Intermediary,Adult,M,Precarious,Unregistered,0
+1312,A,R1,M3,Intermediary,Child,F,Precarious,Registered,0
+1313,A,R2,M5,Majority,Child,M,Precarious,Unregistered,0
+1314,A,R2,M6,Majority,Child,M,Stable,Registered,0
+1315,B,R4,M12,Majority,Elder,M,Stable,Registered,0
+1316,B,R3,M10,Majority,Adult,M,Precarious,Registered,1
+1317,B,R4,M12,Majority,Child,M,Stable,Registered,0
+1318,A,R1,M1,Majority,Child,F,Stable,Unregistered,0
+1319,B,R4,M11,Majority,Child,M,Precarious,Registered,0
+1320,B,R3,M10,Minority P,Child,M,Stable,Unregistered,0
+1321,B,R4,M11,Intermediary,Elder,F,Precarious,Registered,0
+1322,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+1323,B,R3,M8,Minority P,Child,F,Precarious,Unregistered,1
+1324,A,R1,M2,Intermediary,Elder,M,Precarious,Registered,1
+1325,A,R2,M7,Majority,Child,F,Stable,Registered,0
+1326,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+1327,A,R2,M6,Majority,Elder,M,Stable,Registered,0
+1328,A,R2,M6,Majority,Child,F,Precarious,Registered,0
+1329,A,R1,M3,Majority,Elder,F,Stable,Registered,1
+1330,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+1331,A,R2,M6,Majority,Adult,F,Precarious,Registered,0
+1332,B,R4,M11,Majority,Adult,F,Stable,Registered,1
+1333,A,R1,M1,Majority,Child,F,Stable,Registered,0
+1334,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1335,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+1336,A,R1,M2,Intermediary,Child,F,Precarious,Registered,1
+1337,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1338,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1339,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,1
+1340,A,R1,M1,Majority,Child,M,Stable,Registered,1
+1341,A,R2,M6,Majority,Adult,M,Precarious,Registered,0
+1342,A,R1,M1,Majority,Child,M,Stable,Registered,1
+1343,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1344,A,R1,M2,Majority,Adult,F,Stable,Registered,1
+1345,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+1346,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+1347,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1348,B,R3,M10,Majority,Adult,M,Stable,Unregistered,0
+1349,A,R2,M5,Majority,Child,M,Stable,Registered,0
+1350,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1351,A,R1,M2,Intermediary,Child,F,Stable,Unregistered,0
+1352,A,R1,M1,Majority,Child,F,Precarious,Registered,0
+1353,A,R2,M4,Minority R,Adult,M,Stable,Unregistered,0
+1354,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+1355,A,R2,M5,Intermediary,Adult,M,Stable,Unregistered,1
+1356,B,R3,M10,Intermediary,Adult,F,Precarious,Registered,0
+1357,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1358,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+1359,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1360,B,R4,M11,Majority,Elder,F,Precarious,Registered,1
+1361,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+1362,B,R3,M8,Majority,Adult,F,Stable,Unregistered,0
+1363,B,R3,M8,Minority P,Child,M,Stable,Registered,1
+1364,A,R1,M3,Intermediary,Adult,F,Stable,Registered,1
+1365,B,R3,M8,Minority P,Child,F,Precarious,Registered,1
+1366,B,R3,M8,Majority,Adult,M,Stable,Registered,0
+1367,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+1368,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1369,A,R2,M5,Minority P,Child,F,Stable,Unregistered,1
+1370,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+1371,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1372,B,R4,M11,Majority,Adult,M,Stable,Unregistered,0
+1373,A,R1,M1,Intermediary,Adult,F,Stable,Registered,1
+1374,A,R1,M3,Majority,Elder,M,Stable,Registered,0
+1375,B,R3,M10,Majority,Adult,M,Precarious,Registered,1
+1376,B,R3,M8,Minority P,Child,F,Stable,Registered,0
+1377,B,R4,M11,Majority,Child,F,Stable,Registered,0
+1378,A,R2,M6,Majority,Child,M,Stable,Registered,1
+1379,B,R3,M9,Minority P,Child,F,Precarious,Unregistered,1
+1380,A,R2,M6,Intermediary,Elder,M,Stable,Registered,0
+1381,B,R3,M10,Minority P,Adult,M,Precarious,Unregistered,0
+1382,A,R2,M7,Intermediary,Child,F,Stable,Unregistered,1
+1383,A,R2,M7,Minority P,Child,F,Stable,Registered,1
+1384,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+1385,B,R3,M10,Intermediary,Adult,F,Stable,Registered,0
+1386,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+1387,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+1388,A,R1,M2,Minority P,Adult,M,Precarious,Registered,1
+1389,B,R3,M8,Minority P,Child,M,Precarious,Registered,1
+1390,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1391,B,R3,M9,Intermediary,Child,M,Stable,Registered,1
+1392,A,R1,M1,Majority,Child,F,Stable,Registered,0
+1393,A,R2,M4,Majority,Child,F,Stable,Registered,1
+1394,A,R2,M6,Majority,Adult,M,Precarious,Registered,0
+1395,A,R1,M1,Majority,Elder,F,Stable,Registered,1
+1396,B,R4,M12,Majority,Adult,F,Stable,Unregistered,0
+1397,B,R4,M12,Minority P,Elder,F,Precarious,Unregistered,1
+1398,A,R1,M3,Majority,Child,F,Stable,Registered,1
+1399,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1400,A,R2,M4,Intermediary,Child,M,Precarious,Registered,0
+1401,A,R1,M3,Majority,Adult,M,Stable,Registered,1
+1402,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+1403,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+1404,B,R3,M9,Majority,Child,F,Stable,Registered,1
+1405,B,R3,M10,Intermediary,Child,M,Precarious,Registered,1
+1406,A,R1,M2,Intermediary,Child,F,Precarious,Registered,1
+1407,B,R3,M10,Intermediary,Child,M,Precarious,Unregistered,1
+1408,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1409,A,R1,M3,Majority,Child,M,Stable,Registered,1
+1410,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1411,A,R1,M1,Majority,Child,M,Stable,Registered,0
+1412,B,R3,M10,Intermediary,Child,M,Precarious,Registered,0
+1413,A,R1,M1,Majority,Child,M,Stable,Registered,1
+1414,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1415,A,R1,M1,Majority,Child,M,Stable,Registered,0
+1416,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+1417,A,R2,M7,Majority,Child,M,Stable,Unregistered,0
+1418,A,R1,M3,Intermediary,Child,F,Precarious,Registered,0
+1419,A,R2,M6,Majority,Child,F,Stable,Registered,0
+1420,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1421,B,R4,M12,Majority,Child,M,Stable,Registered,0
+1422,A,R1,M2,Majority,Child,F,Stable,Registered,1
+1423,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,1
+1424,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1425,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1426,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+1427,A,R2,M5,Majority,Adult,F,Stable,Unregistered,0
+1428,B,R3,M10,Majority,Elder,M,Precarious,Registered,0
+1429,A,R1,M1,Majority,Elder,M,Precarious,Registered,0
+1430,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1431,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+1432,B,R3,M10,Minority P,Adult,M,Precarious,Registered,1
+1433,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+1434,A,R2,M5,Intermediary,Elder,F,Precarious,Registered,0
+1435,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1436,A,R1,M2,Majority,Adult,F,Stable,Registered,1
+1437,A,R1,M2,Intermediary,Adult,F,Stable,Unregistered,1
+1438,A,R2,M6,Majority,Elder,M,Stable,Registered,0
+1439,A,R1,M3,Intermediary,Elder,F,Stable,Unregistered,0
+1440,B,R3,M9,Majority,Adult,M,Precarious,Registered,0
+1441,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+1442,A,R2,M6,Intermediary,Child,M,Precarious,Registered,1
+1443,A,R2,M6,Intermediary,Adult,F,Stable,Registered,1
+1444,B,R4,M12,Majority,Adult,M,Stable,Unregistered,1
+1445,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1446,A,R2,M6,Majority,Adult,F,Stable,Registered,1
+1447,B,R3,M8,Majority,Child,F,Stable,Registered,1
+1448,A,R2,M5,Intermediary,Adult,F,Stable,Registered,0
+1449,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+1450,B,R4,M12,Minority P,Child,F,Precarious,Unregistered,0
+1451,B,R4,M11,Majority,Adult,M,Stable,Registered,1
+1452,A,R2,M7,Majority,Adult,M,Stable,Registered,1
+1453,A,R1,M1,Majority,Adult,M,Precarious,Registered,1
+1454,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1455,B,R4,M11,Minority R,Adult,M,Precarious,Registered,1
+1456,B,R4,M12,Minority P,Child,M,Stable,Registered,1
+1457,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1458,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,1
+1459,B,R3,M8,Majority,Elder,F,Stable,Registered,0
+1460,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1461,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+1462,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+1463,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+1464,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+1465,B,R4,M12,Minority P,Child,M,Stable,Registered,1
+1466,B,R3,M8,Majority,Adult,F,Precarious,Registered,1
+1467,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1468,A,R1,M2,Intermediary,Adult,M,Precarious,Unregistered,1
+1469,A,R2,M6,Majority,Child,F,Precarious,Registered,1
+1470,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1471,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1472,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,1
+1473,A,R1,M1,Intermediary,Elder,M,Precarious,Registered,1
+1474,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1475,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1476,B,R3,M9,Majority,Adult,F,Stable,Registered,1
+1477,B,R3,M10,Minority P,Adult,F,Stable,Registered,1
+1478,B,R4,M12,Majority,Child,F,Stable,Registered,1
+1479,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,1
+1480,B,R3,M8,Majority,Adult,F,Precarious,Registered,1
+1481,B,R4,M11,Majority,Adult,M,Precarious,Registered,0
+1482,B,R3,M10,Majority,Child,M,Stable,Registered,0
+1483,B,R4,M11,Majority,Adult,M,Precarious,Registered,0
+1484,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1485,B,R4,M11,Majority,Child,F,Precarious,Registered,0
+1486,A,R1,M1,Majority,Adult,M,Precarious,Unregistered,0
+1487,A,R1,M2,Majority,Child,F,Stable,Registered,1
+1488,B,R3,M9,Intermediary,Child,F,Stable,Registered,0
+1489,B,R4,M12,Majority,Child,M,Stable,Registered,0
+1490,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1491,B,R3,M10,Majority,Adult,F,Stable,Unregistered,0
+1492,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+1493,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+1494,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+1495,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+1496,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1497,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1498,A,R2,M7,Intermediary,Elder,M,Stable,Registered,0
+1499,A,R2,M6,Majority,Adult,M,Stable,Unregistered,0
+1500,A,R1,M3,Intermediary,Elder,M,Stable,Unregistered,0
+1501,B,R4,M11,Majority,Child,F,Stable,Registered,0
+1502,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,1
+1503,B,R3,M8,Minority P,Elder,M,Precarious,Unregistered,1
+1504,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1505,A,R2,M6,Intermediary,Child,M,Precarious,Unregistered,0
+1506,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+1507,A,R2,M4,Intermediary,Child,F,Stable,Registered,1
+1508,B,R4,M12,Majority,Child,M,Stable,Registered,0
+1509,B,R3,M10,Majority,Child,M,Stable,Unregistered,0
+1510,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,0
+1511,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+1512,A,R2,M7,Intermediary,Child,M,Stable,Registered,1
+1513,A,R2,M6,Majority,Child,M,Precarious,Registered,1
+1514,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+1515,A,R1,M1,Intermediary,Adult,M,Stable,Unregistered,1
+1516,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1517,A,R1,M1,Majority,Child,M,Stable,Registered,1
+1518,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,1
+1519,A,R2,M5,Majority,Child,M,Precarious,Registered,1
+1520,A,R2,M6,Majority,Elder,F,Precarious,Registered,1
+1521,B,R3,M9,Majority,Adult,F,Stable,Unregistered,0
+1522,B,R4,M11,Intermediary,Adult,F,Stable,Registered,0
+1523,A,R2,M5,Majority,Child,M,Precarious,Registered,0
+1524,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+1525,A,R2,M6,Majority,Child,M,Stable,Registered,0
+1526,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1527,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1528,A,R1,M2,Intermediary,Adult,F,Precarious,Unregistered,0
+1529,A,R1,M2,Minority R,Adult,M,Precarious,Registered,0
+1530,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1531,A,R2,M6,Majority,Child,M,Stable,Registered,0
+1532,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1533,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+1534,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1535,B,R3,M8,Majority,Child,F,Stable,Registered,1
+1536,A,R1,M3,Intermediary,Adult,F,Stable,Registered,0
+1537,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+1538,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+1539,A,R1,M1,Majority,Elder,M,Precarious,Registered,0
+1540,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1541,A,R2,M7,Majority,Child,M,Stable,Registered,1
+1542,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1543,A,R1,M1,Majority,Child,M,Stable,Registered,0
+1544,A,R2,M5,Majority,Elder,F,Stable,Registered,0
+1545,B,R3,M8,Majority,Child,M,Stable,Registered,1
+1546,B,R4,M11,Majority,Child,F,Stable,Registered,0
+1547,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+1548,A,R1,M1,Majority,Adult,F,Stable,Registered,1
+1549,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+1550,B,R3,M10,Intermediary,Adult,M,Stable,Registered,0
+1551,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+1552,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+1553,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+1554,A,R2,M6,Majority,Elder,M,Stable,Registered,0
+1555,A,R2,M6,Majority,Child,M,Stable,Registered,1
+1556,A,R2,M5,Majority,Child,M,Stable,Registered,1
+1557,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+1558,A,R2,M5,Majority,Adult,M,Precarious,Registered,0
+1559,A,R1,M3,Intermediary,Child,F,Stable,Unregistered,1
+1560,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1561,A,R2,M6,Intermediary,Child,F,Stable,Unregistered,1
+1562,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+1563,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1564,B,R3,M8,Intermediary,Adult,F,Stable,Registered,0
+1565,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+1566,B,R3,M9,Majority,Child,M,Stable,Registered,0
+1567,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+1568,A,R1,M1,Minority P,Child,F,Precarious,Registered,1
+1569,B,R3,M10,Majority,Adult,F,Precarious,Unregistered,1
+1570,A,R1,M2,Majority,Adult,M,Stable,Registered,1
+1571,B,R3,M8,Minority P,Adult,M,Precarious,Registered,0
+1572,B,R3,M8,Intermediary,Adult,F,Precarious,Registered,1
+1573,B,R3,M8,Majority,Adult,F,Precarious,Registered,0
+1574,A,R2,M6,Majority,Child,M,Precarious,Registered,0
+1575,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1576,B,R3,M9,Minority R,Child,F,Precarious,Unregistered,1
+1577,A,R1,M3,Intermediary,Child,F,Stable,Registered,1
+1578,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+1579,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+1580,A,R2,M6,Intermediary,Adult,M,Stable,Unregistered,1
+1581,B,R3,M10,Minority P,Adult,M,Precarious,Registered,0
+1582,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+1583,B,R3,M8,Minority P,Adult,M,Precarious,Registered,1
+1584,B,R4,M12,Majority,Child,F,Stable,Registered,1
+1585,A,R2,M7,Majority,Elder,F,Precarious,Registered,1
+1586,B,R3,M10,Intermediary,Child,F,Stable,Registered,0
+1587,B,R4,M11,Majority,Child,F,Stable,Registered,1
+1588,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+1589,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,0
+1590,A,R1,M1,Intermediary,Elder,M,Precarious,Registered,1
+1591,B,R4,M12,Majority,Adult,M,Precarious,Registered,1
+1592,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+1593,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+1594,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+1595,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+1596,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1597,A,R1,M1,Majority,Child,F,Precarious,Registered,0
+1598,A,R1,M1,Intermediary,Elder,M,Stable,Unregistered,0
+1599,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1600,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1601,A,R2,M6,Majority,Elder,M,Stable,Registered,1
+1602,B,R4,M12,Minority P,Child,F,Stable,Registered,1
+1603,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+1604,A,R1,M3,Intermediary,Child,M,Precarious,Registered,1
+1605,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1606,B,R3,M10,Minority P,Child,F,Precarious,Registered,1
+1607,B,R4,M12,Majority,Elder,M,Precarious,Registered,0
+1608,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+1609,B,R3,M10,Minority P,Adult,F,Precarious,Unregistered,1
+1610,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+1611,B,R4,M11,Majority,Child,M,Stable,Registered,1
+1612,A,R2,M5,Majority,Child,M,Precarious,Unregistered,1
+1613,A,R2,M5,Majority,Adult,M,Precarious,Registered,1
+1614,A,R2,M7,Majority,Adult,M,Precarious,Registered,0
+1615,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1616,B,R3,M10,Majority,Adult,F,Stable,Registered,1
+1617,A,R1,M1,Majority,Child,M,Precarious,Registered,1
+1618,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+1619,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+1620,B,R3,M8,Majority,Adult,M,Precarious,Registered,0
+1621,A,R2,M6,Majority,Elder,F,Stable,Registered,0
+1622,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+1623,B,R4,M11,Majority,Child,M,Stable,Registered,1
+1624,B,R3,M8,Majority,Elder,M,Precarious,Registered,1
+1625,B,R3,M10,Majority,Adult,M,Stable,Unregistered,1
+1626,A,R1,M1,Majority,Child,F,Stable,Registered,0
+1627,A,R2,M5,Majority,Adult,M,Precarious,Registered,0
+1628,B,R3,M8,Majority,Adult,M,Stable,Unregistered,0
+1629,B,R3,M8,Minority P,Elder,M,Precarious,Unregistered,1
+1630,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1631,B,R3,M10,Minority R,Adult,F,Precarious,Unregistered,1
+1632,B,R3,M8,Majority,Child,M,Stable,Registered,0
+1633,A,R2,M6,Minority P,Adult,F,Precarious,Registered,0
+1634,B,R4,M12,Intermediary,Adult,F,Stable,Registered,0
+1635,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+1636,A,R1,M2,Intermediary,Child,F,Precarious,Unregistered,0
+1637,A,R1,M1,Majority,Adult,M,Stable,Unregistered,1
+1638,A,R1,M1,Majority,Elder,M,Stable,Registered,0
+1639,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+1640,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+1641,A,R2,M4,Majority,Child,M,Stable,Registered,0
+1642,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1643,A,R1,M3,Majority,Child,M,Precarious,Registered,0
+1644,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1645,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+1646,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1647,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1648,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,0
+1649,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1650,B,R4,M12,Majority,Child,F,Precarious,Registered,1
+1651,A,R1,M2,Majority,Child,M,Stable,Registered,1
+1652,B,R3,M8,Majority,Adult,F,Stable,Unregistered,1
+1653,B,R3,M10,Minority P,Adult,M,Precarious,Unregistered,1
+1654,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+1655,A,R1,M3,Majority,Child,F,Stable,Registered,1
+1656,B,R3,M10,Intermediary,Adult,M,Precarious,Unregistered,0
+1657,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+1658,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+1659,A,R1,M3,Intermediary,Child,F,Stable,Unregistered,1
+1660,A,R1,M1,Majority,Elder,F,Stable,Registered,0
+1661,B,R3,M9,Intermediary,Adult,F,Stable,Registered,1
+1662,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+1663,A,R1,M3,Majority,Elder,F,Stable,Registered,1
+1664,B,R4,M12,Majority,Elder,M,Precarious,Registered,1
+1665,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+1666,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1667,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1668,B,R4,M12,Majority,Child,F,Precarious,Registered,0
+1669,A,R2,M6,Majority,Adult,F,Precarious,Registered,0
+1670,B,R4,M11,Majority,Adult,M,Precarious,Registered,1
+1671,A,R1,M3,Intermediary,Child,M,Precarious,Registered,1
+1672,B,R4,M11,Majority,Child,M,Precarious,Registered,0
+1673,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1674,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+1675,A,R2,M7,Intermediary,Adult,M,Precarious,Registered,0
+1676,B,R4,M12,Intermediary,Child,F,Stable,Unregistered,0
+1677,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+1678,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+1679,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+1680,A,R1,M2,Intermediary,Adult,M,Precarious,Unregistered,0
+1681,A,R2,M7,Majority,Child,M,Precarious,Registered,0
+1682,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,1
+1683,B,R3,M10,Minority P,Elder,F,Stable,Registered,1
+1684,A,R2,M4,Intermediary,Adult,F,Stable,Unregistered,0
+1685,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+1686,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1687,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+1688,A,R1,M3,Majority,Child,F,Stable,Registered,1
+1689,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+1690,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1691,B,R3,M8,Intermediary,Elder,M,Precarious,Registered,1
+1692,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+1693,A,R2,M7,Intermediary,Elder,F,Stable,Registered,0
+1694,A,R2,M6,Majority,Elder,F,Stable,Registered,1
+1695,B,R4,M12,Majority,Elder,F,Stable,Registered,0
+1696,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1697,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+1698,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+1699,A,R2,M7,Majority,Child,M,Stable,Registered,0
+1700,A,R2,M6,Majority,Child,M,Stable,Registered,1
+1701,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+1702,B,R3,M10,Intermediary,Child,F,Stable,Registered,0
+1703,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+1704,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+1705,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+1706,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+1707,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1708,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+1709,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1710,A,R1,M3,Minority P,Adult,M,Precarious,Registered,1
+1711,A,R1,M1,Majority,Child,M,Stable,Registered,0
+1712,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1713,B,R4,M12,Intermediary,Adult,F,Stable,Registered,0
+1714,B,R3,M8,Intermediary,Adult,M,Stable,Registered,0
+1715,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+1716,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,1
+1717,A,R2,M7,Intermediary,Child,F,Stable,Registered,1
+1718,B,R3,M9,Intermediary,Child,F,Precarious,Registered,1
+1719,B,R4,M11,Intermediary,Adult,F,Precarious,Registered,0
+1720,A,R1,M1,Majority,Child,F,Stable,Registered,0
+1721,B,R4,M12,Majority,Child,M,Stable,Registered,0
+1722,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+1723,B,R3,M10,Minority P,Adult,F,Precarious,Unregistered,0
+1724,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1725,B,R3,M10,Majority,Adult,F,Precarious,Registered,0
+1726,A,R2,M5,Intermediary,Child,M,Stable,Unregistered,0
+1727,B,R4,M12,Intermediary,Child,M,Stable,Registered,0
+1728,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1729,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1730,B,R3,M8,Majority,Child,F,Stable,Registered,1
+1731,B,R3,M8,Minority R,Child,M,Precarious,Registered,1
+1732,B,R4,M12,Majority,Child,M,Stable,Registered,1
+1733,A,R2,M6,Intermediary,Child,M,Stable,Registered,1
+1734,A,R1,M1,Intermediary,Adult,F,Precarious,Registered,0
+1735,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1736,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+1737,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+1738,A,R1,M3,Intermediary,Child,F,Stable,Registered,1
+1739,B,R3,M10,Majority,Child,F,Precarious,Registered,0
+1740,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+1741,A,R1,M2,Majority,Elder,F,Precarious,Registered,1
+1742,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+1743,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1744,A,R2,M5,Majority,Child,F,Stable,Registered,1
+1745,A,R2,M5,Majority,Child,M,Precarious,Registered,0
+1746,A,R1,M2,Majority,Child,F,Precarious,Registered,1
+1747,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+1748,A,R2,M6,Minority P,Adult,F,Precarious,Unregistered,1
+1749,B,R3,M10,Intermediary,Elder,M,Stable,Unregistered,0
+1750,A,R1,M1,Intermediary,Child,M,Precarious,Unregistered,0
+1751,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+1752,A,R1,M3,Intermediary,Adult,F,Stable,Registered,0
+1753,A,R2,M6,Majority,Child,M,Stable,Registered,0
+1754,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+1755,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+1756,B,R3,M8,Intermediary,Child,M,Precarious,Registered,1
+1757,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+1758,A,R1,M3,Intermediary,Elder,M,Stable,Registered,0
+1759,A,R1,M1,Intermediary,Child,F,Stable,Registered,1
+1760,A,R2,M6,Majority,Child,M,Stable,Registered,1
+1761,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,0
+1762,A,R1,M1,Majority,Elder,F,Precarious,Registered,1
+1763,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1764,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+1765,B,R4,M11,Majority,Adult,M,Precarious,Registered,1
+1766,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1767,A,R2,M5,Intermediary,Adult,F,Stable,Registered,0
+1768,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+1769,B,R4,M11,Minority P,Adult,F,Precarious,Registered,1
+1770,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1771,B,R3,M8,Majority,Adult,F,Precarious,Registered,1
+1772,A,R1,M1,Majority,Child,M,Stable,Registered,0
+1773,A,R1,M3,Majority,Child,M,Stable,Registered,0
+1774,A,R1,M2,Majority,Child,F,Stable,Registered,0
+1775,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+1776,B,R3,M8,Majority,Child,M,Stable,Registered,0
+1777,B,R3,M9,Majority,Adult,M,Stable,Registered,0
+1778,B,R3,M10,Majority,Adult,F,Stable,Registered,1
+1779,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+1780,A,R1,M3,Majority,Child,M,Stable,Registered,0
+1781,B,R4,M11,Majority,Child,F,Precarious,Registered,1
+1782,B,R3,M10,Intermediary,Adult,F,Stable,Unregistered,0
+1783,A,R1,M3,Intermediary,Adult,M,Stable,Unregistered,1
+1784,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+1785,B,R4,M12,Majority,Child,F,Stable,Registered,1
+1786,B,R3,M10,Majority,Elder,M,Stable,Unregistered,1
+1787,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+1788,B,R3,M10,Majority,Child,F,Precarious,Registered,0
+1789,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+1790,A,R2,M5,Majority,Child,F,Precarious,Registered,0
+1791,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,0
+1792,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+1793,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+1794,B,R3,M8,Intermediary,Adult,F,Precarious,Registered,1
+1795,B,R4,M11,Majority,Child,F,Stable,Registered,0
+1796,B,R4,M12,Intermediary,Adult,F,Precarious,Registered,1
+1797,B,R3,M8,Minority R,Adult,M,Precarious,Unregistered,1
+1798,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+1799,A,R2,M5,Majority,Child,F,Stable,Unregistered,0
+1800,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1801,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+1802,B,R4,M12,Majority,Child,F,Precarious,Registered,0
+1803,A,R1,M2,Intermediary,Child,F,Precarious,Registered,1
+1804,B,R4,M12,Intermediary,Adult,F,Stable,Unregistered,0
+1805,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+1806,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+1807,A,R1,M3,Majority,Adult,F,Stable,Registered,1
+1808,B,R3,M10,Intermediary,Adult,F,Stable,Unregistered,1
+1809,B,R4,M12,Minority R,Adult,F,Precarious,Unregistered,1
+1810,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1811,A,R2,M5,Minority P,Adult,M,Precarious,Registered,0
+1812,A,R2,M6,Intermediary,Adult,F,Stable,Registered,0
+1813,A,R1,M2,Majority,Elder,F,Stable,Registered,1
+1814,A,R1,M3,Majority,Child,M,Stable,Registered,0
+1815,A,R1,M2,Intermediary,Child,M,Precarious,Registered,0
+1816,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+1817,A,R2,M4,Majority,Child,M,Stable,Registered,1
+1818,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1819,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+1820,A,R1,M2,Majority,Elder,F,Stable,Registered,0
+1821,A,R1,M3,Intermediary,Adult,F,Stable,Registered,1
+1822,A,R1,M1,Majority,Adult,M,Precarious,Registered,1
+1823,B,R3,M8,Minority P,Child,F,Precarious,Registered,0
+1824,B,R4,M12,Majority,Child,F,Stable,Registered,0
+1825,A,R1,M1,Intermediary,Child,F,Stable,Unregistered,0
+1826,A,R1,M3,Majority,Elder,F,Stable,Registered,0
+1827,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+1828,A,R2,M6,Majority,Child,F,Stable,Registered,0
+1829,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1830,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1831,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+1832,A,R2,M7,Minority P,Elder,F,Stable,Registered,0
+1833,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+1834,A,R1,M3,Majority,Child,M,Precarious,Registered,0
+1835,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1836,A,R1,M3,Intermediary,Elder,F,Stable,Registered,0
+1837,B,R4,M12,Majority,Child,F,Stable,Registered,1
+1838,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1839,B,R3,M8,Majority,Child,F,Stable,Unregistered,0
+1840,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+1841,A,R2,M7,Majority,Elder,F,Stable,Registered,1
+1842,A,R2,M6,Majority,Adult,F,Stable,Registered,1
+1843,A,R2,M6,Majority,Adult,M,Stable,Registered,1
+1844,B,R3,M8,Majority,Adult,M,Precarious,Registered,1
+1845,B,R3,M8,Minority P,Child,F,Stable,Registered,1
+1846,B,R3,M10,Majority,Child,F,Precarious,Registered,0
+1847,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+1848,A,R2,M7,Majority,Adult,F,Stable,Registered,0
+1849,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1850,B,R3,M9,Majority,Adult,M,Precarious,Registered,1
+1851,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1852,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+1853,A,R2,M4,Majority,Child,F,Precarious,Registered,0
+1854,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+1855,A,R2,M5,Majority,Adult,M,Precarious,Registered,0
+1856,A,R1,M3,Intermediary,Child,F,Precarious,Registered,0
+1857,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1858,B,R4,M12,Majority,Child,M,Stable,Registered,0
+1859,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+1860,A,R2,M6,Minority P,Child,M,Stable,Registered,1
+1861,B,R3,M8,Intermediary,Child,M,Precarious,Registered,0
+1862,B,R4,M12,Majority,Adult,M,Stable,Registered,1
+1863,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,1
+1864,A,R2,M5,Majority,Child,M,Precarious,Registered,1
+1865,A,R1,M2,Majority,Child,M,Stable,Registered,0
+1866,B,R4,M12,Intermediary,Adult,M,Precarious,Unregistered,0
+1867,B,R3,M8,Majority,Child,F,Stable,Unregistered,0
+1868,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+1869,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+1870,A,R1,M3,Majority,Child,M,Precarious,Unregistered,1
+1871,B,R3,M9,Minority P,Adult,M,Precarious,Registered,0
+1872,A,R1,M1,Majority,Child,F,Stable,Registered,0
+1873,B,R4,M11,Majority,Adult,M,Stable,Registered,1
+1874,B,R3,M8,Intermediary,Child,M,Precarious,Unregistered,1
+1875,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+1876,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+1877,B,R3,M8,Majority,Child,F,Stable,Unregistered,1
+1878,B,R3,M10,Minority P,Child,M,Precarious,Registered,0
+1879,B,R3,M8,Majority,Elder,M,Stable,Registered,1
+1880,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+1881,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1882,A,R1,M1,Majority,Child,M,Stable,Registered,0
+1883,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+1884,B,R4,M11,Majority,Adult,M,Stable,Registered,1
+1885,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+1886,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+1887,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1888,A,R1,M3,Majority,Child,M,Stable,Registered,1
+1889,A,R1,M1,Majority,Child,F,Stable,Registered,0
+1890,B,R4,M11,Majority,Adult,F,Stable,Registered,1
+1891,B,R4,M12,Minority P,Adult,F,Precarious,Unregistered,0
+1892,A,R2,M6,Majority,Child,F,Stable,Registered,1
+1893,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+1894,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1895,B,R3,M8,Minority P,Adult,F,Precarious,Unregistered,1
+1896,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1897,A,R2,M7,Majority,Child,M,Stable,Registered,0
+1898,B,R3,M9,Majority,Adult,M,Stable,Registered,0
+1899,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1900,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+1901,B,R3,M10,Majority,Child,M,Stable,Registered,0
+1902,A,R1,M2,Majority,Child,M,Stable,Registered,0
+1903,B,R3,M9,Majority,Child,M,Stable,Registered,1
+1904,A,R2,M6,Majority,Elder,F,Stable,Registered,0
+1905,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+1906,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+1907,B,R4,M12,Intermediary,Child,F,Stable,Registered,1
+1908,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+1909,A,R1,M2,Majority,Adult,F,Precarious,Registered,1
+1910,B,R3,M10,Majority,Child,F,Precarious,Registered,0
+1911,A,R2,M6,Majority,Child,F,Stable,Registered,0
+1912,A,R1,M2,Majority,Child,M,Precarious,Registered,0
+1913,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1914,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+1915,B,R4,M11,Majority,Adult,M,Stable,Unregistered,1
+1916,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+1917,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+1918,B,R3,M10,Intermediary,Child,M,Precarious,Registered,0
+1919,B,R3,M8,Majority,Child,F,Stable,Registered,0
+1920,B,R3,M10,Minority R,Child,F,Precarious,Unregistered,1
+1921,A,R1,M2,Majority,Elder,F,Stable,Unregistered,1
+1922,A,R1,M2,Majority,Child,M,Precarious,Registered,0
+1923,B,R4,M11,Majority,Adult,M,Precarious,Unregistered,0
+1924,B,R3,M8,Intermediary,Child,F,Stable,Registered,0
+1925,B,R3,M10,Majority,Child,F,Stable,Registered,0
+1926,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1927,A,R1,M1,Intermediary,Child,M,Stable,Unregistered,0
+1928,A,R2,M6,Intermediary,Elder,M,Stable,Registered,0
+1929,B,R3,M10,Majority,Child,M,Precarious,Registered,0
+1930,B,R4,M12,Majority,Child,M,Stable,Registered,0
+1931,B,R4,M11,Minority P,Child,F,Precarious,Registered,1
+1932,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+1933,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1934,A,R2,M5,Majority,Adult,M,Stable,Registered,1
+1935,A,R2,M6,Majority,Adult,F,Precarious,Registered,1
+1936,A,R1,M1,Majority,Child,F,Stable,Registered,0
+1937,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1938,A,R2,M6,Intermediary,Child,M,Precarious,Registered,0
+1939,B,R3,M8,Minority P,Child,M,Precarious,Registered,1
+1940,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+1941,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1942,A,R1,M3,Intermediary,Adult,F,Stable,Registered,1
+1943,B,R4,M11,Majority,Child,F,Stable,Registered,1
+1944,A,R1,M3,Majority,Child,F,Stable,Registered,0
+1945,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1946,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+1947,A,R1,M1,Minority P,Adult,M,Precarious,Unregistered,0
+1948,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+1949,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+1950,A,R1,M3,Intermediary,Adult,F,Stable,Registered,0
+1951,B,R3,M9,Majority,Child,F,Stable,Unregistered,0
+1952,A,R2,M5,Majority,Child,F,Stable,Registered,1
+1953,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+1954,A,R2,M7,Minority P,Adult,F,Precarious,Registered,0
+1955,A,R2,M5,Intermediary,Child,F,Stable,Registered,0
+1956,A,R1,M2,Minority P,Adult,F,Precarious,Registered,1
+1957,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1958,B,R4,M11,Majority,Elder,F,Stable,Registered,1
+1959,B,R3,M10,Minority P,Adult,M,Precarious,Unregistered,0
+1960,B,R3,M10,Majority,Adult,F,Stable,Registered,1
+1961,B,R3,M10,Minority P,Adult,M,Precarious,Unregistered,0
+1962,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+1963,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+1964,A,R2,M6,Intermediary,Child,M,Stable,Registered,1
+1965,B,R3,M8,Intermediary,Adult,M,Precarious,Registered,0
+1966,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+1967,A,R1,M1,Majority,Adult,M,Precarious,Registered,1
+1968,B,R3,M10,Minority P,Adult,F,Stable,Unregistered,0
+1969,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+1970,B,R3,M8,Majority,Child,M,Stable,Registered,0
+1971,A,R1,M1,Majority,Elder,F,Precarious,Registered,1
+1972,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+1973,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+1974,B,R4,M12,Majority,Adult,M,Stable,Registered,1
+1975,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+1976,A,R1,M2,Majority,Child,M,Precarious,Registered,0
+1977,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+1978,B,R3,M10,Minority P,Adult,M,Precarious,Registered,0
+1979,A,R1,M1,Intermediary,Child,F,Stable,Registered,1
+1980,A,R1,M2,Intermediary,Elder,F,Stable,Registered,0
+1981,B,R3,M8,Minority P,Child,F,Stable,Unregistered,1
+1982,B,R3,M10,Minority P,Child,M,Precarious,Registered,1
+1983,B,R3,M9,Majority,Child,M,Stable,Registered,0
+1984,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+1985,A,R1,M2,Intermediary,Elder,F,Stable,Registered,1
+1986,B,R4,M11,Majority,Child,F,Stable,Registered,0
+1987,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+1988,B,R4,M12,Majority,Elder,M,Precarious,Registered,1
+1989,A,R1,M2,Majority,Child,F,Stable,Registered,1
+1990,B,R4,M11,Majority,Adult,F,Stable,Registered,1
+1991,A,R2,M6,Intermediary,Child,F,Precarious,Registered,1
+1992,B,R4,M12,Majority,Child,F,Stable,Unregistered,1
+1993,B,R4,M11,Majority,Child,M,Stable,Registered,0
+1994,A,R1,M2,Majority,Adult,F,Stable,Unregistered,0
+1995,B,R4,M12,Intermediary,Adult,M,Precarious,Unregistered,1
+1996,B,R3,M10,Intermediary,Adult,F,Precarious,Unregistered,1
+1997,B,R3,M10,Minority P,Adult,M,Precarious,Unregistered,1
+1998,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+1999,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+2000,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+2001,A,R2,M6,Majority,Child,F,Stable,Registered,0
+2002,B,R4,M11,Majority,Child,M,Precarious,Registered,1
+2003,A,R2,M7,Intermediary,Child,F,Precarious,Registered,0
+2004,B,R3,M8,Minority P,Child,F,Precarious,Unregistered,1
+2005,A,R1,M3,Majority,Adult,M,Precarious,Registered,1
+2006,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2007,A,R1,M1,Majority,Child,F,Precarious,Registered,0
+2008,B,R4,M11,Intermediary,Elder,F,Stable,Unregistered,1
+2009,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2010,B,R4,M12,Intermediary,Child,M,Stable,Registered,0
+2011,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2012,A,R1,M3,Majority,Adult,F,Stable,Registered,1
+2013,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2014,B,R3,M10,Majority,Elder,F,Precarious,Unregistered,1
+2015,B,R3,M10,Minority R,Elder,F,Precarious,Unregistered,1
+2016,B,R3,M9,Majority,Adult,F,Stable,Registered,0
+2017,B,R4,M11,Majority,Child,F,Stable,Registered,1
+2018,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+2019,A,R1,M2,Intermediary,Adult,M,Stable,Unregistered,0
+2020,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2021,B,R4,M11,Majority,Adult,F,Precarious,Unregistered,0
+2022,B,R3,M9,Majority,Child,M,Stable,Registered,0
+2023,B,R4,M12,Majority,Adult,F,Stable,Unregistered,0
+2024,B,R3,M8,Majority,Child,F,Precarious,Registered,0
+2025,B,R3,M8,Majority,Child,M,Stable,Registered,0
+2026,A,R1,M2,Minority P,Adult,F,Stable,Unregistered,1
+2027,A,R1,M1,Majority,Child,F,Precarious,Registered,0
+2028,B,R3,M10,Majority,Adult,M,Precarious,Registered,1
+2029,B,R3,M9,Minority P,Adult,F,Precarious,Unregistered,1
+2030,A,R2,M5,Majority,Child,F,Stable,Registered,0
+2031,A,R2,M6,Majority,Child,M,Stable,Registered,0
+2032,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+2033,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2034,A,R1,M2,Intermediary,Child,F,Precarious,Registered,0
+2035,A,R1,M3,Majority,Adult,M,Precarious,Registered,1
+2036,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+2037,A,R1,M3,Majority,Elder,M,Precarious,Registered,0
+2038,A,R1,M2,Majority,Child,F,Stable,Registered,1
+2039,B,R4,M12,Majority,Child,F,Stable,Unregistered,1
+2040,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+2041,B,R3,M8,Majority,Adult,M,Stable,Unregistered,0
+2042,B,R3,M10,Majority,Adult,F,Stable,Unregistered,1
+2043,B,R4,M12,Majority,Elder,F,Stable,Registered,1
+2044,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2045,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+2046,B,R3,M8,Intermediary,Elder,M,Precarious,Registered,1
+2047,A,R2,M6,Majority,Child,M,Stable,Unregistered,0
+2048,B,R3,M8,Majority,Adult,F,Precarious,Registered,0
+2049,A,R2,M5,Minority P,Child,F,Precarious,Registered,1
+2050,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+2051,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+2052,A,R2,M7,Intermediary,Adult,M,Stable,Registered,0
+2053,A,R2,M4,Intermediary,Adult,M,Stable,Registered,0
+2054,B,R3,M8,Minority P,Adult,M,Precarious,Unregistered,1
+2055,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+2056,B,R4,M11,Intermediary,Child,F,Stable,Unregistered,0
+2057,A,R1,M1,Minority P,Adult,M,Precarious,Registered,0
+2058,B,R3,M10,Majority,Child,M,Stable,Unregistered,0
+2059,A,R1,M2,Majority,Child,M,Precarious,Registered,1
+2060,A,R1,M3,Intermediary,Child,M,Precarious,Registered,0
+2061,A,R1,M1,Intermediary,Child,F,Precarious,Registered,1
+2062,A,R1,M3,Majority,Child,F,Stable,Registered,0
+2063,A,R1,M2,Majority,Child,M,Precarious,Registered,0
+2064,A,R2,M7,Intermediary,Elder,F,Stable,Unregistered,0
+2065,B,R3,M8,Majority,Elder,M,Precarious,Registered,1
+2066,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2067,A,R1,M3,Majority,Child,F,Precarious,Registered,0
+2068,B,R4,M11,Intermediary,Adult,M,Precarious,Registered,0
+2069,A,R1,M1,Majority,Elder,F,Stable,Registered,0
+2070,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+2071,B,R3,M10,Intermediary,Adult,M,Precarious,Registered,1
+2072,A,R2,M4,Intermediary,Adult,M,Precarious,Registered,0
+2073,B,R4,M11,Majority,Child,M,Stable,Registered,0
+2074,A,R1,M2,Majority,Elder,F,Precarious,Registered,1
+2075,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+2076,A,R1,M2,Majority,Adult,F,Stable,Unregistered,1
+2077,B,R3,M10,Majority,Adult,M,Stable,Registered,1
+2078,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2079,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2080,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,0
+2081,A,R2,M6,Minority P,Child,M,Precarious,Unregistered,1
+2082,A,R2,M5,Majority,Elder,M,Precarious,Registered,1
+2083,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+2084,B,R3,M9,Majority,Child,M,Stable,Registered,0
+2085,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2086,B,R4,M11,Majority,Adult,F,Stable,Registered,1
+2087,A,R2,M5,Majority,Adult,M,Stable,Registered,1
+2088,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2089,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+2090,B,R4,M12,Majority,Elder,M,Stable,Registered,0
+2091,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2092,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+2093,A,R2,M6,Majority,Adult,M,Precarious,Registered,0
+2094,A,R1,M3,Intermediary,Elder,F,Precarious,Registered,1
+2095,B,R3,M8,Majority,Adult,F,Precarious,Registered,1
+2096,B,R3,M10,Intermediary,Child,M,Precarious,Registered,1
+2097,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+2098,A,R2,M6,Intermediary,Adult,F,Stable,Unregistered,1
+2099,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2100,A,R2,M6,Majority,Child,F,Stable,Registered,0
+2101,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+2102,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2103,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2104,B,R3,M10,Majority,Child,F,Precarious,Unregistered,0
+2105,B,R3,M10,Majority,Child,F,Precarious,Registered,0
+2106,B,R3,M8,Majority,Child,M,Stable,Registered,0
+2107,B,R4,M12,Majority,Adult,F,Precarious,Registered,0
+2108,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2109,A,R1,M1,Majority,Elder,F,Stable,Registered,1
+2110,A,R1,M1,Intermediary,Child,F,Stable,Registered,1
+2111,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+2112,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+2113,B,R4,M11,Majority,Elder,M,Stable,Registered,0
+2114,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2115,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2116,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2117,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2118,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+2119,B,R3,M10,Intermediary,Adult,M,Precarious,Registered,0
+2120,B,R4,M12,Majority,Child,F,Stable,Registered,0
+2121,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+2122,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+2123,B,R3,M10,Majority,Adult,M,Precarious,Unregistered,1
+2124,B,R4,M11,Majority,Child,F,Stable,Registered,1
+2125,A,R1,M1,Intermediary,Child,F,Precarious,Unregistered,0
+2126,A,R1,M1,Majority,Adult,F,Stable,Registered,1
+2127,B,R3,M8,Majority,Child,M,Stable,Registered,0
+2128,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2129,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2130,B,R4,M12,Majority,Child,F,Stable,Registered,1
+2131,B,R3,M9,Minority P,Child,M,Stable,Unregistered,0
+2132,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+2133,A,R1,M2,Majority,Adult,F,Precarious,Registered,1
+2134,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+2135,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2136,B,R3,M8,Minority R,Adult,F,Precarious,Unregistered,1
+2137,A,R1,M3,Intermediary,Child,M,Stable,Unregistered,0
+2138,B,R3,M8,Minority P,Adult,F,Precarious,Registered,1
+2139,B,R4,M12,Majority,Adult,M,Stable,Unregistered,0
+2140,A,R2,M6,Minority P,Child,M,Precarious,Unregistered,1
+2141,A,R2,M6,Majority,Child,F,Stable,Unregistered,0
+2142,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2143,B,R3,M9,Majority,Adult,F,Stable,Registered,0
+2144,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2145,B,R3,M10,Intermediary,Adult,M,Stable,Registered,1
+2146,A,R1,M1,Majority,Elder,F,Precarious,Unregistered,0
+2147,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2148,B,R3,M10,Majority,Elder,F,Stable,Unregistered,1
+2149,A,R2,M7,Majority,Child,F,Stable,Registered,0
+2150,A,R2,M6,Majority,Child,F,Stable,Registered,0
+2151,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2152,A,R2,M7,Minority P,Child,F,Precarious,Registered,0
+2153,B,R3,M10,Intermediary,Child,M,Precarious,Registered,1
+2154,B,R4,M12,Majority,Child,F,Stable,Unregistered,0
+2155,A,R1,M3,Majority,Elder,F,Precarious,Registered,1
+2156,B,R4,M12,Majority,Child,F,Stable,Registered,0
+2157,A,R2,M6,Majority,Elder,M,Stable,Registered,1
+2158,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+2159,A,R2,M6,Majority,Elder,M,Precarious,Registered,0
+2160,B,R3,M10,Minority P,Adult,M,Precarious,Registered,1
+2161,A,R1,M2,Minority P,Elder,M,Stable,Registered,0
+2162,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+2163,A,R1,M2,Majority,Child,F,Precarious,Registered,1
+2164,B,R4,M11,Majority,Child,F,Stable,Registered,1
+2165,A,R1,M1,Intermediary,Child,M,Stable,Unregistered,1
+2166,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+2167,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+2168,B,R3,M10,Majority,Adult,F,Precarious,Registered,0
+2169,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+2170,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+2171,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+2172,A,R1,M3,Majority,Child,F,Stable,Registered,1
+2173,A,R2,M5,Majority,Child,F,Stable,Unregistered,1
+2174,A,R2,M6,Majority,Child,F,Stable,Registered,1
+2175,B,R3,M10,Majority,Adult,F,Stable,Registered,1
+2176,B,R4,M12,Minority P,Adult,M,Precarious,Unregistered,1
+2177,B,R4,M12,Intermediary,Adult,M,Precarious,Unregistered,0
+2178,A,R1,M3,Intermediary,Child,M,Precarious,Registered,1
+2179,B,R3,M8,Minority P,Child,M,Precarious,Unregistered,1
+2180,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+2181,B,R3,M10,Minority P,Adult,F,Precarious,Registered,1
+2182,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2183,A,R2,M6,Majority,Child,M,Stable,Registered,0
+2184,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+2185,A,R2,M6,Intermediary,Child,M,Precarious,Registered,1
+2186,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+2187,A,R2,M5,Majority,Child,F,Precarious,Registered,1
+2188,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+2189,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+2190,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2191,B,R3,M10,Minority P,Child,F,Stable,Unregistered,0
+2192,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+2193,A,R2,M5,Majority,Child,F,Stable,Registered,0
+2194,A,R1,M1,Majority,Child,F,Stable,Unregistered,0
+2195,A,R2,M7,Majority,Elder,F,Stable,Registered,1
+2196,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+2197,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2198,A,R1,M3,Majority,Child,F,Stable,Registered,1
+2199,A,R2,M7,Majority,Elder,F,Stable,Unregistered,0
+2200,A,R1,M1,Majority,Adult,M,Precarious,Registered,1
+2201,B,R4,M11,Intermediary,Adult,M,Stable,Registered,0
+2202,A,R1,M3,Majority,Adult,F,Stable,Registered,1
+2203,A,R2,M6,Majority,Adult,M,Stable,Registered,1
+2204,A,R1,M2,Majority,Elder,M,Precarious,Registered,0
+2205,A,R1,M2,Intermediary,Adult,M,Stable,Unregistered,0
+2206,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2207,B,R3,M10,Majority,Child,M,Precarious,Unregistered,1
+2208,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2209,B,R4,M11,Majority,Child,M,Precarious,Registered,0
+2210,A,R1,M1,Intermediary,Child,M,Precarious,Registered,0
+2211,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+2212,A,R2,M4,Intermediary,Adult,M,Stable,Registered,0
+2213,B,R3,M10,Minority P,Adult,F,Precarious,Unregistered,0
+2214,B,R3,M9,Intermediary,Adult,M,Precarious,Unregistered,1
+2215,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+2216,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2217,B,R4,M12,Majority,Elder,F,Stable,Registered,0
+2218,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2219,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2220,A,R2,M6,Majority,Child,M,Stable,Registered,1
+2221,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+2222,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+2223,A,R1,M2,Intermediary,Child,F,Stable,Registered,1
+2224,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2225,B,R4,M11,Intermediary,Child,F,Stable,Registered,1
+2226,A,R1,M3,Majority,Adult,M,Precarious,Unregistered,1
+2227,A,R1,M3,Majority,Adult,F,Stable,Unregistered,1
+2228,A,R1,M2,Majority,Adult,M,Stable,Registered,1
+2229,A,R1,M3,Majority,Child,F,Stable,Registered,1
+2230,A,R1,M3,Intermediary,Adult,F,Stable,Registered,0
+2231,A,R2,M7,Majority,Adult,F,Stable,Registered,0
+2232,B,R3,M10,Majority,Elder,M,Stable,Registered,1
+2233,A,R2,M6,Majority,Elder,F,Precarious,Registered,0
+2234,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2235,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2236,A,R1,M1,Intermediary,Adult,M,Stable,Registered,1
+2237,B,R3,M10,Majority,Elder,M,Precarious,Registered,0
+2238,B,R4,M11,Majority,Child,F,Stable,Registered,0
+2239,A,R1,M2,Minority R,Child,M,Precarious,Unregistered,1
+2240,B,R3,M8,Majority,Adult,F,Stable,Registered,1
+2241,A,R1,M3,Intermediary,Child,F,Stable,Registered,1
+2242,B,R3,M10,Minority P,Adult,F,Precarious,Unregistered,1
+2243,B,R4,M12,Majority,Child,F,Precarious,Registered,0
+2244,B,R3,M9,Intermediary,Adult,F,Stable,Registered,0
+2245,B,R3,M8,Majority,Adult,F,Precarious,Unregistered,1
+2246,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+2247,A,R2,M5,Majority,Adult,M,Stable,Registered,1
+2248,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2249,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+2250,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+2251,B,R3,M10,Intermediary,Adult,F,Stable,Unregistered,0
+2252,B,R3,M10,Minority P,Adult,M,Stable,Registered,0
+2253,A,R2,M6,Majority,Child,M,Stable,Registered,0
+2254,A,R2,M4,Majority,Child,M,Stable,Unregistered,0
+2255,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+2256,B,R3,M10,Majority,Child,F,Stable,Registered,0
+2257,A,R2,M5,Majority,Child,M,Stable,Unregistered,0
+2258,A,R1,M1,Intermediary,Child,F,Stable,Unregistered,1
+2259,B,R4,M11,Majority,Adult,F,Stable,Registered,1
+2260,A,R2,M5,Majority,Elder,M,Stable,Registered,0
+2261,A,R1,M2,Majority,Elder,F,Stable,Registered,0
+2262,A,R2,M7,Majority,Child,F,Stable,Registered,1
+2263,B,R3,M10,Majority,Elder,F,Precarious,Registered,1
+2264,A,R1,M2,Minority R,Adult,M,Stable,Registered,1
+2265,B,R3,M10,Majority,Adult,F,Stable,Unregistered,1
+2266,A,R2,M6,Intermediary,Adult,F,Precarious,Unregistered,1
+2267,B,R3,M8,Majority,Child,F,Stable,Registered,1
+2268,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2269,A,R2,M6,Majority,Child,M,Precarious,Registered,1
+2270,A,R2,M5,Majority,Child,F,Precarious,Unregistered,1
+2271,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+2272,B,R4,M11,Majority,Adult,M,Precarious,Unregistered,0
+2273,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+2274,A,R2,M7,Majority,Child,M,Precarious,Registered,0
+2275,A,R1,M3,Majority,Adult,M,Stable,Unregistered,0
+2276,B,R4,M12,Intermediary,Adult,M,Precarious,Registered,0
+2277,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+2278,B,R3,M10,Majority,Adult,M,Stable,Registered,1
+2279,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2280,B,R3,M10,Intermediary,Adult,M,Precarious,Registered,0
+2281,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2282,B,R3,M9,Majority,Child,F,Stable,Registered,1
+2283,A,R1,M3,Majority,Child,M,Stable,Registered,1
+2284,A,R1,M3,Intermediary,Child,M,Stable,Registered,1
+2285,A,R2,M7,Majority,Adult,M,Precarious,Registered,0
+2286,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+2287,B,R4,M12,Majority,Adult,F,Precarious,Registered,0
+2288,B,R4,M11,Majority,Adult,F,Stable,Registered,1
+2289,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+2290,B,R4,M12,Intermediary,Adult,M,Precarious,Registered,1
+2291,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2292,B,R4,M12,Majority,Child,F,Precarious,Registered,0
+2293,A,R1,M3,Majority,Adult,F,Stable,Unregistered,0
+2294,A,R2,M5,Minority P,Adult,F,Precarious,Registered,1
+2295,B,R4,M11,Majority,Child,F,Precarious,Registered,1
+2296,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2297,A,R2,M7,Minority P,Adult,M,Stable,Registered,1
+2298,A,R2,M7,Majority,Child,M,Precarious,Registered,0
+2299,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2300,A,R1,M2,Intermediary,Child,M,Stable,Registered,1
+2301,A,R2,M4,Majority,Child,F,Stable,Registered,0
+2302,B,R4,M12,Intermediary,Child,F,Precarious,Registered,1
+2303,B,R3,M10,Minority R,Child,F,Stable,Unregistered,1
+2304,A,R2,M5,Majority,Adult,M,Stable,Unregistered,0
+2305,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2306,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2307,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2308,B,R4,M11,Majority,Child,M,Stable,Registered,0
+2309,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2310,B,R3,M10,Minority P,Child,F,Precarious,Registered,0
+2311,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2312,B,R3,M10,Majority,Child,F,Stable,Registered,0
+2313,B,R3,M8,Majority,Adult,M,Precarious,Registered,1
+2314,B,R3,M9,Majority,Child,M,Stable,Registered,0
+2315,A,R2,M6,Minority P,Adult,M,Stable,Unregistered,0
+2316,B,R3,M10,Minority R,Child,M,Stable,Unregistered,0
+2317,B,R3,M10,Intermediary,Adult,M,Precarious,Registered,0
+2318,A,R2,M5,Majority,Adult,F,Stable,Registered,1
+2319,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2320,B,R3,M8,Majority,Adult,M,Stable,Registered,1
+2321,A,R2,M7,Minority P,Adult,F,Precarious,Registered,1
+2322,A,R1,M1,Intermediary,Adult,F,Precarious,Registered,0
+2323,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2324,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+2325,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2326,A,R1,M2,Intermediary,Adult,M,Precarious,Unregistered,0
+2327,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+2328,A,R2,M6,Minority P,Child,F,Precarious,Unregistered,1
+2329,B,R3,M8,Majority,Adult,M,Stable,Registered,1
+2330,B,R3,M10,Majority,Child,F,Stable,Registered,0
+2331,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2332,B,R4,M12,Majority,Elder,M,Stable,Registered,1
+2333,B,R4,M11,Majority,Child,F,Precarious,Registered,1
+2334,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+2335,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+2336,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2337,A,R2,M7,Majority,Child,M,Stable,Unregistered,1
+2338,B,R3,M9,Minority P,Child,F,Stable,Registered,0
+2339,A,R1,M3,Majority,Adult,M,Stable,Unregistered,1
+2340,B,R4,M11,Majority,Child,M,Stable,Registered,0
+2341,A,R2,M5,Majority,Child,F,Precarious,Registered,0
+2342,B,R3,M8,Majority,Adult,M,Stable,Registered,0
+2343,B,R3,M10,Minority R,Child,F,Precarious,Unregistered,0
+2344,A,R1,M1,Majority,Adult,F,Precarious,Registered,1
+2345,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2346,A,R1,M1,Intermediary,Child,F,Precarious,Registered,1
+2347,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+2348,A,R1,M3,Majority,Adult,M,Precarious,Registered,0
+2349,B,R4,M12,Intermediary,Adult,F,Stable,Registered,0
+2350,B,R4,M12,Majority,Child,M,Stable,Registered,0
+2351,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+2352,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+2353,A,R2,M7,Majority,Adult,F,Precarious,Registered,0
+2354,A,R1,M2,Intermediary,Elder,M,Stable,Unregistered,0
+2355,A,R2,M7,Intermediary,Child,M,Precarious,Unregistered,1
+2356,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2357,B,R3,M8,Majority,Child,F,Stable,Registered,0
+2358,A,R1,M2,Intermediary,Child,F,Precarious,Registered,0
+2359,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+2360,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2361,B,R3,M8,Majority,Child,F,Stable,Registered,1
+2362,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2363,A,R2,M4,Majority,Adult,M,Stable,Registered,0
+2364,A,R1,M2,Majority,Adult,F,Stable,Registered,1
+2365,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+2366,B,R4,M11,Majority,Child,M,Precarious,Registered,0
+2367,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2368,A,R1,M1,Majority,Adult,M,Stable,Registered,1
+2369,A,R2,M4,Majority,Child,F,Stable,Unregistered,0
+2370,B,R4,M11,Majority,Adult,M,Stable,Unregistered,1
+2371,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2372,A,R2,M6,Majority,Adult,F,Stable,Unregistered,0
+2373,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+2374,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2375,B,R4,M12,Minority P,Adult,F,Precarious,Unregistered,1
+2376,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+2377,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2378,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+2379,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+2380,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+2381,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+2382,B,R4,M12,Majority,Elder,F,Precarious,Registered,1
+2383,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+2384,A,R1,M2,Majority,Child,M,Precarious,Registered,1
+2385,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2386,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2387,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2388,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2389,A,R2,M6,Minority P,Child,F,Precarious,Registered,0
+2390,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+2391,A,R1,M1,Intermediary,Adult,F,Stable,Unregistered,1
+2392,A,R2,M6,Majority,Child,F,Precarious,Registered,1
+2393,A,R1,M2,Intermediary,Adult,F,Precarious,Unregistered,0
+2394,A,R1,M3,Majority,Elder,M,Precarious,Registered,1
+2395,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+2396,B,R3,M8,Minority P,Child,M,Precarious,Unregistered,0
+2397,B,R3,M9,Minority R,Adult,F,Precarious,Unregistered,1
+2398,B,R3,M10,Majority,Child,F,Stable,Registered,1
+2399,A,R1,M2,Intermediary,Child,M,Precarious,Unregistered,1
+2400,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+2401,A,R1,M3,Majority,Elder,F,Stable,Registered,0
+2402,B,R3,M10,Majority,Child,M,Stable,Unregistered,0
+2403,A,R1,M1,Intermediary,Child,F,Precarious,Registered,0
+2404,A,R1,M3,Minority P,Child,M,Precarious,Registered,0
+2405,B,R3,M9,Minority R,Child,F,Precarious,Unregistered,1
+2406,B,R3,M10,Majority,Elder,M,Precarious,Registered,1
+2407,A,R2,M6,Majority,Child,M,Precarious,Registered,0
+2408,B,R3,M9,Minority R,Child,F,Precarious,Registered,1
+2409,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+2410,B,R3,M9,Minority R,Child,M,Precarious,Unregistered,1
+2411,B,R3,M8,Majority,Child,F,Stable,Registered,1
+2412,A,R1,M3,Intermediary,Child,F,Precarious,Registered,1
+2413,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+2414,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+2415,A,R2,M6,Intermediary,Elder,F,Stable,Registered,0
+2416,B,R4,M11,Intermediary,Adult,F,Precarious,Unregistered,1
+2417,A,R1,M1,Majority,Child,F,Stable,Registered,1
+2418,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2419,A,R2,M5,Majority,Child,M,Stable,Registered,0
+2420,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2421,B,R3,M10,Minority P,Adult,F,Precarious,Unregistered,0
+2422,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+2423,A,R2,M7,Intermediary,Adult,F,Precarious,Registered,1
+2424,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+2425,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2426,B,R3,M8,Intermediary,Elder,M,Precarious,Registered,0
+2427,B,R3,M8,Minority R,Elder,F,Precarious,Unregistered,0
+2428,B,R3,M8,Majority,Child,M,Stable,Registered,1
+2429,B,R3,M10,Intermediary,Child,M,Precarious,Unregistered,1
+2430,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2431,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2432,A,R2,M7,Majority,Child,F,Precarious,Registered,0
+2433,A,R1,M2,Majority,Child,M,Precarious,Registered,1
+2434,A,R2,M5,Minority P,Adult,M,Stable,Registered,0
+2435,A,R1,M3,Majority,Elder,M,Stable,Registered,0
+2436,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+2437,A,R2,M7,Majority,Child,F,Stable,Unregistered,0
+2438,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+2439,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+2440,B,R3,M10,Majority,Child,M,Stable,Registered,1
+2441,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+2442,A,R2,M6,Intermediary,Child,F,Precarious,Unregistered,1
+2443,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+2444,A,R2,M5,Intermediary,Adult,F,Precarious,Registered,0
+2445,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+2446,B,R3,M8,Majority,Adult,F,Precarious,Registered,0
+2447,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2448,B,R3,M10,Intermediary,Adult,F,Precarious,Registered,0
+2449,B,R4,M12,Majority,Elder,F,Precarious,Registered,0
+2450,A,R1,M1,Majority,Adult,F,Stable,Unregistered,1
+2451,B,R4,M11,Minority P,Adult,M,Stable,Registered,0
+2452,B,R4,M11,Majority,Child,F,Stable,Registered,1
+2453,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2454,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2455,B,R4,M12,Majority,Child,F,Stable,Registered,0
+2456,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2457,A,R2,M5,Minority P,Adult,F,Precarious,Unregistered,1
+2458,A,R2,M7,Majority,Child,F,Stable,Registered,1
+2459,B,R3,M9,Majority,Child,M,Stable,Registered,1
+2460,B,R3,M9,Majority,Adult,F,Precarious,Unregistered,1
+2461,A,R2,M5,Minority P,Adult,F,Precarious,Unregistered,1
+2462,A,R2,M5,Majority,Child,M,Precarious,Registered,0
+2463,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2464,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2465,B,R3,M10,Majority,Elder,M,Stable,Registered,0
+2466,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2467,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+2468,A,R2,M6,Majority,Elder,M,Stable,Registered,1
+2469,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2470,B,R4,M11,Majority,Adult,F,Precarious,Registered,0
+2471,A,R2,M6,Majority,Child,F,Stable,Registered,0
+2472,A,R2,M5,Majority,Child,F,Stable,Registered,0
+2473,B,R3,M9,Majority,Child,M,Stable,Registered,0
+2474,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+2475,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2476,A,R2,M6,Majority,Adult,F,Stable,Unregistered,0
+2477,A,R1,M2,Majority,Adult,F,Stable,Registered,1
+2478,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+2479,B,R3,M10,Minority P,Child,F,Precarious,Registered,1
+2480,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+2481,B,R3,M8,Intermediary,Adult,M,Stable,Registered,0
+2482,B,R3,M8,Majority,Child,M,Stable,Unregistered,0
+2483,A,R2,M7,Majority,Child,F,Precarious,Registered,1
+2484,B,R3,M10,Minority P,Child,M,Precarious,Registered,1
+2485,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2486,A,R2,M6,Majority,Adult,F,Stable,Unregistered,0
+2487,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2488,B,R3,M9,Majority,Child,F,Precarious,Unregistered,1
+2489,A,R2,M6,Majority,Child,M,Stable,Registered,0
+2490,A,R1,M3,Intermediary,Adult,M,Stable,Registered,1
+2491,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+2492,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2493,B,R3,M10,Majority,Child,M,Stable,Registered,1
+2494,A,R2,M7,Intermediary,Child,F,Stable,Unregistered,0
+2495,B,R3,M8,Minority R,Adult,F,Precarious,Unregistered,1
+2496,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+2497,B,R4,M12,Majority,Elder,M,Precarious,Registered,0
+2498,A,R2,M4,Majority,Child,M,Stable,Registered,0
+2499,A,R1,M3,Majority,Elder,F,Stable,Registered,0
+2500,A,R2,M5,Majority,Child,F,Stable,Unregistered,0
+2501,B,R4,M11,Majority,Child,F,Stable,Registered,1
+2502,A,R1,M3,Majority,Child,M,Precarious,Registered,0
+2503,B,R4,M11,Majority,Child,M,Stable,Registered,0
+2504,B,R3,M10,Intermediary,Adult,F,Stable,Registered,0
+2505,A,R1,M3,Intermediary,Adult,F,Stable,Registered,0
+2506,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2507,A,R2,M6,Majority,Adult,M,Precarious,Unregistered,0
+2508,A,R1,M3,Majority,Child,F,Stable,Registered,1
+2509,A,R2,M6,Minority P,Adult,F,Stable,Registered,0
+2510,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+2511,B,R4,M12,Majority,Elder,M,Precarious,Unregistered,1
+2512,A,R2,M5,Intermediary,Adult,F,Precarious,Registered,1
+2513,A,R2,M5,Majority,Child,M,Stable,Registered,1
+2514,A,R2,M5,Majority,Child,F,Stable,Registered,0
+2515,A,R2,M5,Majority,Elder,F,Stable,Registered,1
+2516,A,R2,M5,Intermediary,Child,F,Stable,Registered,0
+2517,B,R3,M10,Minority P,Adult,F,Precarious,Registered,1
+2518,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2519,B,R3,M10,Majority,Adult,M,Stable,Registered,1
+2520,A,R1,M3,Majority,Adult,M,Stable,Registered,1
+2521,A,R2,M4,Intermediary,Elder,M,Precarious,Registered,1
+2522,A,R2,M6,Majority,Child,F,Stable,Registered,0
+2523,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+2524,B,R3,M9,Minority R,Child,M,Precarious,Registered,1
+2525,A,R2,M7,Majority,Child,F,Stable,Registered,1
+2526,A,R1,M1,Minority P,Child,F,Precarious,Registered,1
+2527,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+2528,A,R2,M5,Majority,Adult,F,Stable,Registered,1
+2529,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2530,A,R2,M5,Majority,Child,F,Stable,Registered,1
+2531,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+2532,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+2533,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2534,A,R2,M7,Majority,Adult,F,Stable,Registered,1
+2535,B,R4,M11,Majority,Adult,F,Stable,Registered,1
+2536,B,R4,M11,Majority,Child,M,Stable,Registered,0
+2537,A,R1,M2,Minority P,Child,F,Precarious,Registered,0
+2538,B,R3,M8,Minority P,Adult,F,Stable,Registered,0
+2539,B,R3,M10,Majority,Child,M,Stable,Registered,1
+2540,A,R1,M1,Intermediary,Adult,F,Stable,Unregistered,0
+2541,A,R1,M3,Intermediary,Child,F,Stable,Registered,1
+2542,A,R1,M1,Intermediary,Elder,F,Precarious,Registered,1
+2543,B,R4,M11,Majority,Adult,M,Stable,Unregistered,0
+2544,B,R4,M12,Intermediary,Child,F,Precarious,Registered,0
+2545,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+2546,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2547,A,R2,M6,Majority,Child,F,Stable,Registered,0
+2548,A,R1,M2,Majority,Adult,F,Stable,Unregistered,0
+2549,A,R1,M1,Intermediary,Child,F,Stable,Unregistered,0
+2550,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+2551,B,R3,M8,Majority,Child,F,Precarious,Unregistered,1
+2552,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,1
+2553,B,R3,M8,Minority P,Child,M,Stable,Unregistered,1
+2554,B,R4,M12,Intermediary,Adult,F,Stable,Registered,1
+2555,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+2556,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+2557,B,R3,M8,Majority,Child,F,Stable,Registered,1
+2558,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2559,A,R2,M7,Minority P,Child,F,Stable,Registered,0
+2560,A,R2,M7,Majority,Child,M,Stable,Registered,0
+2561,A,R2,M5,Majority,Child,M,Stable,Registered,1
+2562,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+2563,B,R3,M10,Intermediary,Adult,F,Precarious,Registered,1
+2564,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2565,B,R3,M9,Minority P,Child,F,Stable,Registered,0
+2566,B,R3,M8,Majority,Elder,M,Precarious,Registered,1
+2567,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+2568,A,R1,M3,Majority,Adult,M,Stable,Unregistered,0
+2569,A,R2,M4,Majority,Elder,M,Stable,Unregistered,1
+2570,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+2571,A,R2,M6,Majority,Child,F,Precarious,Registered,0
+2572,A,R1,M2,Majority,Adult,F,Precarious,Registered,1
+2573,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+2574,A,R2,M5,Majority,Elder,F,Stable,Registered,1
+2575,A,R2,M5,Majority,Adult,F,Precarious,Registered,0
+2576,A,R1,M2,Intermediary,Child,F,Precarious,Registered,0
+2577,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+2578,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+2579,A,R2,M5,Majority,Adult,M,Precarious,Registered,1
+2580,B,R3,M10,Majority,Adult,F,Stable,Unregistered,1
+2581,B,R3,M8,Majority,Adult,F,Precarious,Registered,1
+2582,A,R2,M7,Minority P,Adult,M,Precarious,Registered,1
+2583,A,R1,M2,Intermediary,Child,F,Stable,Unregistered,0
+2584,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2585,B,R4,M12,Intermediary,Adult,F,Precarious,Registered,1
+2586,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2587,A,R1,M3,Majority,Child,F,Stable,Registered,0
+2588,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2589,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+2590,B,R4,M11,Majority,Child,F,Stable,Registered,0
+2591,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+2592,B,R3,M10,Majority,Adult,M,Stable,Registered,1
+2593,B,R4,M11,Majority,Elder,M,Stable,Registered,1
+2594,B,R4,M11,Intermediary,Child,M,Precarious,Unregistered,1
+2595,A,R1,M2,Intermediary,Child,F,Precarious,Registered,0
+2596,B,R4,M11,Majority,Elder,M,Precarious,Registered,1
+2597,B,R4,M12,Majority,Child,F,Stable,Registered,0
+2598,A,R2,M4,Intermediary,Adult,F,Precarious,Registered,1
+2599,B,R3,M10,Majority,Elder,M,Stable,Registered,0
+2600,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2601,B,R3,M10,Majority,Adult,M,Stable,Unregistered,0
+2602,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+2603,B,R4,M11,Majority,Adult,F,Precarious,Registered,0
+2604,A,R2,M6,Intermediary,Child,F,Stable,Registered,1
+2605,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+2606,B,R4,M12,Majority,Child,F,Stable,Registered,0
+2607,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,1
+2608,B,R3,M8,Intermediary,Child,M,Precarious,Registered,1
+2609,A,R1,M1,Intermediary,Child,M,Precarious,Unregistered,1
+2610,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2611,B,R4,M11,Majority,Child,F,Stable,Registered,1
+2612,B,R3,M10,Minority P,Child,M,Stable,Unregistered,1
+2613,B,R3,M9,Majority,Child,M,Precarious,Registered,0
+2614,B,R4,M11,Majority,Child,M,Stable,Unregistered,1
+2615,B,R4,M11,Majority,Adult,M,Stable,Unregistered,1
+2616,A,R1,M1,Majority,Elder,M,Stable,Registered,0
+2617,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2618,A,R2,M6,Majority,Child,M,Stable,Registered,1
+2619,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+2620,A,R1,M3,Majority,Child,F,Stable,Registered,0
+2621,A,R1,M1,Intermediary,Child,M,Precarious,Registered,1
+2622,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+2623,B,R3,M9,Majority,Adult,F,Stable,Unregistered,0
+2624,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2625,A,R1,M3,Intermediary,Child,M,Precarious,Registered,1
+2626,A,R1,M3,Intermediary,Adult,F,Stable,Registered,0
+2627,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2628,B,R4,M12,Majority,Child,F,Stable,Registered,0
+2629,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+2630,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2631,A,R1,M1,Majority,Child,F,Stable,Registered,1
+2632,B,R3,M8,Intermediary,Child,M,Stable,Unregistered,0
+2633,B,R4,M12,Minority P,Adult,M,Precarious,Registered,0
+2634,B,R4,M12,Intermediary,Adult,M,Precarious,Unregistered,0
+2635,B,R4,M11,Majority,Child,F,Precarious,Registered,0
+2636,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2637,B,R4,M12,Intermediary,Child,M,Stable,Registered,0
+2638,B,R4,M12,Intermediary,Child,M,Precarious,Registered,1
+2639,A,R2,M5,Majority,Child,M,Precarious,Registered,0
+2640,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2641,B,R3,M10,Majority,Child,F,Precarious,Registered,0
+2642,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+2643,B,R3,M8,Majority,Child,M,Stable,Registered,0
+2644,A,R2,M6,Majority,Adult,F,Precarious,Registered,1
+2645,B,R4,M12,Majority,Child,M,Stable,Registered,0
+2646,B,R3,M10,Minority P,Adult,F,Precarious,Registered,0
+2647,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2648,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2649,A,R2,M6,Intermediary,Child,M,Stable,Registered,0
+2650,A,R2,M6,Majority,Child,M,Stable,Registered,0
+2651,A,R2,M6,Minority P,Child,F,Precarious,Unregistered,1
+2652,A,R2,M6,Minority P,Child,F,Stable,Registered,0
+2653,B,R4,M12,Majority,Child,M,Stable,Unregistered,0
+2654,A,R1,M2,Majority,Elder,M,Stable,Registered,1
+2655,B,R3,M8,Intermediary,Child,F,Precarious,Registered,1
+2656,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2657,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2658,B,R3,M10,Intermediary,Child,F,Precarious,Registered,1
+2659,B,R4,M11,Minority P,Child,M,Stable,Unregistered,1
+2660,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+2661,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2662,B,R3,M10,Majority,Elder,F,Precarious,Registered,1
+2663,A,R1,M3,Intermediary,Adult,M,Stable,Registered,1
+2664,A,R2,M6,Majority,Elder,F,Precarious,Registered,0
+2665,B,R4,M11,Majority,Child,F,Stable,Registered,0
+2666,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2667,A,R2,M6,Intermediary,Child,M,Stable,Registered,0
+2668,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+2669,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2670,A,R2,M6,Majority,Elder,M,Stable,Registered,0
+2671,B,R3,M10,Majority,Child,F,Stable,Registered,0
+2672,A,R1,M1,Majority,Elder,M,Stable,Registered,0
+2673,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+2674,A,R1,M3,Majority,Child,F,Precarious,Registered,1
+2675,A,R1,M3,Intermediary,Child,F,Precarious,Registered,1
+2676,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+2677,B,R3,M10,Intermediary,Child,F,Stable,Registered,1
+2678,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2679,A,R1,M3,Majority,Child,F,Stable,Registered,0
+2680,B,R3,M8,Intermediary,Child,M,Stable,Registered,0
+2681,A,R2,M6,Minority P,Child,F,Precarious,Unregistered,1
+2682,A,R2,M6,Intermediary,Elder,M,Precarious,Registered,1
+2683,B,R3,M9,Minority P,Adult,F,Stable,Registered,0
+2684,B,R3,M10,Minority P,Elder,M,Precarious,Unregistered,1
+2685,B,R3,M10,Majority,Child,M,Stable,Unregistered,1
+2686,B,R4,M12,Majority,Child,F,Stable,Registered,1
+2687,A,R1,M1,Majority,Adult,F,Stable,Registered,1
+2688,A,R2,M7,Majority,Child,M,Stable,Registered,0
+2689,A,R2,M6,Majority,Child,M,Precarious,Registered,1
+2690,B,R4,M12,Majority,Elder,F,Precarious,Unregistered,1
+2691,B,R4,M12,Majority,Elder,F,Stable,Registered,1
+2692,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+2693,B,R3,M10,Intermediary,Child,F,Stable,Registered,0
+2694,A,R2,M6,Majority,Child,F,Stable,Registered,0
+2695,A,R2,M6,Majority,Child,M,Stable,Registered,0
+2696,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+2697,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2698,A,R1,M1,Majority,Adult,M,Stable,Registered,1
+2699,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2700,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,0
+2701,A,R1,M3,Intermediary,Elder,M,Stable,Registered,0
+2702,B,R3,M10,Majority,Child,F,Precarious,Unregistered,1
+2703,B,R3,M8,Intermediary,Child,F,Precarious,Unregistered,0
+2704,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2705,B,R3,M10,Majority,Child,M,Precarious,Registered,0
+2706,B,R3,M9,Minority P,Adult,M,Precarious,Registered,1
+2707,B,R3,M10,Majority,Adult,F,Precarious,Registered,0
+2708,B,R4,M11,Intermediary,Adult,F,Stable,Registered,0
+2709,B,R3,M9,Intermediary,Child,M,Precarious,Registered,0
+2710,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2711,A,R1,M1,Intermediary,Adult,F,Stable,Registered,1
+2712,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+2713,B,R3,M9,Majority,Adult,F,Precarious,Registered,1
+2714,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2715,B,R4,M12,Majority,Elder,F,Stable,Registered,1
+2716,B,R4,M12,Majority,Elder,F,Precarious,Unregistered,0
+2717,A,R2,M5,Majority,Adult,M,Stable,Registered,0
+2718,B,R3,M10,Majority,Child,F,Stable,Registered,0
+2719,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+2720,B,R3,M9,Intermediary,Child,F,Stable,Registered,1
+2721,B,R4,M12,Majority,Adult,F,Precarious,Unregistered,1
+2722,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2723,A,R2,M7,Intermediary,Child,M,Stable,Registered,0
+2724,B,R3,M10,Minority R,Adult,M,Precarious,Unregistered,1
+2725,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2726,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+2727,A,R1,M2,Intermediary,Child,M,Precarious,Registered,1
+2728,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+2729,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,1
+2730,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+2731,B,R3,M10,Majority,Child,F,Stable,Registered,1
+2732,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+2733,B,R3,M10,Intermediary,Adult,F,Stable,Registered,1
+2734,A,R1,M3,Majority,Adult,M,Stable,Registered,1
+2735,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2736,A,R1,M1,Intermediary,Child,M,Precarious,Registered,1
+2737,B,R3,M8,Majority,Adult,F,Precarious,Registered,0
+2738,A,R2,M6,Minority P,Child,M,Stable,Registered,0
+2739,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2740,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+2741,B,R3,M8,Majority,Adult,F,Stable,Registered,1
+2742,A,R1,M1,Intermediary,Adult,F,Stable,Registered,1
+2743,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+2744,B,R4,M12,Majority,Elder,F,Precarious,Registered,0
+2745,B,R3,M10,Minority R,Child,F,Precarious,Unregistered,1
+2746,B,R4,M12,Intermediary,Child,F,Precarious,Registered,1
+2747,B,R3,M9,Majority,Child,F,Stable,Registered,1
+2748,A,R2,M7,Majority,Adult,F,Precarious,Registered,0
+2749,A,R2,M5,Majority,Adult,M,Precarious,Registered,0
+2750,B,R3,M10,Majority,Adult,F,Stable,Registered,1
+2751,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+2752,B,R3,M8,Majority,Child,M,Precarious,Registered,1
+2753,A,R1,M1,Intermediary,Elder,F,Stable,Registered,0
+2754,A,R2,M5,Majority,Adult,F,Stable,Registered,1
+2755,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+2756,A,R1,M1,Intermediary,Adult,M,Stable,Unregistered,0
+2757,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,1
+2758,B,R3,M10,Majority,Adult,M,Stable,Registered,1
+2759,B,R4,M12,Majority,Child,M,Stable,Registered,1
+2760,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2761,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+2762,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2763,A,R1,M1,Majority,Adult,M,Stable,Registered,1
+2764,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2765,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2766,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2767,A,R2,M5,Majority,Adult,M,Precarious,Registered,0
+2768,A,R1,M1,Majority,Child,M,Stable,Registered,1
+2769,A,R1,M2,Intermediary,Child,F,Stable,Unregistered,1
+2770,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+2771,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+2772,A,R1,M1,Majority,Adult,M,Stable,Unregistered,0
+2773,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,0
+2774,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2775,A,R1,M3,Majority,Child,F,Stable,Registered,0
+2776,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2777,A,R1,M2,Minority P,Adult,M,Precarious,Registered,1
+2778,A,R2,M5,Intermediary,Adult,M,Stable,Registered,0
+2779,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2780,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+2781,B,R4,M12,Majority,Child,F,Precarious,Registered,1
+2782,B,R3,M8,Majority,Child,M,Precarious,Registered,0
+2783,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2784,B,R4,M12,Minority R,Adult,M,Precarious,Unregistered,0
+2785,B,R3,M10,Majority,Child,F,Stable,Registered,1
+2786,B,R3,M10,Minority R,Adult,M,Precarious,Unregistered,1
+2787,B,R3,M9,Intermediary,Adult,M,Precarious,Unregistered,1
+2788,B,R4,M12,Minority P,Adult,M,Precarious,Registered,1
+2789,B,R3,M10,Minority P,Child,F,Precarious,Registered,1
+2790,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+2791,A,R2,M6,Majority,Child,F,Stable,Unregistered,0
+2792,B,R4,M11,Majority,Child,M,Stable,Registered,0
+2793,A,R2,M5,Majority,Child,M,Precarious,Registered,1
+2794,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2795,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+2796,A,R1,M2,Majority,Child,F,Precarious,Registered,1
+2797,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+2798,A,R2,M5,Majority,Adult,M,Precarious,Registered,0
+2799,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2800,B,R4,M12,Majority,Child,F,Stable,Registered,1
+2801,A,R2,M6,Minority P,Adult,F,Precarious,Unregistered,1
+2802,A,R2,M6,Majority,Elder,F,Stable,Registered,0
+2803,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+2804,B,R4,M12,Majority,Child,F,Precarious,Registered,0
+2805,A,R2,M5,Intermediary,Adult,F,Stable,Registered,1
+2806,A,R1,M3,Intermediary,Elder,M,Stable,Unregistered,1
+2807,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2808,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2809,A,R1,M1,Intermediary,Elder,F,Stable,Registered,0
+2810,A,R2,M6,Intermediary,Child,M,Precarious,Registered,1
+2811,B,R3,M10,Majority,Child,F,Stable,Unregistered,1
+2812,A,R2,M6,Minority P,Child,M,Stable,Registered,0
+2813,B,R4,M12,Majority,Child,M,Stable,Registered,0
+2814,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2815,A,R1,M1,Majority,Adult,M,Precarious,Registered,1
+2816,A,R2,M6,Majority,Elder,F,Stable,Registered,1
+2817,B,R3,M10,Majority,Child,F,Precarious,Registered,0
+2818,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2819,B,R4,M12,Majority,Child,M,Stable,Registered,0
+2820,A,R2,M6,Majority,Child,F,Stable,Registered,1
+2821,B,R3,M9,Majority,Adult,M,Stable,Registered,0
+2822,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+2823,B,R3,M8,Majority,Child,F,Precarious,Registered,1
+2824,A,R1,M2,Majority,Child,F,Stable,Registered,1
+2825,A,R2,M5,Minority P,Child,F,Precarious,Unregistered,1
+2826,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+2827,A,R2,M6,Intermediary,Elder,F,Stable,Unregistered,0
+2828,B,R4,M12,Majority,Elder,M,Precarious,Registered,1
+2829,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+2830,A,R1,M1,Intermediary,Child,M,Stable,Unregistered,1
+2831,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2832,A,R1,M3,Intermediary,Adult,F,Stable,Registered,1
+2833,B,R3,M10,Intermediary,Child,F,Precarious,Registered,1
+2834,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+2835,A,R1,M2,Intermediary,Elder,F,Stable,Unregistered,1
+2836,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+2837,B,R3,M10,Majority,Adult,M,Precarious,Unregistered,1
+2838,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2839,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2840,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2841,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+2842,A,R1,M1,Majority,Elder,M,Stable,Registered,0
+2843,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+2844,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2845,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,1
+2846,A,R2,M6,Majority,Child,F,Stable,Registered,0
+2847,A,R1,M3,Majority,Child,F,Precarious,Registered,0
+2848,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2849,A,R1,M1,Majority,Adult,F,Stable,Registered,1
+2850,B,R4,M12,Majority,Adult,F,Precarious,Registered,0
+2851,A,R1,M2,Minority P,Adult,F,Precarious,Registered,0
+2852,B,R3,M10,Majority,Child,M,Precarious,Registered,1
+2853,B,R4,M11,Majority,Child,F,Stable,Registered,1
+2854,B,R4,M11,Majority,Adult,F,Stable,Registered,1
+2855,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2856,A,R2,M6,Majority,Adult,F,Stable,Registered,1
+2857,A,R2,M6,Majority,Child,M,Stable,Registered,0
+2858,B,R3,M9,Majority,Child,M,Stable,Registered,0
+2859,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,0
+2860,A,R2,M6,Majority,Child,M,Stable,Registered,0
+2861,A,R2,M6,Intermediary,Child,M,Stable,Unregistered,0
+2862,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2863,A,R1,M1,Majority,Child,M,Stable,Registered,1
+2864,B,R4,M12,Intermediary,Child,F,Stable,Unregistered,1
+2865,B,R4,M11,Majority,Elder,F,Stable,Unregistered,1
+2866,A,R1,M2,Majority,Child,F,Stable,Unregistered,1
+2867,A,R1,M1,Intermediary,Child,F,Precarious,Unregistered,1
+2868,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+2869,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+2870,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2871,B,R3,M10,Majority,Child,M,Precarious,Registered,0
+2872,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+2873,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+2874,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+2875,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+2876,A,R1,M1,Majority,Elder,M,Precarious,Registered,0
+2877,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+2878,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+2879,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2880,A,R1,M2,Intermediary,Child,F,Precarious,Registered,1
+2881,A,R1,M3,Intermediary,Child,M,Precarious,Unregistered,1
+2882,B,R3,M10,Intermediary,Child,F,Stable,Registered,0
+2883,B,R3,M10,Minority P,Child,M,Precarious,Unregistered,1
+2884,B,R4,M12,Majority,Child,M,Precarious,Registered,0
+2885,B,R4,M12,Intermediary,Child,M,Stable,Unregistered,1
+2886,A,R1,M2,Intermediary,Child,F,Stable,Unregistered,0
+2887,A,R1,M3,Intermediary,Adult,M,Precarious,Unregistered,1
+2888,A,R2,M6,Majority,Adult,F,Precarious,Registered,0
+2889,A,R1,M3,Majority,Adult,M,Precarious,Registered,0
+2890,A,R2,M6,Majority,Adult,F,Stable,Unregistered,0
+2891,B,R4,M12,Minority P,Adult,F,Precarious,Registered,1
+2892,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+2893,B,R3,M8,Majority,Elder,M,Stable,Unregistered,1
+2894,B,R3,M10,Minority R,Adult,M,Precarious,Registered,1
+2895,B,R3,M9,Majority,Child,M,Precarious,Unregistered,1
+2896,B,R3,M8,Majority,Elder,M,Stable,Registered,1
+2897,A,R1,M1,Majority,Adult,F,Stable,Registered,1
+2898,A,R2,M6,Majority,Adult,F,Stable,Unregistered,1
+2899,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+2900,B,R3,M9,Majority,Child,F,Precarious,Registered,1
+2901,B,R3,M8,Minority R,Child,F,Stable,Registered,0
+2902,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+2903,A,R1,M3,Intermediary,Elder,M,Stable,Registered,1
+2904,A,R1,M2,Intermediary,Child,F,Precarious,Unregistered,1
+2905,A,R1,M1,Majority,Child,M,Stable,Registered,1
+2906,A,R2,M6,Majority,Child,F,Stable,Registered,1
+2907,B,R4,M11,Majority,Elder,F,Precarious,Registered,0
+2908,B,R3,M9,Majority,Adult,F,Precarious,Registered,1
+2909,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,0
+2910,A,R2,M6,Intermediary,Adult,F,Stable,Unregistered,0
+2911,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+2912,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+2913,A,R2,M5,Intermediary,Adult,F,Precarious,Registered,0
+2914,B,R3,M10,Majority,Child,M,Stable,Registered,1
+2915,A,R2,M5,Majority,Child,M,Precarious,Registered,1
+2916,B,R3,M8,Majority,Adult,M,Stable,Unregistered,0
+2917,A,R2,M6,Majority,Child,M,Stable,Registered,0
+2918,B,R3,M10,Intermediary,Child,M,Precarious,Registered,1
+2919,A,R2,M6,Majority,Child,F,Stable,Registered,0
+2920,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+2921,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2922,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+2923,B,R4,M12,Majority,Child,F,Stable,Registered,0
+2924,B,R3,M10,Majority,Child,F,Precarious,Unregistered,1
+2925,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2926,B,R3,M8,Intermediary,Child,F,Stable,Registered,0
+2927,A,R1,M3,Intermediary,Adult,F,Stable,Registered,0
+2928,A,R1,M2,Majority,Child,F,Stable,Registered,0
+2929,A,R2,M5,Majority,Child,F,Stable,Unregistered,0
+2930,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+2931,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+2932,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+2933,B,R3,M9,Minority P,Child,F,Precarious,Unregistered,1
+2934,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2935,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+2936,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2937,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2938,A,R2,M6,Majority,Adult,M,Stable,Unregistered,0
+2939,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+2940,A,R1,M1,Intermediary,Child,F,Precarious,Unregistered,1
+2941,B,R3,M8,Minority R,Child,M,Stable,Unregistered,1
+2942,A,R2,M5,Majority,Child,M,Stable,Registered,0
+2943,B,R4,M11,Majority,Adult,M,Precarious,Registered,1
+2944,B,R4,M11,Majority,Adult,F,Precarious,Registered,0
+2945,B,R4,M12,Majority,Elder,F,Precarious,Registered,1
+2946,B,R3,M9,Majority,Adult,F,Stable,Registered,0
+2947,B,R3,M8,Majority,Child,M,Stable,Registered,1
+2948,B,R3,M8,Intermediary,Adult,F,Precarious,Registered,1
+2949,B,R4,M12,Majority,Elder,F,Stable,Registered,0
+2950,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+2951,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+2952,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+2953,A,R1,M3,Intermediary,Child,M,Stable,Unregistered,0
+2954,B,R4,M12,Majority,Child,F,Stable,Registered,0
+2955,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+2956,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+2957,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+2958,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+2959,A,R1,M1,Majority,Elder,F,Stable,Registered,1
+2960,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+2961,B,R3,M10,Intermediary,Adult,M,Precarious,Registered,0
+2962,B,R4,M11,Majority,Adult,M,Stable,Unregistered,0
+2963,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+2964,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+2965,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2966,A,R1,M1,Majority,Child,M,Stable,Registered,0
+2967,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+2968,A,R2,M5,Majority,Child,F,Precarious,Registered,0
+2969,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+2970,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+2971,B,R3,M10,Majority,Adult,M,Precarious,Unregistered,1
+2972,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+2973,A,R1,M2,Intermediary,Adult,M,Stable,Registered,0
+2974,B,R3,M10,Minority R,Child,M,Precarious,Unregistered,0
+2975,A,R1,M2,Majority,Adult,M,Stable,Registered,1
+2976,B,R3,M8,Minority P,Child,M,Precarious,Registered,1
+2977,B,R4,M12,Majority,Child,M,Stable,Registered,1
+2978,A,R2,M5,Minority P,Child,F,Precarious,Unregistered,0
+2979,B,R3,M10,Majority,Child,M,Stable,Registered,0
+2980,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+2981,A,R2,M5,Intermediary,Adult,F,Precarious,Registered,1
+2982,A,R2,M7,Majority,Adult,F,Stable,Registered,0
+2983,A,R1,M3,Majority,Child,F,Stable,Registered,0
+2984,B,R3,M8,Majority,Child,F,Precarious,Registered,0
+2985,B,R4,M12,Intermediary,Adult,F,Stable,Registered,1
+2986,B,R4,M12,Majority,Elder,M,Stable,Unregistered,0
+2987,A,R1,M1,Intermediary,Adult,F,Stable,Unregistered,0
+2988,B,R3,M10,Minority P,Adult,F,Precarious,Unregistered,1
+2989,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,1
+2990,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+2991,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+2992,A,R1,M3,Minority R,Child,M,Precarious,Registered,0
+2993,A,R1,M1,Majority,Child,F,Stable,Registered,0
+2994,A,R1,M3,Majority,Child,F,Stable,Registered,0
+2995,A,R1,M3,Majority,Child,M,Stable,Registered,0
+2996,A,R2,M4,Majority,Elder,M,Stable,Registered,1
+2997,A,R1,M2,Majority,Child,M,Stable,Registered,0
+2998,B,R3,M8,Majority,Adult,M,Precarious,Registered,1
+2999,B,R3,M10,Minority P,Adult,F,Stable,Registered,0
+3000,A,R1,M1,Intermediary,Adult,M,Stable,Registered,1
+3001,A,R1,M2,Majority,Child,F,Stable,Registered,0
+3002,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+3003,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+3004,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+3005,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+3006,B,R4,M11,Majority,Child,M,Stable,Registered,1
+3007,B,R3,M10,Intermediary,Child,M,Stable,Unregistered,1
+3008,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+3009,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+3010,A,R1,M1,Majority,Child,F,Stable,Registered,0
+3011,A,R2,M6,Minority P,Adult,F,Precarious,Unregistered,1
+3012,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+3013,B,R3,M8,Majority,Child,M,Precarious,Registered,1
+3014,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+3015,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3016,A,R1,M1,Intermediary,Adult,F,Precarious,Registered,1
+3017,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+3018,B,R4,M12,Majority,Child,M,Stable,Registered,1
+3019,B,R3,M8,Minority P,Child,M,Precarious,Unregistered,1
+3020,A,R2,M7,Majority,Child,M,Stable,Registered,0
+3021,A,R1,M1,Majority,Child,F,Stable,Registered,0
+3022,B,R3,M10,Majority,Child,F,Stable,Registered,0
+3023,B,R3,M9,Minority R,Adult,F,Precarious,Registered,1
+3024,B,R3,M10,Majority,Child,M,Precarious,Registered,1
+3025,A,R1,M3,Majority,Adult,M,Precarious,Registered,0
+3026,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3027,B,R4,M12,Majority,Child,M,Stable,Registered,0
+3028,B,R3,M10,Majority,Child,M,Stable,Registered,0
+3029,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+3030,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+3031,A,R1,M1,Majority,Child,F,Stable,Registered,0
+3032,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+3033,A,R2,M4,Minority P,Child,F,Precarious,Registered,1
+3034,A,R2,M5,Intermediary,Child,F,Stable,Unregistered,0
+3035,A,R2,M6,Minority R,Adult,M,Precarious,Unregistered,1
+3036,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+3037,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+3038,B,R4,M11,Intermediary,Child,F,Stable,Registered,1
+3039,B,R3,M10,Minority P,Child,F,Precarious,Registered,1
+3040,B,R3,M10,Minority P,Adult,M,Stable,Unregistered,1
+3041,A,R2,M6,Intermediary,Adult,F,Stable,Registered,1
+3042,B,R4,M11,Majority,Child,M,Stable,Registered,1
+3043,B,R3,M10,Minority P,Child,M,Precarious,Registered,1
+3044,B,R3,M10,Majority,Adult,F,Stable,Registered,1
+3045,B,R4,M11,Minority P,Adult,F,Precarious,Unregistered,1
+3046,B,R4,M12,Majority,Child,M,Stable,Registered,0
+3047,A,R1,M1,Majority,Child,F,Stable,Registered,0
+3048,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+3049,A,R1,M3,Majority,Adult,F,Stable,Unregistered,0
+3050,A,R2,M6,Majority,Adult,F,Precarious,Registered,0
+3051,A,R1,M3,Intermediary,Adult,F,Precarious,Unregistered,1
+3052,B,R3,M9,Majority,Adult,M,Precarious,Registered,1
+3053,A,R1,M1,Majority,Child,M,Stable,Registered,0
+3054,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+3055,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+3056,A,R2,M6,Majority,Adult,F,Precarious,Registered,0
+3057,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+3058,A,R1,M2,Majority,Adult,M,Stable,Registered,1
+3059,B,R3,M8,Majority,Adult,M,Stable,Registered,1
+3060,A,R2,M6,Intermediary,Elder,F,Stable,Registered,0
+3061,B,R4,M11,Majority,Elder,M,Stable,Registered,0
+3062,B,R4,M11,Majority,Child,F,Stable,Registered,1
+3063,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+3064,B,R3,M10,Minority P,Child,M,Precarious,Registered,1
+3065,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+3066,B,R3,M9,Minority P,Adult,F,Precarious,Registered,0
+3067,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+3068,A,R1,M1,Majority,Child,F,Stable,Registered,0
+3069,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+3070,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+3071,A,R2,M7,Majority,Adult,M,Precarious,Registered,1
+3072,B,R4,M12,Intermediary,Child,M,Stable,Registered,0
+3073,B,R4,M12,Minority R,Elder,F,Precarious,Registered,1
+3074,A,R1,M1,Majority,Adult,M,Stable,Unregistered,0
+3075,B,R4,M12,Majority,Adult,F,Stable,Registered,1
+3076,B,R3,M10,Majority,Child,M,Stable,Registered,1
+3077,B,R3,M8,Minority P,Child,M,Precarious,Registered,0
+3078,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+3079,B,R4,M11,Intermediary,Child,F,Stable,Unregistered,1
+3080,A,R1,M1,Majority,Child,M,Stable,Registered,0
+3081,A,R2,M6,Intermediary,Child,F,Precarious,Registered,1
+3082,B,R3,M8,Majority,Child,F,Stable,Registered,0
+3083,A,R2,M6,Majority,Child,M,Stable,Registered,0
+3084,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+3085,B,R3,M8,Majority,Child,F,Precarious,Registered,1
+3086,A,R2,M7,Intermediary,Adult,F,Precarious,Registered,1
+3087,A,R1,M3,Majority,Child,M,Stable,Registered,0
+3088,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+3089,A,R1,M3,Majority,Child,F,Stable,Unregistered,0
+3090,A,R1,M3,Majority,Elder,F,Stable,Registered,1
+3091,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+3092,A,R2,M6,Majority,Elder,F,Precarious,Registered,1
+3093,A,R2,M7,Majority,Adult,M,Precarious,Registered,0
+3094,A,R1,M1,Majority,Child,M,Precarious,Unregistered,1
+3095,B,R3,M10,Majority,Adult,F,Precarious,Registered,0
+3096,A,R2,M4,Majority,Adult,M,Stable,Unregistered,0
+3097,A,R1,M1,Majority,Child,F,Stable,Registered,0
+3098,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+3099,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+3100,A,R2,M7,Intermediary,Child,M,Stable,Registered,0
+3101,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3102,A,R1,M1,Majority,Child,F,Stable,Registered,0
+3103,A,R2,M5,Intermediary,Adult,F,Stable,Unregistered,1
+3104,A,R1,M1,Majority,Adult,F,Stable,Registered,1
+3105,B,R4,M12,Minority P,Child,F,Precarious,Registered,1
+3106,B,R3,M10,Intermediary,Child,F,Stable,Registered,1
+3107,B,R4,M12,Intermediary,Adult,F,Precarious,Unregistered,1
+3108,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,1
+3109,A,R1,M3,Intermediary,Child,F,Stable,Registered,1
+3110,A,R1,M2,Intermediary,Elder,F,Stable,Registered,0
+3111,A,R1,M1,Majority,Child,M,Precarious,Registered,0
+3112,A,R1,M2,Majority,Child,M,Stable,Registered,0
+3113,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+3114,A,R2,M6,Majority,Adult,F,Stable,Unregistered,1
+3115,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+3116,B,R3,M9,Majority,Adult,M,Stable,Registered,1
+3117,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+3118,B,R3,M8,Majority,Child,M,Stable,Unregistered,0
+3119,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+3120,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+3121,A,R2,M5,Intermediary,Adult,F,Stable,Unregistered,0
+3122,A,R1,M3,Intermediary,Child,M,Stable,Unregistered,0
+3123,A,R1,M2,Majority,Adult,F,Stable,Registered,1
+3124,B,R3,M9,Minority P,Adult,F,Precarious,Registered,1
+3125,B,R3,M8,Majority,Adult,F,Precarious,Registered,1
+3126,A,R1,M2,Majority,Adult,M,Precarious,Registered,1
+3127,B,R3,M9,Majority,Adult,M,Precarious,Registered,0
+3128,A,R2,M6,Minority P,Adult,F,Stable,Unregistered,0
+3129,B,R3,M8,Intermediary,Child,F,Precarious,Registered,0
+3130,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+3131,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+3132,B,R3,M10,Majority,Child,F,Stable,Registered,1
+3133,B,R4,M11,Majority,Adult,M,Precarious,Registered,0
+3134,B,R3,M10,Majority,Child,M,Precarious,Registered,1
+3135,A,R1,M1,Majority,Child,F,Stable,Registered,1
+3136,B,R3,M9,Intermediary,Adult,M,Stable,Registered,0
+3137,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+3138,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+3139,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+3140,A,R2,M5,Minority P,Adult,F,Stable,Registered,0
+3141,A,R2,M4,Majority,Adult,M,Stable,Registered,0
+3142,A,R2,M5,Intermediary,Child,M,Stable,Registered,0
+3143,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+3144,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+3145,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+3146,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3147,A,R1,M1,Intermediary,Adult,F,Precarious,Registered,0
+3148,B,R3,M8,Intermediary,Adult,M,Precarious,Registered,0
+3149,B,R4,M11,Majority,Child,F,Precarious,Registered,0
+3150,A,R1,M3,Intermediary,Elder,M,Precarious,Registered,0
+3151,B,R3,M8,Intermediary,Adult,M,Stable,Registered,0
+3152,B,R3,M8,Intermediary,Elder,F,Stable,Registered,1
+3153,B,R4,M12,Majority,Adult,M,Stable,Registered,1
+3154,A,R1,M1,Majority,Child,F,Stable,Unregistered,0
+3155,A,R2,M5,Intermediary,Child,F,Stable,Registered,1
+3156,A,R1,M1,Majority,Elder,M,Stable,Registered,0
+3157,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+3158,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3159,B,R3,M8,Minority R,Child,F,Stable,Registered,1
+3160,B,R4,M12,Intermediary,Child,F,Stable,Registered,1
+3161,B,R3,M10,Intermediary,Adult,F,Precarious,Registered,1
+3162,B,R4,M11,Minority P,Elder,F,Stable,Unregistered,1
+3163,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3164,B,R4,M12,Majority,Elder,M,Stable,Registered,1
+3165,B,R3,M8,Majority,Child,F,Stable,Registered,1
+3166,B,R3,M10,Intermediary,Adult,M,Stable,Registered,0
+3167,A,R2,M7,Majority,Child,F,Stable,Registered,1
+3168,B,R3,M9,Majority,Adult,F,Stable,Registered,0
+3169,B,R3,M8,Majority,Adult,F,Stable,Registered,0
+3170,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+3171,A,R1,M1,Majority,Child,M,Stable,Registered,0
+3172,A,R1,M3,Majority,Child,F,Stable,Registered,0
+3173,A,R1,M1,Majority,Adult,M,Stable,Registered,1
+3174,A,R2,M6,Majority,Child,M,Stable,Registered,0
+3175,A,R1,M2,Majority,Child,M,Stable,Registered,1
+3176,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+3177,A,R2,M7,Majority,Child,M,Stable,Registered,0
+3178,B,R4,M12,Majority,Adult,M,Precarious,Registered,0
+3179,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+3180,B,R4,M11,Majority,Child,M,Stable,Registered,0
+3181,A,R1,M1,Intermediary,Child,M,Stable,Unregistered,0
+3182,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+3183,B,R3,M9,Minority P,Child,M,Stable,Unregistered,0
+3184,B,R3,M10,Majority,Child,M,Stable,Registered,0
+3185,A,R1,M2,Majority,Child,M,Stable,Registered,1
+3186,B,R4,M12,Majority,Adult,M,Precarious,Registered,1
+3187,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+3188,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+3189,A,R1,M2,Majority,Child,F,Stable,Registered,0
+3190,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+3191,A,R2,M6,Majority,Child,M,Stable,Registered,0
+3192,A,R1,M1,Minority P,Elder,M,Precarious,Registered,0
+3193,B,R3,M8,Majority,Child,M,Stable,Registered,0
+3194,B,R3,M8,Minority P,Child,F,Precarious,Registered,1
+3195,A,R1,M3,Majority,Elder,F,Precarious,Registered,0
+3196,B,R3,M8,Majority,Child,M,Precarious,Registered,0
+3197,A,R1,M2,Majority,Child,M,Stable,Registered,0
+3198,B,R4,M11,Intermediary,Child,M,Stable,Registered,1
+3199,A,R1,M2,Majority,Child,M,Stable,Registered,0
+3200,B,R4,M11,Majority,Elder,F,Precarious,Registered,1
+3201,B,R3,M8,Intermediary,Adult,F,Precarious,Registered,1
+3202,A,R1,M1,Intermediary,Adult,M,Stable,Registered,0
+3203,B,R3,M8,Intermediary,Child,F,Precarious,Registered,0
+3204,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+3205,A,R2,M7,Intermediary,Elder,F,Precarious,Unregistered,1
+3206,A,R1,M1,Majority,Child,F,Stable,Registered,0
+3207,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+3208,A,R1,M2,Minority P,Elder,F,Stable,Registered,0
+3209,B,R3,M10,Majority,Child,F,Precarious,Registered,0
+3210,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+3211,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+3212,A,R2,M6,Majority,Child,F,Precarious,Registered,0
+3213,B,R3,M8,Majority,Adult,F,Stable,Unregistered,0
+3214,A,R2,M5,Majority,Adult,F,Stable,Registered,0
+3215,A,R2,M7,Majority,Elder,F,Stable,Registered,1
+3216,A,R1,M2,Majority,Child,M,Precarious,Registered,0
+3217,B,R4,M12,Majority,Child,M,Stable,Registered,1
+3218,A,R1,M2,Intermediary,Child,M,Stable,Registered,1
+3219,A,R2,M4,Intermediary,Adult,F,Precarious,Registered,1
+3220,B,R3,M8,Intermediary,Adult,M,Stable,Registered,0
+3221,B,R3,M10,Majority,Adult,F,Precarious,Registered,1
+3222,A,R1,M3,Majority,Child,M,Stable,Registered,0
+3223,B,R4,M12,Majority,Child,F,Stable,Registered,0
+3224,A,R1,M3,Intermediary,Elder,F,Stable,Registered,0
+3225,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+3226,A,R2,M7,Minority P,Child,M,Precarious,Unregistered,0
+3227,A,R1,M2,Majority,Child,M,Stable,Registered,0
+3228,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,0
+3229,B,R4,M11,Majority,Elder,F,Precarious,Registered,0
+3230,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+3231,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+3232,A,R1,M1,Majority,Adult,M,Stable,Unregistered,0
+3233,B,R4,M12,Majority,Adult,M,Stable,Registered,0
+3234,B,R3,M8,Minority P,Adult,M,Stable,Unregistered,1
+3235,B,R3,M8,Majority,Child,F,Stable,Registered,1
+3236,B,R3,M10,Majority,Adult,M,Stable,Registered,1
+3237,B,R3,M10,Majority,Child,M,Precarious,Registered,0
+3238,B,R3,M8,Majority,Child,F,Stable,Registered,0
+3239,A,R2,M4,Minority R,Adult,M,Precarious,Registered,1
+3240,A,R1,M2,Intermediary,Child,M,Stable,Unregistered,1
+3241,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+3242,A,R1,M1,Intermediary,Adult,F,Precarious,Registered,0
+3243,A,R2,M6,Minority P,Adult,M,Precarious,Registered,1
+3244,A,R2,M6,Majority,Child,M,Stable,Registered,0
+3245,A,R2,M4,Majority,Adult,F,Precarious,Registered,1
+3246,B,R4,M12,Minority R,Adult,F,Precarious,Unregistered,1
+3247,B,R3,M9,Majority,Elder,F,Stable,Unregistered,0
+3248,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+3249,A,R1,M3,Majority,Adult,M,Precarious,Registered,1
+3250,B,R3,M10,Majority,Adult,M,Precarious,Registered,1
+3251,A,R2,M7,Minority P,Adult,M,Stable,Unregistered,0
+3252,B,R3,M10,Minority P,Adult,M,Precarious,Registered,1
+3253,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+3254,A,R1,M3,Majority,Child,F,Stable,Registered,0
+3255,A,R1,M2,Majority,Child,F,Stable,Registered,0
+3256,A,R1,M2,Majority,Child,F,Stable,Registered,0
+3257,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+3258,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+3259,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+3260,A,R2,M5,Majority,Child,F,Stable,Registered,0
+3261,A,R2,M6,Intermediary,Child,M,Precarious,Registered,1
+3262,B,R3,M8,Intermediary,Adult,M,Precarious,Unregistered,1
+3263,B,R4,M11,Majority,Child,M,Stable,Registered,1
+3264,B,R4,M12,Majority,Child,F,Precarious,Registered,1
+3265,A,R2,M6,Majority,Adult,M,Precarious,Registered,0
+3266,A,R1,M3,Intermediary,Child,M,Precarious,Registered,0
+3267,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+3268,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+3269,A,R1,M2,Majority,Child,M,Stable,Registered,0
+3270,B,R4,M11,Majority,Child,M,Stable,Registered,0
+3271,B,R3,M9,Minority P,Adult,F,Precarious,Registered,1
+3272,A,R1,M2,Intermediary,Adult,M,Precarious,Registered,1
+3273,A,R2,M7,Majority,Elder,M,Stable,Registered,0
+3274,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+3275,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+3276,A,R2,M5,Minority R,Adult,M,Precarious,Registered,1
+3277,B,R3,M10,Intermediary,Adult,M,Stable,Registered,0
+3278,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+3279,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+3280,B,R3,M10,Majority,Adult,M,Stable,Registered,0
+3281,B,R3,M9,Majority,Adult,M,Precarious,Registered,0
+3282,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+3283,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+3284,B,R4,M12,Majority,Child,F,Stable,Registered,1
+3285,B,R3,M8,Majority,Adult,M,Stable,Registered,0
+3286,B,R4,M12,Majority,Child,M,Stable,Registered,0
+3287,A,R1,M2,Majority,Child,F,Stable,Registered,0
+3288,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+3289,B,R3,M8,Majority,Child,M,Stable,Registered,0
+3290,B,R3,M10,Intermediary,Adult,M,Precarious,Registered,1
+3291,B,R3,M10,Intermediary,Child,M,Precarious,Registered,1
+3292,A,R1,M1,Majority,Child,M,Stable,Registered,0
+3293,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+3294,B,R3,M10,Majority,Child,F,Stable,Registered,1
+3295,B,R4,M12,Majority,Adult,F,Precarious,Registered,1
+3296,B,R3,M9,Majority,Elder,F,Stable,Registered,0
+3297,A,R2,M7,Intermediary,Child,M,Stable,Registered,1
+3298,B,R3,M10,Intermediary,Elder,M,Precarious,Registered,1
+3299,A,R1,M3,Intermediary,Adult,F,Precarious,Registered,1
+3300,B,R3,M10,Minority P,Adult,F,Precarious,Registered,0
+3301,A,R2,M6,Majority,Child,F,Stable,Registered,0
+3302,A,R2,M6,Intermediary,Child,F,Stable,Registered,0
+3303,A,R1,M3,Intermediary,Child,F,Stable,Registered,0
+3304,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+3305,B,R3,M10,Intermediary,Child,F,Precarious,Registered,1
+3306,B,R3,M10,Intermediary,Child,M,Stable,Registered,1
+3307,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+3308,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+3309,B,R3,M8,Intermediary,Adult,M,Stable,Unregistered,0
+3310,B,R3,M8,Minority R,Adult,M,Precarious,Unregistered,1
+3311,A,R1,M1,Intermediary,Elder,F,Precarious,Registered,1
+3312,B,R4,M11,Minority P,Child,F,Stable,Registered,1
+3313,B,R4,M11,Intermediary,Child,M,Precarious,Registered,1
+3314,B,R4,M12,Intermediary,Child,M,Precarious,Unregistered,1
+3315,B,R3,M8,Majority,Adult,M,Stable,Registered,0
+3316,A,R2,M4,Majority,Child,F,Precarious,Registered,0
+3317,A,R2,M6,Majority,Child,M,Stable,Registered,0
+3318,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+3319,A,R2,M6,Majority,Adult,M,Stable,Registered,1
+3320,B,R3,M8,Majority,Child,F,Precarious,Unregistered,0
+3321,B,R4,M11,Intermediary,Child,F,Precarious,Registered,0
+3322,A,R2,M4,Majority,Child,F,Stable,Unregistered,0
+3323,A,R1,M2,Intermediary,Adult,F,Precarious,Registered,0
+3324,A,R1,M2,Majority,Adult,F,Precarious,Registered,0
+3325,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+3326,B,R3,M8,Majority,Elder,M,Stable,Registered,1
+3327,A,R1,M1,Majority,Child,M,Precarious,Registered,1
+3328,A,R1,M1,Majority,Elder,F,Stable,Registered,1
+3329,A,R2,M5,Intermediary,Adult,F,Precarious,Registered,0
+3330,A,R2,M4,Majority,Child,M,Stable,Registered,0
+3331,B,R3,M8,Majority,Adult,F,Precarious,Registered,1
+3332,B,R3,M8,Majority,Child,M,Stable,Registered,0
+3333,B,R3,M8,Majority,Adult,F,Precarious,Registered,0
+3334,B,R3,M10,Majority,Child,F,Stable,Registered,0
+3335,A,R1,M1,Majority,Adult,F,Stable,Registered,0
+3336,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+3337,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+3338,A,R2,M5,Majority,Child,F,Stable,Registered,0
+3339,A,R2,M6,Majority,Child,M,Stable,Registered,0
+3340,A,R1,M3,Majority,Child,M,Stable,Registered,1
+3341,B,R3,M10,Minority P,Child,M,Stable,Unregistered,1
+3342,B,R3,M10,Majority,Child,M,Stable,Registered,0
+3343,A,R1,M1,Intermediary,Child,F,Stable,Unregistered,0
+3344,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+3345,B,R4,M11,Majority,Child,M,Precarious,Registered,0
+3346,A,R2,M5,Majority,Adult,M,Precarious,Unregistered,0
+3347,A,R1,M1,Intermediary,Child,M,Stable,Unregistered,1
+3348,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+3349,A,R1,M2,Majority,Child,M,Precarious,Registered,1
+3350,A,R1,M3,Majority,Child,M,Stable,Registered,0
+3351,A,R2,M7,Majority,Adult,M,Precarious,Registered,0
+3352,B,R3,M10,Intermediary,Adult,F,Precarious,Registered,1
+3353,A,R2,M5,Majority,Elder,M,Precarious,Unregistered,1
+3354,A,R2,M5,Majority,Adult,M,Precarious,Registered,0
+3355,A,R2,M6,Minority P,Child,M,Stable,Registered,1
+3356,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+3357,A,R1,M3,Majority,Elder,F,Stable,Registered,1
+3358,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+3359,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+3360,A,R2,M5,Intermediary,Child,F,Stable,Registered,1
+3361,B,R4,M11,Majority,Child,M,Precarious,Registered,0
+3362,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+3363,A,R2,M6,Intermediary,Adult,M,Precarious,Registered,0
+3364,A,R2,M6,Intermediary,Adult,M,Stable,Registered,0
+3365,A,R2,M7,Intermediary,Elder,F,Stable,Registered,1
+3366,B,R3,M10,Minority P,Adult,M,Precarious,Registered,0
+3367,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+3368,A,R1,M1,Intermediary,Adult,F,Stable,Registered,1
+3369,B,R3,M10,Majority,Child,F,Stable,Unregistered,0
+3370,A,R2,M6,Majority,Child,M,Stable,Registered,0
+3371,A,R1,M3,Majority,Child,M,Stable,Registered,0
+3372,B,R3,M10,Intermediary,Adult,F,Precarious,Unregistered,1
+3373,B,R3,M9,Majority,Adult,M,Precarious,Registered,0
+3374,B,R4,M12,Majority,Adult,F,Stable,Registered,0
+3375,A,R1,M2,Intermediary,Adult,F,Stable,Unregistered,1
+3376,A,R1,M2,Majority,Elder,M,Stable,Registered,0
+3377,A,R1,M1,Majority,Child,M,Stable,Registered,0
+3378,B,R3,M10,Majority,Adult,F,Stable,Registered,0
+3379,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+3380,A,R1,M1,Majority,Child,M,Stable,Registered,0
+3381,A,R1,M3,Intermediary,Child,M,Precarious,Registered,1
+3382,A,R1,M3,Majority,Child,F,Stable,Registered,0
+3383,A,R1,M3,Intermediary,Child,F,Stable,Registered,1
+3384,A,R2,M6,Intermediary,Adult,F,Precarious,Registered,1
+3385,B,R3,M10,Minority R,Adult,M,Precarious,Unregistered,1
+3386,B,R3,M9,Majority,Child,F,Stable,Registered,0
+3387,A,R1,M3,Intermediary,Elder,M,Precarious,Registered,0
+3388,B,R3,M8,Minority P,Adult,M,Stable,Registered,1
+3389,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+3390,A,R1,M3,Majority,Adult,F,Precarious,Registered,0
+3391,A,R2,M7,Majority,Child,F,Stable,Registered,0
+3392,A,R1,M2,Majority,Adult,M,Precarious,Registered,1
+3393,A,R1,M3,Majority,Child,F,Stable,Registered,0
+3394,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+3395,B,R3,M10,Majority,Child,F,Precarious,Registered,1
+3396,A,R1,M2,Minority P,Elder,M,Stable,Unregistered,1
+3397,A,R1,M3,Majority,Elder,M,Precarious,Registered,1
+3398,A,R1,M2,Majority,Child,F,Stable,Registered,0
+3399,B,R3,M10,Majority,Adult,M,Stable,Unregistered,0
+3400,B,R3,M10,Majority,Elder,M,Stable,Registered,0
+3401,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+3402,A,R2,M5,Majority,Child,M,Stable,Registered,0
+3403,A,R2,M7,Intermediary,Adult,M,Stable,Registered,1
+3404,B,R4,M12,Majority,Child,M,Precarious,Registered,1
+3405,A,R1,M1,Intermediary,Child,F,Stable,Registered,0
+3406,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+3407,A,R1,M2,Majority,Child,F,Stable,Registered,1
+3408,B,R3,M9,Minority P,Child,M,Stable,Unregistered,1
+3409,A,R1,M3,Intermediary,Elder,M,Precarious,Registered,1
+3410,A,R1,M2,Majority,Child,M,Precarious,Registered,0
+3411,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+3412,A,R2,M4,Majority,Adult,F,Stable,Registered,1
+3413,A,R1,M2,Majority,Child,F,Stable,Registered,0
+3414,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+3415,A,R2,M4,Majority,Child,M,Stable,Registered,0
+3416,A,R1,M1,Majority,Adult,M,Precarious,Registered,1
+3417,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+3418,A,R1,M2,Intermediary,Adult,F,Stable,Registered,0
+3419,A,R1,M2,Majority,Adult,M,Precarious,Registered,0
+3420,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+3421,A,R1,M3,Intermediary,Elder,M,Stable,Registered,1
+3422,B,R3,M10,Intermediary,Adult,F,Stable,Registered,0
+3423,B,R3,M10,Majority,Child,M,Stable,Registered,0
+3424,A,R2,M5,Majority,Child,M,Stable,Registered,0
+3425,B,R3,M8,Minority R,Child,M,Precarious,Unregistered,1
+3426,A,R2,M5,Intermediary,Child,F,Precarious,Registered,1
+3427,B,R3,M10,Intermediary,Child,M,Stable,Registered,1
+3428,A,R2,M5,Intermediary,Adult,F,Precarious,Registered,0
+3429,B,R4,M11,Majority,Child,F,Precarious,Unregistered,0
+3430,B,R3,M10,Intermediary,Elder,M,Precarious,Registered,1
+3431,B,R4,M12,Majority,Adult,F,Precarious,Registered,0
+3432,B,R3,M8,Minority P,Adult,M,Precarious,Unregistered,1
+3433,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+3434,A,R2,M5,Majority,Elder,F,Stable,Registered,1
+3435,A,R1,M2,Intermediary,Child,F,Precarious,Registered,0
+3436,B,R4,M11,Majority,Elder,F,Stable,Registered,0
+3437,A,R1,M3,Majority,Elder,M,Stable,Registered,0
+3438,B,R3,M10,Minority R,Adult,F,Precarious,Unregistered,0
+3439,A,R1,M1,Majority,Adult,M,Stable,Registered,0
+3440,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3441,A,R1,M3,Majority,Elder,F,Stable,Registered,0
+3442,B,R3,M9,Majority,Elder,F,Precarious,Unregistered,1
+3443,A,R1,M1,Intermediary,Adult,M,Precarious,Registered,0
+3444,A,R2,M6,Majority,Adult,M,Stable,Registered,0
+3445,B,R3,M10,Majority,Elder,F,Precarious,Unregistered,1
+3446,A,R1,M3,Majority,Elder,F,Precarious,Unregistered,1
+3447,A,R2,M7,Majority,Child,M,Stable,Registered,0
+3448,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3449,A,R2,M7,Majority,Adult,M,Stable,Registered,0
+3450,B,R3,M8,Majority,Child,M,Precarious,Registered,0
+3451,A,R1,M3,Majority,Child,M,Stable,Registered,0
+3452,A,R2,M4,Majority,Adult,F,Stable,Registered,0
+3453,A,R1,M1,Intermediary,Child,F,Precarious,Registered,0
+3454,A,R2,M5,Majority,Child,M,Precarious,Registered,1
+3455,B,R3,M9,Minority P,Adult,F,Precarious,Registered,1
+3456,A,R2,M6,Majority,Adult,F,Stable,Registered,0
+3457,A,R1,M3,Majority,Adult,F,Stable,Registered,0
+3458,B,R4,M11,Majority,Adult,F,Stable,Registered,0
+3459,A,R1,M3,Majority,Child,M,Stable,Registered,1
+3460,B,R4,M11,Majority,Adult,M,Stable,Registered,0
+3461,A,R1,M3,Intermediary,Child,M,Stable,Registered,0
+3462,B,R4,M12,Majority,Child,M,Stable,Registered,0
+3463,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3464,B,R3,M8,Majority,Adult,F,Stable,Unregistered,0
+3465,A,R2,M6,Majority,Child,M,Precarious,Registered,0
+3466,A,R1,M2,Majority,Adult,M,Stable,Registered,0
+3467,B,R4,M12,Minority R,Adult,M,Stable,Registered,0
+3468,A,R1,M3,Intermediary,Adult,M,Precarious,Registered,1
+3469,B,R3,M10,Minority P,Adult,F,Stable,Registered,1
+3470,B,R4,M11,Majority,Child,F,Stable,Registered,1
+3471,B,R4,M12,Majority,Child,F,Precarious,Registered,1
+3472,A,R2,M6,Minority P,Child,F,Precarious,Unregistered,0
+3473,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+3474,A,R1,M2,Intermediary,Child,F,Stable,Registered,0
+3475,B,R4,M12,Minority R,Child,M,Precarious,Unregistered,0
+3476,A,R1,M1,Intermediary,Child,M,Stable,Registered,0
+3477,A,R1,M1,Intermediary,Elder,M,Stable,Registered,1
+3478,A,R1,M3,Majority,Adult,F,Stable,Registered,1
+3479,A,R1,M1,Intermediary,Adult,F,Stable,Registered,0
+3480,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+3481,B,R4,M12,Intermediary,Adult,M,Stable,Unregistered,1
+3482,A,R1,M3,Intermediary,Child,M,Stable,Registered,1
+3483,A,R1,M1,Majority,Adult,F,Precarious,Registered,1
+3484,B,R4,M11,Majority,Child,M,Stable,Registered,1
+3485,A,R1,M3,Majority,Adult,M,Stable,Registered,0
+3486,A,R1,M1,Majority,Adult,M,Precarious,Registered,0
+3487,A,R2,M6,Intermediary,Child,M,Precarious,Registered,0
+3488,B,R3,M10,Majority,Adult,M,Precarious,Registered,0
+3489,A,R2,M4,Majority,Elder,M,Stable,Registered,0
+3490,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3491,A,R1,M2,Majority,Adult,F,Stable,Registered,0
+3492,B,R3,M10,Majority,Child,M,Stable,Registered,1
+3493,A,R1,M1,Majority,Adult,F,Precarious,Registered,0
+3494,A,R1,M3,Majority,Elder,M,Stable,Registered,0
+3495,A,R2,M6,Majority,Child,M,Stable,Registered,0
+3496,B,R3,M10,Majority,Child,M,Stable,Registered,0
+3497,A,R1,M3,Intermediary,Adult,M,Stable,Registered,0
+3498,B,R3,M9,Majority,Child,F,Precarious,Registered,0
+3499,A,R1,M2,Intermediary,Child,M,Stable,Registered,0
+3500,A,R2,M6,Intermediary,Child,F,Stable,Registered,0

@@ -1,7 +1,7 @@
 import databaseGenerator
 
 def main():
-    databaseGenerator.generateDatabase()
+    databaseGenerator.databaseProcedure()
 
 
 

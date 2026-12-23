@@ -142,7 +142,7 @@ P_SHELTER_PRECARIOUS = {
     }
 }
 
-P_DOCUMENTS = {
+P_DOCUMENT_UNREGISTERED = {
     "Base": {
         "Majority": 0.08,
         "Intermediary": 0.20,
@@ -157,7 +157,7 @@ P_DOCUMENTS = {
     }
 }
 
-P_DOCUMENTS_UNREGISTERED = {
+P_NECESSITY_HIGH = {
     "Base": {
         "Majority": 0.15,
         "Intermediary": 0.24,
