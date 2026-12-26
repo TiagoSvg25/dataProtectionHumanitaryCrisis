@@ -1,6 +1,12 @@
 """ Dataset Configurations """
+#seeds
+
 SEED = 42
 SEED_ATA = 50
+SEED_FOLD = 44
+
+#---------------
+
 
 SAMPLE_SIZE = 15000
 ATTACKER_SAMPLE_SIZE = 3500
