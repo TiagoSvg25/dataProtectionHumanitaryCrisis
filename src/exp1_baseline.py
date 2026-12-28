@@ -1,6 +1,7 @@
 import pandas as pd
 import databaseConfigurations
 from sklearn.model_selection import StratifiedKFold
+from diagnostic_granularity import build_cell_table, cellMetrics, allocation_metrics
 from pathlib import Path
 import os
 
@@ -14,12 +15,16 @@ def write_folds(dataset_D, output_dir=OUTPUT_DIR):
 
 
 def stratification_algorithm(dataset_D):
-    skf = StratifiedKFold(n_splits=5, shuffle=True, random_state=databaseConfigurations.SEED_FOLD)
-    current_strata = 0
+    dataset_D = dataset_D.copy().reset_index(drop=True)
+    
+    dataset_D["group_necessity"] = dataset_D["group"] + "_" + dataset_D["necessity_high"].astype(str)
+    dataset_D["strata"] = -1
+    skf = StratifiedKFold(n_splits=databaseConfigurations.N_FOLDS, shuffle=True, random_state=databaseConfigurations.SEED_FOLD)
 
-    for _, test_index in skf.split(dataset_D,dataset_D["group_necessity"]):
-        dataset_D.loc[test_index,"strata"] = current_strata
-        current_strata += 1 
+    strata_column = dataset_D.columns.get_loc("strata")
+
+    for current_strata, (_, test_index) in enumerate(skf.split(dataset_D,dataset_D["group_necessity"])):
+        dataset_D.iloc[test_index,strata_column] = current_strata
 
     count_minus = len(dataset_D[dataset_D["strata"] == -1])
 
@@ -42,7 +47,7 @@ def stratification_algorithm(dataset_D):
 def experimentOne():
     dataset_D = pd.read_csv("../database/dataset_D.csv")
 
-    # verification step
+    # load dataset and verifications
 
     if dataset_D.shape[0] != databaseConfigurations.SAMPLE_SIZE:
         raise ValueError(f"Error the size of the dataset doesn't correspond: {dataset_D.shape[0]}")
@@ -52,22 +57,41 @@ def experimentOne():
     if missing_values > 0:
         raise ValueError(f"There are missing values present in the dataset: {missing_values}")
 
-    target_variable = "necessity_high"
-    stratification_variable = "group"
+    # 
+    baseline_cell = build_cell_table(dataset_D, databaseConfigurations.CELL_COLUMNS)
 
-    return 
+    baseline_metrics = cellMetrics(baseline_cell,dataset_D,databaseConfigurations.IND_CELL)
 
-    file_path = Path(OUTPUT_DIR / "strata_division.csv")
+    baseline_allocation_metrics, baseline_ordered_cell = allocation_metrics(baseline_cell, databaseConfigurations.CELL_COLUMNS)
+
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+    baseline_ordered_cell.to_csv(
+        OUTPUT_DIR / "baseline_ordered_cells.csv", index=False, encoding="utf-8"
+    )
+    print(baseline_allocation_metrics)
+
+    file_path = OUTPUT_DIR / "strata_division.csv"
 
     if not file_path.exists():
-        dataset_D["strata"] = -1
-        dataset_D["group_necessity"] = dataset_D[stratification_variable] + "_" + dataset_D[target_variable].astype(str)
-
         stratification_algorithm(dataset_D)
 
 
+    fold_dataset = pd.read_csv(file_path)
+
+    if not {"id", "strata"}.issubset(fold_dataset.columns):
+        raise ValueError("Error: the fold dataset doesn't contain the columns id and strata")
 
 
+    merged_df = dataset_D.merge(fold_dataset, on="id", how="inner", validate="one_to_one")
+
+    if len(merged_df) != databaseConfigurations.SAMPLE_SIZE:
+        raise ValueError("Error merging: size of the merged df doesn't match the original dataset")
+
+    expected_folds = set(range(databaseConfigurations.N_FOLDS))
+    if merged_df["strata"].isna().any() or set(merged_df["strata"].unique()) != expected_folds:
+        raise ValueError("Invalid fold values after merging strata_division.csv")
+    
 
 
 if __name__ == "__main__":

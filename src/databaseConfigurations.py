@@ -7,16 +7,19 @@ SEED_FOLD = 44
 
 #---------------
 
-
+N_FOLDS = 5
 SAMPLE_SIZE = 15000
 ATTACKER_SAMPLE_SIZE = 3500
 
 HUMANITARIAN_BUDGET = 3200
-
+FOLD_BUDGET = 640
 
 COLUMN_NAMES = [
     'id','macroregion', 'region', 'municipality', 'group', 'age_group', 'gender', 'shelter', 'document_status', 'necessity_high'
 ]
+
+CELL_COLUMNS = ["macroregion", "region", "municipality", "group", "age_group", "shelter", "document_status"]
+IND_CELL = ["municipality", "group", "age_group", "shelter", "document_status"]
 
 SHELTER = ["Precarious", "Stable"]
 
