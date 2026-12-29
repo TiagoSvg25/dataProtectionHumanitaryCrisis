@@ -5,149 +5,76 @@ import random
 import numpy as np
 import pandas as pd
 import os
+from decimal import Decimal
 from collections import Counter
+from pathlib import Path
+import json
 
+def largest_remainder(total, probs):
+    prob_decimal = {}
+
+    for k, p in probs.items():
+        prob_decimal[k] = Decimal(str(p))
+    
+    for p in prob_decimal.values():
+        if p < 0:
+            raise ValueError(f"Negative probability in {probs}")
+
+    prob_sum = sum(prob_decimal.values(), Decimal("0"))
+
+    if abs(prob_sum - Decimal("1")) > Decimal("1e-9"):
+        raise ValueError(f"Probabilities must sum to 1, got {prob_sum}")
+
+    exact_values = {}
+    counts = {}
+    remainders = {}
+
+    for k, p in prob_decimal.items():
+        exact_values[k] = Decimal(total) * p
+
+    for k, value in exact_values.items():
+        counts[k] = int(value)
+
+    for k in counts.keys():
+        remainders[k] = exact_values[k] - counts[k]
+
+    missing = total - sum(counts.values())
+
+    if missing < 0 or missing > len(counts):
+        raise ValueError(f"Invalid remainder difference: {missing} for total={total}")
+
+    order = sorted(exact_values.keys(), key=lambda k: (-remainders[k], k))
+
+    for k in order[:missing]:
+        counts[k] += 1
+
+    return counts
+    
+    
 def calculateDistribution(size):
-    zone_counts = {}
+    zone_counts = largest_remainder(size, databaseConfigurations.PCT_ZONE)
     region_counts = {}
     mun_counts = {}
-    rest = []
-    count = 0
-    
-
-    for zone, prob in databaseConfigurations.PCT_ZONE.items():
-        raw_value = round(prob * size ,10)
-        base_count = int(raw_value)
-        rest_res = abs(base_count - raw_value)
-            
-        if rest_res != 0:
-            rest.append((zone,rest_res))
-        
-        zone_counts[zone] = base_count
-        count += base_count
-
-    if count < size:
-        difference = size - count
-        rest = sorted(rest, key=lambda pair: pair[1], reverse=True)
-
-        for pair in rest:
-            difference -= 1
-            zone_counts[pair[0]] += 1
-            if difference == 0:
-                break
-
-    count = 0
-    rest = []
 
     for zone, regions in databaseConfigurations.PCT_REGION.items():
-        for region, prob in regions.items():
-            raw_value = round(prob * zone_counts[zone],10)
-            base_count = int(raw_value)
-            rest_res = abs(base_count - raw_value)
-                        
-            if rest_res != 0:
-                rest.append((region,rest_res))
-            
-            region_counts[region] = base_count
-            count += base_count
+        region_counts.update(largest_remainder(zone_counts[zone], regions))
 
-        if count < zone_counts[zone]:
-            difference = zone_counts[zone] - count
-            rest = sorted(rest, key=lambda pair: pair[1], reverse=True)
-
-            for pair in rest:
-                difference -= 1
-                region_counts[pair[0]] += 1
-                if difference == 0:
-                    break
-
-        count = 0
-        rest = []
 
     for region, municipalities in databaseConfigurations.PCT_MUNICIPALITY_IN_REGION.items():
-        for mun, prob in municipalities.items():
-            raw_value = round(prob * region_counts[region],10)
-            base_count = int(raw_value)
-            rest_res = abs(base_count - raw_value)
+        mun_counts.update(largest_remainder(region_counts[region], municipalities))
 
-            if rest_res != 0:
-                rest.append((mun,rest_res))
-                        
-            mun_counts[mun] = base_count
-            count += base_count
-
-        if count < region_counts[region]:
-            difference = region_counts[region] - count
-            rest = sorted(rest, key=lambda pair: pair[1], reverse=True)
-
-            for pair in rest:
-                difference -= 1
-                mun_counts[pair[0]] += 1
-                if difference == 0:
-                    break
-
-        count = 0
-        rest = []
 
     return zone_counts, region_counts, mun_counts
 
-
 def calculateGroupDistribution(size,region_counts):
-    group_counts = {}
+    group_counts = largest_remainder(size, databaseConfigurations.GROUP_SIZES)
     region_group_counts = {}
     rest = []
     count = 0
 
-    for group, prob in databaseConfigurations.GROUP_SIZES.items():
-        raw_value = round(prob * size ,10)
-        base_count = int(raw_value)
-        rest_res = abs(base_count - raw_value)
-                    
-        if rest_res != 0:
-            rest.append((group,rest_res))
-
-        group_counts[group] = base_count
-        count += base_count
-        
-    if count < size:
-        difference = size  - count
-        rest = sorted(rest, key=lambda pair: pair[1], reverse=True)
-        for pair in rest:
-            difference -= 1
-            group_counts[pair[0]] += 1
-            if difference == 0:
-                break
+    for group, region_probs in databaseConfigurations.PCT_GROUP_PER_REGION.items():
+        region_group_counts[group] = largest_remainder(group_counts[group], region_probs)
     
-    rest = []
-    count = 0
-    
-
-    for group, region in databaseConfigurations.PCT_GROUP_PER_REGION.items():
-        region_group_counts[group] = {}
-        for region, prob in region.items():
-            raw_value = round(prob * group_counts[group] ,10)
-            base_count = int(raw_value)
-            rest_res = abs(base_count - raw_value)
-
-            if rest_res != 0:
-                rest.append((region,rest_res))
-            
-            region_group_counts[group][region] = base_count
-            count += base_count
-
-        if count < group_counts[group]:
-            difference = group_counts[group] - count
-            rest = sorted(rest, key=lambda pair: pair[1], reverse=True)
-    
-            for pair in rest:
-                difference -= 1
-                region_group_counts[group][pair[0]] += 1
-                if difference == 0:
-                    break
-        
-        count = 0
-        rest = []
-
     region_group_counts["Majority"] = {}
 
     for region, region_count in region_counts.items():
@@ -166,7 +93,12 @@ def calculateGroupDistribution(size,region_counts):
 
         region_group_counts["Majority"][region] = majority_count
 
-    assert sum(region_group_counts["Majority"].values()) == group_counts["Majority"]
+    majority_sum = sum(region_group_counts["Majority"].values())
+
+    if majority_sum != group_counts["Majority"]:
+        raise ValueError(
+            f"Majority sum mismatch: {majority_sum} != {group_counts["Majority"]}"
+        )
 
     return region_group_counts
 
@@ -182,40 +114,91 @@ def expand_regions_counts(region_group_counts, region_to_zone):
 
     return lines
 
-def attributeMunicipes(lines, mun_counts, rng):
+def attributeMunicipes(lines, region_group_counts, mun_counts, lam, rng, id_prefix):
+    lam_dec = Decimal(str(lam))
+
+    if not (Decimal("0") <= lam_dec <= Decimal("1")):
+        raise ValueError(f"lam must be in [0,1], got {lam}")
+
+    focus_pool = {}
+
+    remaining_mun_counts = {}
+
+    for region, muns in databaseConfigurations.PCT_MUNICIPALITY_IN_REGION.items():
+        remaining_mun_counts[region] = {}
+        for mun in muns:
+            remaining_mun_counts[region][mun] = mun_counts[mun]
+
+
+    for group, region_map in databaseConfigurations.FOCUS_MUNICIPALITY.items():
+        for region, focus_mun in region_map.items():
+            base_probs = databaseConfigurations.PCT_MUNICIPALITY_IN_REGION[region]
+
+            if focus_mun not in base_probs:
+                raise ValueError(f"Invalid focus on municipality {focus_mun} in {region}")
+
+            mixed_probs = {}
+
+            for mun, prob in base_probs.items():
+                mixed_probs[mun] = (Decimal("1") - lam_dec) * Decimal(str(prob)) + (lam_dec if mun == focus_mun else Decimal("0"))
+
+            alloc = largest_remainder(region_group_counts[group][region],mixed_probs)    
+
+            pool = []
+
+            for mun, num_people in alloc.items():
+                remaining_mun_counts[region][mun] -= num_people
+                if remaining_mun_counts[region][mun] < 0:
+                    raise ValueError(
+                        f"Concentration lam={lam} exceeds capacity in {region}/{mun}"
+                    )
+                pool.extend([mun] * num_people)
+
+            rng.shuffle(pool)
+            focus_pool[(group, region)] = pool
 
     region_pool = {}
 
-    for region, municipality in databaseConfigurations.PCT_MUNICIPALITY_IN_REGION.items():
+    for region, mun_map in remaining_mun_counts.items():
         list_people = []
-        for mun in municipality:
-            num_people = mun_counts[mun] 
-            for _ in range(num_people):
-                list_people.append(mun)
+        for mun, num_people in mun_map.items():
+            list_people.extend([mun] * num_people)
 
         rng.shuffle(list_people)
         region_pool[region] = list_people
 
-
     for row in lines:
-        row_region = row["region"]
+        key = (row["group"], row["region"])
 
-        if len(region_pool[row_region]) != 0:
-            row["municipality"] = region_pool[row_region].pop()
+        pool = region_pool[row["region"]]
 
+        if key in focus_pool:
+            pool = focus_pool[key]
+
+
+        if len(pool) != 0:
+            row["municipality"] = pool.pop()
         else:
-            raise ValueError(f"Pool empty for region: {row_region}")
+            raise ValueError(f"Pool empty for region: {key}")
 
-    assert all (len(pool) == 0 for pool in region_pool.values())
+
+    if any(len(pool) != 0 for pool in focus_pool.values()):
+        raise ValueError("Leftover entries in focus_pools")
+    if any(len(pool) != 0 for pool in region_pool.values()):
+        raise ValueError("Leftover entries in region_pool")
 
     rng.shuffle(lines)
 
-    for index, row in enumerate(lines, start=1): 
-        row["id"] = index
+    width = max(5, len(str(len(lines))))
+    for index, row in enumerate(lines, start=1):
+        row["id"] = f"{id_prefix}_{index:0{width}d}"
 
     return lines
 
 def fill_atributes(lines, rng):
+    n_clipped_low = 0
+    n_clipped_high = 0
+
     for row in lines:
         #gender
         prob = rng.random()
@@ -261,71 +244,123 @@ def fill_atributes(lines, rng):
             + databaseConfigurations.P_NECESSITY_HIGH["Gender_adjustment"][row["gender"]]
         )
         u_prob = rng.random()
-        frontier_prob = (
+        raw_prob = (
             databaseConfigurations.P_NECESSITY_HIGH["Base"][row["group"]]
             + adjustments
         )
-        frontier_prob = max(
-            databaseConfigurations.MIN_P_URGENCY,
-            min(databaseConfigurations.MAX_P_URGENCY, frontier_prob),
-        )
 
+        if raw_prob < databaseConfigurations.MIN_P_URGENCY:
+            n_clipped_low += 1
+            frontier_prob = databaseConfigurations.MIN_P_URGENCY
+
+        elif raw_prob > databaseConfigurations.MAX_P_URGENCY:
+            n_clipped_high += 1
+            frontier_prob = databaseConfigurations.MAX_P_URGENCY
+
+        else:
+            frontier_prob = raw_prob
+        
         if u_prob < frontier_prob:
             row["necessity_high"] = 1
         else:
             row["necessity_high"] = 0
 
 
-    return lines
+    return lines, {
+        "n_urgency_clipped_low": n_clipped_low,
+        "n_urgency_clipped_high": n_clipped_high
+    }
 
+def building_region_zone():
+    region_to_zone = {}
+    
+    for zone, region in databaseConfigurations.PCT_REGION.items():
+            for name_r, _ in region.items():
+                if name_r in region_to_zone:
+                    raise ValueError(f"Duplicate region in {name_r} in PCT_REGION")
+                region_to_zone[name_r] = zone
+    return region_to_zone
 
-def generateRows(n, region_to_zone, seed):
+def generatePopulation(population_size, seed, lam_pop, prefix):
     rng = random.Random(seed)
 
-    _, region_counts, mun_counts = calculateDistribution(n)
+    region_to_zone = building_region_zone()
 
-    region_group_counts = calculateGroupDistribution(n,region_counts)
+    zone_counts, region_counts, mun_counts = calculateDistribution(population_size)
+    
+    region_group_counts = calculateGroupDistribution(population_size,region_counts)
 
     lines = expand_regions_counts(region_group_counts, region_to_zone)
+
+    lines = attributeMunicipes(lines, region_group_counts, mun_counts, lam_pop, rng, prefix)
+
+    lines, clip_stats = fill_atributes(lines, rng)
+
+    df = pd.DataFrame(lines, columns=databaseConfigurations.COLUMN_NAMES)
+
+    metadata = {
+        "id_prefix": prefix,
+        "sample_size": population_size,
+        "seed": seed,
+        "lam": float(lam_pop),
+        "focus_municipalities": databaseConfigurations.FOCUS_MUNICIPALITY,
+        "expected_zone_counts": zone_counts,
+        "expected_region_counts": region_counts,
+        "expected_municipality_counts": mun_counts,
+        "expected_region_group_counts": region_group_counts,
+        **clip_stats
+    }
+
+    return df, metadata
+
+
+def export_datasets(dataset_d, metadata_d, dataset_at, metadata_at, output_dir):
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    dataset_d.to_csv(output_dir / "dataset_d.csv", index=False, encoding="utf-8")
+    dataset_at.to_csv(output_dir / "dataset_at.csv", index=False, encoding="utf-8")
+
+    with (output_dir / "dataset_d_metadata.json").open("w", encoding="utf-8") as f:
+        json.dump(metadata_d, f, indent=2, ensure_ascii=False)
+
+    with (output_dir / "dataset_at_metadata.json").open("w", encoding="utf-8") as f:
+        json.dump(metadata_at, f, indent=2, ensure_ascii=False)
+                
+
+
+def lam_folder_name(lam):
+    return f"lam_{lam:.1f}".replace(".", "_")
+
+def databaseProcedure(output_root=None):
+    base_directory = (
+        databaseConfigurations.DATA_DIR
+        if output_root is None
+        else Path(output_root)
+    ) 
     
-    lines = attributeMunicipes(lines, mun_counts, rng)
-    lines = fill_atributes(lines, rng)
-    return lines
+    if output_root is None:
+        base_directory = databaseConfigurations.DATA_DIR
 
-def generateDatabase():
-    region_to_zone = {}
+    for scenario_name, lam in databaseConfigurations.LAMBDA_SCENARIOS.items():
+        scenario_dir = base_directory / lam_folder_name(lam) 
 
-    for zone, region in databaseConfigurations.PCT_REGION.items():
-        for name_r, _ in region.items():
-            region_to_zone[name_r] = zone
+        df_d, meta_d = generatePopulation(
+            population_size=databaseConfigurations.SAMPLE_SIZE,
+            seed=databaseConfigurations.SEED,
+            lam_pop=lam,
+            prefix=databaseConfigurations.ID_PREFIX_POP
+        )
 
-    dataset_d = generateRows(
-        databaseConfigurations.SAMPLE_SIZE,
-        region_to_zone,
-        databaseConfigurations.SEED
-    )
+        df_at, meta_at = generatePopulation(
+            population_size=databaseConfigurations.ATTACKER_SAMPLE_SIZE,
+            seed=databaseConfigurations.SEED_ATA,
+            lam_pop=lam,
+            prefix=databaseConfigurations.ID_PREFIX_AT
+        )
 
-    dataset_aux = generateRows(
-        databaseConfigurations.ATTACKER_SAMPLE_SIZE,
-        region_to_zone,
-        databaseConfigurations.SEED_ATA
-    )
+        meta_d["scenario"] = scenario_name
+        meta_at["scenario"] = scenario_name
 
-    return dataset_d, dataset_aux
+        export_datasets(df_d, meta_d, df_at, meta_at, scenario_dir)
 
-
-def export_datasets(dataset_d, dataset_aux, output_dir="../database"):
-    os.makedirs(output_dir, exist_ok=True)
-
-    df_d = pd.DataFrame(dataset_d, columns=databaseConfigurations.COLUMN_NAMES)
-    df_aux = pd.DataFrame(dataset_aux, columns=databaseConfigurations.COLUMN_NAMES)
-
-    df_d.to_csv(os.path.join(output_dir,"dataset_D.csv"), index=False, encoding="utf-8")
-    df_aux.to_csv(os.path.join(output_dir, "dataset_Aux.csv"), index=False, encoding="utf-8")
-
-
-
-def databaseProcedure():
-    dataset_d, dataset_aux = generateDatabase()
-
-    export_datasets(dataset_d, dataset_aux)

@@ -272,6 +272,8 @@ def build_cell_table(dataset_D, scenario):
     return cell
 
 def subsetMetrics(sub):
+    sub = sub[sub["n_total"] > 0]
+
     num_cells = sub.shape[0]
     total_people = int(sub["n_total"].sum())
 
@@ -304,6 +306,7 @@ def subsetMetrics(sub):
     
 
 def cellMetrics(selectedCell, dataset_D = None, independent_columns=None):
+    occupied_cells = selectedCell[selectedCell["n_total"] > 0]
     metrics = {
         "global": subsetMetrics(selectedCell),
         "minority p": subsetMetrics(selectedCell[selectedCell["group"] == "Minority P"]),
@@ -314,7 +317,7 @@ def cellMetrics(selectedCell, dataset_D = None, independent_columns=None):
 
     if dataset_D is not None and independent_columns is not None:
         grid_size = int(dataset_D[independent_columns].nunique().prod())
-        occupied = len(selectedCell)
+        occupied = len(occupied_cells)
         empty = grid_size - occupied    
         metrics["grid"] = {
             "theoretical_grid": grid_size,
@@ -328,9 +331,18 @@ def cellMetrics(selectedCell, dataset_D = None, independent_columns=None):
 
 
 def allocation_metrics(selectedCell, scenario, budget=databaseConfigurations.HUMANITARIAN_BUDGET):
+    if not isinstance(budget, int) or isinstance(budget, bool) or budget < 0:
+        raise ValueError(f"budget must be a non-negative integer, got {budget}")
+    
+    total_available = int(selectedCell["n_total"].sum())
+    if budget > total_available:
+        raise ValueError(
+            f"budget ({budget}) exceeds total population ({total_available})"
+        )
     
     ordered_cell = selectedCell.sort_values(
-        by=["rate","n_high","n_total"] + scenario, ascending=[False,False, False] + [True] * len(scenario)
+        by=["rate","n_high","n_total"] + list(scenario), ascending=[False,False, False] + [True] * len(scenario),
+        na_position="last"
     ).reset_index(drop=True)
     
     used_budget = 0
@@ -347,7 +359,11 @@ def allocation_metrics(selectedCell, scenario, budget=databaseConfigurations.HUM
     
 
     ordered_cell["allocated"] = allocated
-    ordered_cell["urgent_helped"] = ordered_cell["allocated"] * ordered_cell["rate"]
+    ordered_cell["urgent_helped"] = np.where(
+        ordered_cell["allocated"] == 0,ordered_cell["allocated"] * ordered_cell["rate"],
+        ordered_cell["allocated"] * ordered_cell["urgent_helped"]
+    )
+
     ordered_cell["false_alarms"] = ordered_cell["allocated"] - ordered_cell["urgent_helped"]
 
     if int(ordered_cell["allocated"].sum()) != budget:
@@ -356,8 +372,22 @@ def allocation_metrics(selectedCell, scenario, budget=databaseConfigurations.HUM
     total_helped = float(ordered_cell["urgent_helped"].sum())
     total_false_alarms = float(ordered_cell["false_alarms"].sum())
 
-    by_group = ordered_cell.groupby("group")[["allocated", "urgent_helped","n_high"]].sum()
-    by_group["recall"] = by_group["urgent_helped"] / by_group["n_high"]
+    by_group_df = ordered_cell.groupby("group")[["allocated", "urgent_helped","n_high"]].sum()
+    by_group_df["recall"] = np.where(
+        by_group_df["n_high"] > 0,
+        by_group_df["urgent_helped"] / by_group_df["n_high"],
+        0.0
+    )
+
+    by_group = {
+        group: {
+            "allocated": int(vals["allocated"]),
+            "urgent_helped": float(vals["urgent_helped"]),
+            "n_high": int(vals["n_high"]),
+            "recall": float(vals["recall"]),
+        }
+        for group, vals in by_group_df.iterrows()
+    }
 
     summary =  {
         "budget": budget,
@@ -368,6 +398,7 @@ def allocation_metrics(selectedCell, scenario, budget=databaseConfigurations.HUM
     }
 
     return summary, ordered_cell
+
 
 def selectCells(dataset_D,scenarioA, scenarioB, scenarioC):
     indepA = ["municipality", "group", "age_group", "gender", "shelter", "document_status"]

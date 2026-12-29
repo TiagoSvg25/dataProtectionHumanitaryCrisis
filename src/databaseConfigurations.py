@@ -1,31 +1,52 @@
+import os
+from pathlib import Path
 """ Dataset Configurations """
-#seeds
+# ---- PATHS -----
+PROJECT_ROOT = Path(__file__).resolve().parent
+DATA_DIR = PROJECT_ROOT / "database"
+RESULTS_DIR = PROJECT_ROOT / "experimentResults"
 
-SEED = 42
-SEED_ATA = 50
-SEED_FOLD = 44
+# seeds
+
+SEED = 5
+SEED_ATA = 10
+NOISE_SEED = 15
+ATTACKER_MODEL_SEED = 20
 
 #---------------
 
+# Extra
+
+SEED_FOLD = 44
 N_FOLDS = 5
+# -----------
+
 SAMPLE_SIZE = 15000
 ATTACKER_SAMPLE_SIZE = 3500
 
 HUMANITARIAN_BUDGET = 3200
-FOLD_BUDGET = 640
+BUDGET_UNIT = "people_served"
+BUDGET_SWEEP = [1600, 3200, 4800]
+
+ID_PREFIX_POP = "D"
+ID_PREFIX_AT = "AUX"
+
+LARGEST_REMAINDER_TIEBREAK = "alphabetical"  
+CLIP_URGENCY_PROB = True 
+GROUP_ORDER = ["Majority", "Intermediary", "Minority P", "Minority R"]
+
+ENABLE_SECONDARY_SUPPRESSION = False
 
 COLUMN_NAMES = [
     'id','macroregion', 'region', 'municipality', 'group', 'age_group', 'gender', 'shelter', 'document_status', 'necessity_high'
 ]
 
 CELL_COLUMNS = ["macroregion", "region", "municipality", "group", "age_group", "shelter", "document_status"]
-IND_CELL = ["municipality", "group", "age_group", "shelter", "document_status"]
+RISK_QI_COLUMNS = ["municipality", "group", "age_group", "shelter", "document_status"]
 
 SHELTER = ["Precarious", "Stable"]
 
 DOCUMENT_STATUS = ["Registered", "Unregistered"]
-
-
 
 MIN_P_URGENCY = 0.05 
 MAX_P_URGENCY = 0.90
@@ -95,18 +116,18 @@ AGE_GROUP = {
         "Elder": 0.09
     },
     "Intermediary": {
-        "Child": 0.50,
-        "Adult": 0.43,
-        "Elder": 0.07
-    },
-    "Minority P": {
         "Child": 0.47,
         "Adult": 0.46,
         "Elder": 0.07
     },
+    "Minority P": {
+        "Child": 0.50,
+        "Adult": 0.43,
+        "Elder": 0.07
+    },
     "Minority R": {
-        "Child": 0.52,
-        "Adult": 0.40,
+        "Child": 0.55,
+        "Adult": 0.37,
         "Elder": 0.08
     }
 }
@@ -134,6 +155,16 @@ PCT_GROUP_PER_REGION = {
     }
 }
 
+
+LAMBDA_SCENARIOS = {
+    "dispersed": 0.0,
+    "concentrated": 0.6
+}
+
+FOCUS_MUNICIPALITY = {
+    "Minority P": {"R3": "M10"},
+    "Minority R": {"R3": "M8"}
+}
 
 # distribution of type shelter 
 P_SHELTER_PRECARIOUS = {
@@ -194,7 +225,60 @@ P_NECESSITY_HIGH = {
     },
     "Gender_adjustment": {
         "F": 0.04,
-        "M": 0
+        "M": 0.0
     }
 }
 
+
+
+# ------ Mechanisms of supression ------
+
+K_VALUES = [2,3,5,10,15,25,50]
+
+L_DIVERSITY = 2
+
+GENERALIZATION_LEVELS = {
+    "L0_base": [
+        "macroregion", "region", "municipality", "group", "age_group", "shelter", "document_status"
+    ],
+    "L1_region": [
+        "macroregion", "region", "group", "age_group", "shelter", "document_status"
+    ],
+    "L2_macro": [
+        "macroregion", "group", "age_group", "shelter", "document_status"
+    ],
+    "L3_region_no_age":
+    [
+        "macroregion", "region", "group", "shelter", "document_status"
+    ],
+    "L4_macro_no_age":
+    [
+        "macroregion", "group", "shelter", "document_status"
+    ],
+    "L5_group_only":
+    [
+        "group"
+    ]
+}
+
+
+DP_MECHANISM = "laplace_parallel_histogram"
+EPSILON_GRID = [0.05, 0.10, 0.25, 0.5, 1.0, 2.0, 5.0]
+DP_CLIP_NEGATIVE_TO_ZERO = True
+
+NOISE_REPETITIONS = 25
+
+DECISION_RULE_PRIMARY = "rate"
+PRIORITY_WEIGHT_GRID = [0.0,0.25,0.5, 0.75, 0.9, 1.0]
+TIE_BREAK_RULE = "released_n_high_desc_then_key_asc"
+
+BOUNDARY_ALLOCATION = "fractional"  
+MISSING_CELL_POLICY = "group" 
+MISSING_CELL_POLICY_SWEEP = ["zero", "global", "group"]
+
+ATTACKER_SIZE_SWEEP = [1000, 3500, 7500]
+ATTACKER_ALIGN_LAMBDA = True
+ATTACKER_MODEL_REPEATS = 5
+
+
+SUMMARY_STATS = ["mean", "median", "std", "q25", "q75"]
