@@ -123,7 +123,7 @@ def load_and_validate_dataset(dataset_path, size, lam=None, id_prefix=None):
     required_columns = (
         {"id", "group", "necessity_high"} 
         | set(databaseConfigurations.CELL_COLUMNS) 
-        | set(databaseConfigurations.IND_CELL)
+        | set(databaseConfigurations.RISK_QI_COLUMNS)
     )
 
 
@@ -155,7 +155,7 @@ def load_and_validate_dataset(dataset_path, size, lam=None, id_prefix=None):
             f"necessity_high must be integer 0/1, got dtype={dataset['necessity_high'].dtype}"
         )
 
-    invalid_urgency = set(dataset["necessity_high"].nunique()) - {0,1}
+    invalid_urgency = set(dataset["necessity_high"].unique()) - {0, 1}
 
     if invalid_urgency:
         raise ValueError(f"Invalid values in column necessity high: {invalid_urgency}")
@@ -172,11 +172,11 @@ def load_and_validate_dataset(dataset_path, size, lam=None, id_prefix=None):
         for mun in municipalities:
             mun_to_region[mun] = region
 
-    valid_ages = {}
+    valid_ages = set()
 
-    for age_group in databaseConfigurations.AGE_GROUP.items():
+    for age_group in databaseConfigurations.AGE_GROUP.values():
         for age in age_group:
-            valid_ages.update(age)
+            valid_ages.add(age)
 
     domains = {
         "macroregion": set(databaseConfigurations.PCT_ZONE),

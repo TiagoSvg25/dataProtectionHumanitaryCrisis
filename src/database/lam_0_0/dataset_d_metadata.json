@@ -1,0 +1,67 @@
+{
+  "id_prefix": "D",
+  "sample_size": 15000,
+  "seed": 5,
+  "lam": 0.0,
+  "focus_municipalities": {
+    "Minority P": {
+      "R3": "M10"
+    },
+    "Minority R": {
+      "R3": "M8"
+    }
+  },
+  "expected_zone_counts": {
+    "A": 9150,
+    "B": 5850
+  },
+  "expected_region_counts": {
+    "R1": 5902,
+    "R2": 3248,
+    "R3": 3498,
+    "R4": 2352
+  },
+  "expected_municipality_counts": {
+    "M1": 2007,
+    "M2": 2125,
+    "M3": 1770,
+    "M4": 276,
+    "M5": 828,
+    "M6": 1569,
+    "M7": 575,
+    "M8": 1098,
+    "M9": 546,
+    "M10": 1854,
+    "M11": 861,
+    "M12": 1491
+  },
+  "expected_region_group_counts": {
+    "Intermediary": {
+      "R1": 2025,
+      "R2": 825,
+      "R3": 600,
+      "R4": 300
+    },
+    "Minority P": {
+      "R1": 120,
+      "R2": 300,
+      "R3": 636,
+      "R4": 144
+    },
+    "Minority R": {
+      "R1": 30,
+      "R2": 30,
+      "R3": 195,
+      "R4": 45
+    },
+    "Majority": {
+      "R1": 3727,
+      "R2": 2093,
+      "R3": 2067,
+      "R4": 1863
+    }
+  },
+  "n_urgency_clipped_low": 0,
+  "n_urgency_clipped_high": 39,
+  "scenario": "dispersed"
+}

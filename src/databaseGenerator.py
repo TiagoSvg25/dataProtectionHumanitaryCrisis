@@ -364,3 +364,6 @@ def databaseProcedure(output_root=None):
 
         export_datasets(df_d, meta_d, df_at, meta_at, scenario_dir)
 
+
+if __name__ == "__main__":
+    databaseProcedure()

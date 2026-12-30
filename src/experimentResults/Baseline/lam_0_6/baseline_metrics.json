@@ -1,0 +1,131 @@
+{
+  "scenario": "concentrated",
+  "lam": 0.6,
+  "cut_rate": 0.5,
+  "cells_at_cut_rate": 49,
+  "cell_metrics": {
+    "global": {
+      "occupied_cells": 483,
+      "total_people": 15000,
+      "median": 8.0,
+      "number_of_exactly_one": 71,
+      "percentage_of_exactly_one": 14.699792960662524,
+      "number_below_five": 174,
+      "percentage_below_five": 36.024844720496894,
+      "people_below_five": 350,
+      "percentage_people_below_five": 2.3333333333333335,
+      "number_below_ten": 255,
+      "percentage_below_ten": 52.79503105590062,
+      "homogeneous_cells": 133,
+      "percentage_homogeneous_cells": 27.536231884057973,
+      "people_homogeneous": 285,
+      "percentage_people_homogeneous": 1.9
+    },
+    "minority p": {
+      "occupied_cells": 124,
+      "total_people": 1200,
+      "median": 5.0,
+      "number_of_exactly_one": 20,
+      "percentage_of_exactly_one": 16.129032258064516,
+      "number_below_five": 53,
+      "percentage_below_five": 42.74193548387097,
+      "people_below_five": 116,
+      "percentage_people_below_five": 9.666666666666666,
+      "number_below_ten": 89,
+      "percentage_below_ten": 71.7741935483871,
+      "homogeneous_cells": 39,
+      "percentage_homogeneous_cells": 31.451612903225808,
+      "people_homogeneous": 103,
+      "percentage_people_homogeneous": 8.583333333333334
+    },
+    "minority r": {
+      "occupied_cells": 79,
+      "total_people": 300,
+      "median": 2.0,
+      "number_of_exactly_one": 33,
+      "percentage_of_exactly_one": 41.77215189873418,
+      "number_below_five": 63,
+      "percentage_below_five": 79.74683544303798,
+      "people_below_five": 105,
+      "percentage_people_below_five": 35.0,
+      "number_below_ten": 72,
+      "percentage_below_ten": 91.13924050632912,
+      "homogeneous_cells": 58,
+      "percentage_homogeneous_cells": 73.41772151898735,
+      "people_homogeneous": 110,
+      "percentage_people_homogeneous": 36.666666666666664
+    },
+    "majority": {
+      "occupied_cells": 140,
+      "total_people": 9750,
+      "median": 24.0,
+      "number_of_exactly_one": 7,
+      "percentage_of_exactly_one": 5.0,
+      "number_below_five": 24,
+      "percentage_below_five": 17.142857142857142,
+      "people_below_five": 54,
+      "percentage_people_below_five": 0.5538461538461538,
+      "number_below_ten": 37,
+      "percentage_below_ten": 26.42857142857143,
+      "homogeneous_cells": 13,
+      "percentage_homogeneous_cells": 9.285714285714286,
+      "people_homogeneous": 30,
+      "percentage_people_homogeneous": 0.3076923076923077
+    },
+    "intermediary": {
+      "occupied_cells": 140,
+      "total_people": 3750,
+      "median": 14.5,
+      "number_of_exactly_one": 11,
+      "percentage_of_exactly_one": 7.857142857142857,
+      "number_below_five": 34,
+      "percentage_below_five": 24.285714285714285,
+      "people_below_five": 75,
+      "percentage_people_below_five": 2.0,
+      "number_below_ten": 57,
+      "percentage_below_ten": 40.714285714285715,
+      "homogeneous_cells": 23,
+      "percentage_homogeneous_cells": 16.428571428571427,
+      "people_homogeneous": 42,
+      "percentage_people_homogeneous": 1.1199999999999999
+    },
+    "grid": {
+      "theoretical_grid": 576,
+      "occupied_cells": 483,
+      "empty_cells": 93,
+      "percentage_empty": 16.145833333333336
+    }
+  },
+  "allocation_metrics": {
+    "budget": 3200,
+    "urgent_helped": 2066.5,
+    "false_alarms": 1133.5,
+    "precision": 0.64578125,
+    "by_group": {
+      "Intermediary": {
+        "allocated": 901,
+        "urgent_helped": 555.0,
+        "n_high": 1490,
+        "recall": 0.3724832214765101
+      },
+      "Majority": {
+        "allocated": 1128,
+        "urgent_helped": 636.5,
+        "n_high": 2798,
+        "recall": 0.22748391708363117
+      },
+      "Minority P": {
+        "allocated": 896,
+        "urgent_helped": 633.0,
+        "n_high": 741,
+        "recall": 0.854251012145749
+      },
+      "Minority R": {
+        "allocated": 275,
+        "urgent_helped": 242.0,
+        "n_high": 246,
+        "recall": 0.983739837398374
+      }
+    }
+  }
+}

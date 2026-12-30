@@ -4,6 +4,8 @@ from pathlib import Path
 import os
 import matplotlib.pyplot as plt
 import numpy as np
+from databaseGenerator import lam_folder_name
+import commonPipeline
 
 OUTPUT_DIR = Path("./experimentResults/GranularityDiagnosis")
 
@@ -25,7 +27,7 @@ def build_graphics(result_df, output_dir=OUTPUT_DIR):
     ax.set_xticks(x)
     ax.set_xticklabels(result_df["scenario"])
     ax.set_ylabel("People in cells with n < 5 (%)")
-    ax.set_title("People in k-anonimat risk (n < 5) per scenario")
+    ax.set_title("People at k-anonymity risk (n < 5) per scenario")
     ax.set_ylim(0, 72)
     ax.set_axisbelow(True)
     ax.legend()
@@ -48,16 +50,17 @@ def build_graphics(result_df, output_dir=OUTPUT_DIR):
 
     ax.set_xticks(x)
     ax.set_xticklabels(result_df["scenario"])
-    ax.set_ylabel("People in cells with n < 5 (%)")
-    ax.set_title("People in I-diversity (l=2) per scenario")
-    ax.set_ylim(0, 72)
+    ax.set_ylabel("People in homogeneous cells (%)")
+    ax.set_title("People in cells violating l-diversity (l=2) per scenario")
+    ax.set_ylim(0, 110)
     ax.set_axisbelow(True)
     ax.legend()
 
     plt.tight_layout()
-    plt.savefig(output_dir / "fig_1_people_homogeneous.png", dpi=150, bbox_inches="tight")
+    plt.savefig(output_dir / "fig_2_people_homogeneous.png", dpi=150, bbox_inches="tight")
     plt.show()
 
+    # figure 3
 
     fig, (ax1, ax2) = plt.subplots(1,2,figsize=(13,5))
 
@@ -88,33 +91,15 @@ def build_graphics(result_df, output_dir=OUTPUT_DIR):
 
     bar_width = 0.25
 
-    bars_global = ax2.bar(
-        x - bar_width,
-        result_df["global_median"],
-        bar_width,
-        label="Minority P",
-        color= "#F58518"
-    )
-
-    bars_p = ax2.bar(
-        x,
-        result_df["minority_p_median"],
-        bar_width,
-        label="Minority P",
-        color="#F58518"
-    )
-
-    bars_r = ax2.bar(
-        x + bar_width,
-        result_df["minority_r_median"],
-        bar_width,
-        label="Minority R",
-        color="#E45756"
-    )
+    bars_global = ax2.bar(x - bar_width, result_df["global_median"], bar_width,
+                          label="Global", color="#4C78A8")
+    bars_p = ax2.bar(x, result_df["minority_p_median"], bar_width,
+                     label="Minority P", color="#F58518")
+    bars_r = ax2.bar(x + bar_width, result_df["minority_r_median"], bar_width,
+                     label="Minority R", color="#E45756")
 
     for bars in (bars_global, bars_p, bars_r):
-        ax.bar_label(bars, fmt="%.1f%%", padding=3, fontsize=8.5)
-
+        ax2.bar_label(bars, fmt="%.1f", padding=3, fontsize=8.5)
 
     ax2.bar_label(bars_empty, labels=empty_labels, padding=4, fontsize=9)
     
@@ -122,7 +107,7 @@ def build_graphics(result_df, output_dir=OUTPUT_DIR):
     ax2.set_xticklabels(result_df["scenario"])
     ax2.set_ylabel("People median per cell (n_total)")
     ax2.set_title("Median Size per cell")
-    ax2.set_ylim(0,15)
+    ax2.margins(y=0.15)
     ax2.set_axisbelow(True)
     ax2.legend(loc="upper left")
 
@@ -193,7 +178,7 @@ def build_graphics(result_df, output_dir=OUTPUT_DIR):
     ax.set_xticklabels(metrics_labels, fontsize=9.5)
     ax.set_ylabel("Percentage (%)")
     ax.set_title(
-        "Utility and coberture of allocation by the humanitarian budget",
+        "Utility and coverage of allocation under the humanitarian budget",
         fontsize=12,
         fontweight="bold",
         pad=12,
@@ -234,7 +219,7 @@ def build_csv(metrics_structure, output_dir=OUTPUT_DIR):
         row["false_alarms"] = alloc["false_alarms"]
         row["precision"] = alloc["precision"]
 
-        for group_name, grp_row in alloc["by_group"].iterrows():
+        for group_name, grp_row in alloc["by_group"].items():
             prefix = str(group_name).lower().replace(" ", "_")
             for col in ["allocated", "urgent_helped", "n_high", "recall"]:
                 row[f"{prefix}_{col}"] = float(grp_row[col])
@@ -360,14 +345,15 @@ def allocation_metrics(selectedCell, scenario, budget=databaseConfigurations.HUM
 
     ordered_cell["allocated"] = allocated
     ordered_cell["urgent_helped"] = np.where(
-        ordered_cell["allocated"] == 0,ordered_cell["allocated"] * ordered_cell["rate"],
-        ordered_cell["allocated"] * ordered_cell["urgent_helped"]
+        ordered_cell["allocated"] == 0,
+        0.0,
+        ordered_cell["allocated"] * ordered_cell["rate"],
     )
 
     ordered_cell["false_alarms"] = ordered_cell["allocated"] - ordered_cell["urgent_helped"]
 
     if int(ordered_cell["allocated"].sum()) != budget:
-        raise ValueError(f"Allocation mismatch: {ordered_cell["allocated"].sum()} != {budget}")
+        raise ValueError(f"Allocation mismatch: {ordered_cell['allocated'].sum()} != {budget}")
 
     total_helped = float(ordered_cell["urgent_helped"].sum())
     total_false_alarms = float(ordered_cell["false_alarms"].sum())
@@ -430,20 +416,32 @@ def selectCells(dataset_D,scenarioA, scenarioB, scenarioC):
 
 
 def diagnosticCells():
-    dataset_D = pd.read_csv("../database/dataset_D.csv")
-
-    if dataset_D.shape[0] != databaseConfigurations.SAMPLE_SIZE:
-        raise ValueError(f"Mismatch on the size of the dataset: {dataset_D.shape[0]} != {databaseConfigurations.SAMPLE_SIZE}")
 
     cells_scenarioA = ["macroregion", "region", "municipality", "group", "age_group", "gender", "shelter", "document_status"]
     cells_scenarioB = ["macroregion", "region", "municipality", "group", "age_group", "shelter", "document_status"]
     cells_scenarioC = ["macroregion", "region", "group", "age_group", "gender", "shelter", "document_status"]
-    
-    metricsScenario = selectCells(dataset_D, cells_scenarioA, cells_scenarioB, cells_scenarioC) 
 
-    result_df = build_csv(metricsScenario)
+    for scenario_name, lam in databaseConfigurations.LAMBDA_SCENARIOS.items():
+        dataset_path = (
+            databaseConfigurations.DATA_DIR
+            / lam_folder_name(lam)
+            / "dataset_d.csv"
+        )
+        dataset_D = commonPipeline.load_and_validate_dataset(
+            dataset_path,
+            size=databaseConfigurations.SAMPLE_SIZE,
+            lam=lam,
+            id_prefix=databaseConfigurations.ID_PREFIX_POP,
+        )
 
-    build_graphics(result_df)
+        print(f"--- Diagnostic [{scenario_name} | lam={lam}] ---")
+        metricsScenario = selectCells(
+            dataset_D, cells_scenarioA, cells_scenarioB, cells_scenarioC
+        )
+
+        output_dir = OUTPUT_DIR / lam_folder_name(lam)
+        result_df = build_csv(metricsScenario, output_dir)
+        build_graphics(result_df, output_dir)
 
 
 if __name__ == "__main__":

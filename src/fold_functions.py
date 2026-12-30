@@ -11,55 +11,42 @@ def write_folds(folds_df, file_path):
     folds_df.to_csv(file_path, index=False, encoding="utf-8")
 
 
-def stratification_algorithm(dataset_D, file_path):
-    dataset_D = dataset_D.copy().reset_index(drop=True)
+def stratification_algorithm(dataset_d):
+    dataset_d = dataset_d.reset_index(drop=True)
     
-    dataset_D["group_necessity"] = dataset_D["group"] + "_" + dataset_D["necessity_high"].astype(str)
-    dataset_D["strata"] = -1
-    skf = StratifiedKFold(n_splits=databaseConfigurations.N_FOLDS, shuffle=True, random_state=databaseConfigurations.SEED_FOLD)
+    labels = dataset_d["group"] + "_" + dataset_d["necessity_high"].astype(str)
 
-    strata_column = dataset_D.columns.get_loc("strata")
+    counts = labels.value_counts()
 
-    for current_strata, (_, test_index) in enumerate(skf.split(dataset_D,dataset_D["group_necessity"])):
-        dataset_D.iloc[test_index,strata_column] = current_strata
+    if counts.min() < databaseConfigurations.N_FOLDS:
+        raise ValueError(f"Not enough records to stratify:\n{counts}")
+    
+    skf = StratifiedKFold(
+        n_splits=databaseConfigurations.N_FOLDS, 
+        shuffle=True, 
+        random_state=databaseConfigurations.SEED_FOLD
+    )
 
-    count_minus = len(dataset_D[dataset_D["strata"] == -1])
+    dataset_d["strata"] = -1
 
-    if count_minus != 0:
-        raise ValueError(f"There are still -1 in the dataset: {count_minus}")
 
-    df_fold = dataset_D["strata"].value_counts().sort_index()
+    for current_strata, (_, test_index) in enumerate(skf.split(dataset_d,labels)):
+        dataset_d.loc[test_index, "strata"] = current_strata
 
-    print(df_fold)
 
-    necessity_group_contengency = pd.crosstab(dataset_D["group_necessity"], dataset_D["strata"])
+    necessity_group_contengency = pd.crosstab(labels, dataset_d["strata"])
 
     print(necessity_group_contengency)
 
-    write_folds(dataset_D[["id", "strata"]], file_path)
+    return dataset_d
 
 
-def prepare_dataset(file_path, dataset_D):
+def prepare_dataset(file_path, dataset_d):
     file_path = Path(file_path)
+    folded = stratification_algorithm(dataset_d)
 
-    if not file_path.exists():
-        stratification_algorithm(dataset_D, file_path)
+    file_path.parent.mkdir(parents=True, exist_ok=True)
+    folded[["id", "strata"]].to_csv(file_path, index=False, encoding="utf-8")
 
-    fold_dataset = pd.read_csv(file_path)
-    
-    if not {"id", "strata"}.issubset(fold_dataset.columns):
-        raise ValueError("Error: the fold dataset doesn't contain the columns id and strata")
-     
-    merged_df = dataset_D.merge(fold_dataset[["id","strata"]], on="id", how="inner", validate="one_to_one")
-
-    if len(merged_df) != databaseConfigurations.SAMPLE_SIZE:
-        raise ValueError("Error merging: size of the merged df doesn't match the original dataset")
-    
-    merged_df["strata"] = merged_df["strata"].astype(int)
-    expected_folds = set(range(databaseConfigurations.N_FOLDS))
-    if set(merged_df["strata"].unique()) != expected_folds:
-        raise ValueError("Invalid fold values after merging strata_division.csv")
-
-    return merged_df
-        
+    return folded
     
