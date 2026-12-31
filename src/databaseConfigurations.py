@@ -41,6 +41,7 @@ COLUMN_NAMES = [
     'id','macroregion', 'region', 'municipality', 'group', 'age_group', 'gender', 'shelter', 'document_status', 'necessity_high'
 ]
 
+
 CELL_COLUMNS = ["macroregion", "region", "municipality", "group", "age_group", "shelter", "document_status"]
 RISK_QI_COLUMNS = ["municipality", "group", "age_group", "shelter", "document_status"]
 

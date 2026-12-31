@@ -1,0 +1,97 @@
+group,municipality,n_total,pct_of_group,scenario,lam
+Intermediary,M1,683,18.213333333333335,dispersed,0.0
+Intermediary,M10,318,8.48,dispersed,0.0
+Intermediary,M11,115,3.0666666666666664,dispersed,0.0
+Intermediary,M12,185,4.933333333333334,dispersed,0.0
+Intermediary,M2,742,19.786666666666665,dispersed,0.0
+Intermediary,M3,600,16.0,dispersed,0.0
+Intermediary,M4,70,1.866666666666667,dispersed,0.0
+Intermediary,M5,202,5.386666666666667,dispersed,0.0
+Intermediary,M6,423,11.28,dispersed,0.0
+Intermediary,M7,130,3.4666666666666663,dispersed,0.0
+Intermediary,M8,182,4.8533333333333335,dispersed,0.0
+Intermediary,M9,100,2.666666666666667,dispersed,0.0
+Majority,M1,1271,13.035897435897436,dispersed,0.0
+Majority,M10,1096,11.241025641025642,dispersed,0.0
+Majority,M11,665,6.820512820512821,dispersed,0.0
+Majority,M12,1198,12.287179487179486,dispersed,0.0
+Majority,M2,1330,13.641025641025642,dispersed,0.0
+Majority,M3,1126,11.548717948717949,dispersed,0.0
+Majority,M4,181,1.8564102564102565,dispersed,0.0
+Majority,M5,539,5.528205128205128,dispersed,0.0
+Majority,M6,1001,10.266666666666667,dispersed,0.0
+Majority,M7,372,3.8153846153846156,dispersed,0.0
+Majority,M8,655,6.717948717948719,dispersed,0.0
+Majority,M9,316,3.241025641025641,dispersed,0.0
+Minority P,M1,44,3.6666666666666665,dispersed,0.0
+Minority P,M10,337,28.083333333333332,dispersed,0.0
+Minority P,M11,59,4.916666666666666,dispersed,0.0
+Minority P,M12,85,7.083333333333333,dispersed,0.0
+Minority P,M2,43,3.5833333333333335,dispersed,0.0
+Minority P,M3,33,2.75,dispersed,0.0
+Minority P,M4,23,1.9166666666666665,dispersed,0.0
+Minority P,M5,79,6.583333333333333,dispersed,0.0
+Minority P,M6,133,11.083333333333334,dispersed,0.0
+Minority P,M7,65,5.416666666666667,dispersed,0.0
+Minority P,M8,200,16.666666666666664,dispersed,0.0
+Minority P,M9,99,8.25,dispersed,0.0
+Minority R,M1,9,3.0,dispersed,0.0
+Minority R,M10,103,34.333333333333336,dispersed,0.0
+Minority R,M11,22,7.333333333333333,dispersed,0.0
+Minority R,M12,23,7.666666666666666,dispersed,0.0
+Minority R,M2,10,3.3333333333333335,dispersed,0.0
+Minority R,M3,11,3.6666666666666665,dispersed,0.0
+Minority R,M4,2,0.6666666666666667,dispersed,0.0
+Minority R,M5,8,2.666666666666667,dispersed,0.0
+Minority R,M6,12,4.0,dispersed,0.0
+Minority R,M7,8,2.666666666666667,dispersed,0.0
+Minority R,M8,61,20.333333333333332,dispersed,0.0
+Minority R,M9,31,10.333333333333334,dispersed,0.0
+Intermediary,M1,683,18.213333333333335,concentrated,0.6
+Intermediary,M10,289,7.706666666666667,concentrated,0.6
+Intermediary,M11,115,3.0666666666666664,concentrated,0.6
+Intermediary,M12,185,4.933333333333334,concentrated,0.6
+Intermediary,M2,742,19.786666666666665,concentrated,0.6
+Intermediary,M3,600,16.0,concentrated,0.6
+Intermediary,M4,70,1.866666666666667,concentrated,0.6
+Intermediary,M5,202,5.386666666666667,concentrated,0.6
+Intermediary,M6,423,11.28,concentrated,0.6
+Intermediary,M7,130,3.4666666666666663,concentrated,0.6
+Intermediary,M8,189,5.04,concentrated,0.6
+Intermediary,M9,122,3.253333333333333,concentrated,0.6
+Majority,M1,1271,13.035897435897436,concentrated,0.6
+Majority,M10,1008,10.338461538461537,concentrated,0.6
+Majority,M11,665,6.820512820512821,concentrated,0.6
+Majority,M12,1198,12.287179487179486,concentrated,0.6
+Majority,M2,1330,13.641025641025642,concentrated,0.6
+Majority,M3,1126,11.548717948717949,concentrated,0.6
+Majority,M4,181,1.8564102564102565,concentrated,0.6
+Majority,M5,539,5.528205128205128,concentrated,0.6
+Majority,M6,1001,10.266666666666667,concentrated,0.6
+Majority,M7,372,3.8153846153846156,concentrated,0.6
+Majority,M8,687,7.046153846153846,concentrated,0.6
+Majority,M9,372,3.8153846153846156,concentrated,0.6
+Minority P,M1,44,3.6666666666666665,concentrated,0.6
+Minority P,M10,516,43.0,concentrated,0.6
+Minority P,M11,59,4.916666666666666,concentrated,0.6
+Minority P,M12,85,7.083333333333333,concentrated,0.6
+Minority P,M2,43,3.5833333333333335,concentrated,0.6
+Minority P,M3,33,2.75,concentrated,0.6
+Minority P,M4,23,1.9166666666666665,concentrated,0.6
+Minority P,M5,79,6.583333333333333,concentrated,0.6
+Minority P,M6,133,11.083333333333334,concentrated,0.6
+Minority P,M7,65,5.416666666666667,concentrated,0.6
+Minority P,M8,80,6.666666666666667,concentrated,0.6
+Minority P,M9,40,3.3333333333333335,concentrated,0.6
+Minority R,M1,9,3.0,concentrated,0.6
+Minority R,M10,41,13.666666666666666,concentrated,0.6
+Minority R,M11,22,7.333333333333333,concentrated,0.6
+Minority R,M12,23,7.666666666666666,concentrated,0.6
+Minority R,M2,10,3.3333333333333335,concentrated,0.6
+Minority R,M3,11,3.6666666666666665,concentrated,0.6
+Minority R,M4,2,0.6666666666666667,concentrated,0.6
+Minority R,M5,8,2.666666666666667,concentrated,0.6
+Minority R,M6,12,4.0,concentrated,0.6
+Minority R,M7,8,2.666666666666667,concentrated,0.6
+Minority R,M8,142,47.333333333333336,concentrated,0.6
+Minority R,M9,12,4.0,concentrated,0.6

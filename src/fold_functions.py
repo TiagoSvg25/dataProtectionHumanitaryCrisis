@@ -11,10 +11,10 @@ def write_folds(folds_df, file_path):
     folds_df.to_csv(file_path, index=False, encoding="utf-8")
 
 
-def stratification_algorithm(dataset_d):
-    dataset_d = dataset_d.reset_index(drop=True)
+def stratification_algorithm(dataset):
+    dataset = dataset.reset_index(drop=True)
     
-    labels = dataset_d["group"] + "_" + dataset_d["necessity_high"].astype(str)
+    labels = dataset["group"] + "_" + dataset["necessity_high"].astype(str)
 
     counts = labels.value_counts()
 
@@ -27,23 +27,23 @@ def stratification_algorithm(dataset_d):
         random_state=databaseConfigurations.SEED_FOLD
     )
 
-    dataset_d["strata"] = -1
+    dataset["strata"] = -1
 
 
-    for current_strata, (_, test_index) in enumerate(skf.split(dataset_d,labels)):
-        dataset_d.loc[test_index, "strata"] = current_strata
+    for current_strata, (_, test_index) in enumerate(skf.split(dataset,labels)):
+        dataset.loc[test_index, "strata"] = current_strata
 
 
-    necessity_group_contengency = pd.crosstab(labels, dataset_d["strata"])
+    necessity_group_contengency = pd.crosstab(labels, dataset["strata"])
 
     print(necessity_group_contengency)
 
-    return dataset_d
+    return dataset
 
 
-def prepare_dataset(file_path, dataset_d):
+def prepare_dataset(file_path, dataset):
     file_path = Path(file_path)
-    folded = stratification_algorithm(dataset_d)
+    folded = stratification_algorithm(dataset)
 
     file_path.parent.mkdir(parents=True, exist_ok=True)
     folded[["id", "strata"]].to_csv(file_path, index=False, encoding="utf-8")
