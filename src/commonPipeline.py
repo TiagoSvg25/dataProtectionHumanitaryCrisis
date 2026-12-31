@@ -4,7 +4,7 @@ import itertools
 import numpy as np
 import databaseConfigurations
 from databaseGenerator import largest_remainder, calculateDistribution, calculateGroupDistribution
-
+from diagnostic_granularity import lam_folder_name, build_cell_table, allocation_metrics
 
 def build_valid_domain(columns):
     geo_rows = []
@@ -42,6 +42,100 @@ def build_valid_domain(columns):
         .sort_values(columns)
         .reset_index(drop=True)
     )
+
+
+def supressed_allocation_metrics(supressedCell,cellColumns, missing_policy=databaseConfigurations.MISSING_CELL_POLICY, budget=databaseConfigurations.HUMANITARIAN_BUDGET):
+    if not isinstance(budget, int) or isinstance(budget, bool) or budget < 0:
+        raise ValueError(f"budget must be a non-negative integer, got {budget}")
+    
+    total_available = int(supressedCell["true_n_total"].sum())
+    if budget > total_available:
+        raise ValueError(
+            f"budget ({budget}) exceeds total population ({total_available})"
+        )
+
+    supressedCell = supressedCell.copy()
+
+    supressedCell["rank_rate"] = supressedCell["sup_rate"]
+
+    # policy of replace nan values
+    if missing_policy == "zero":
+        supressedCell["rank_rate"] = supressedCell["sup_rate"].fillna(0)
+    elif missing_policy == "global":
+        global_rate = supressedCell["true_n_high"].sum() / supressedCell["true_n_total"].sum()
+        supressedCell["rank_rate"] = supressedCell["sup_rate"].fillna(global_rate)
+
+    elif missing_policy == "group":
+        by_group = supressedCell.groupby("group")
+        group_rate = (by_group["true_n_high"].transform("sum") / by_group["true_n_total"].transform("sum"))
+        supressedCell["rank_rate"] = supressedCell["sup_rate"].fillna(group_rate)
+
+    else:
+        raise ValueError("Error no missing policy attributed")
+
+
+    ordered_cell = supressedCell.sort_values(
+        by=["rank_rate","sup_n_high","sup_n_total"] + list(cellColumns), ascending=[False,False, False] + [True] * len(cellColumns),
+        na_position="last"
+    ).reset_index(drop=True)
+    
+    used_budget = 0
+    allocated = []
+
+    for _,row in ordered_cell.iterrows():
+        remaining = budget - used_budget
+        if remaining <= 0:
+            allocated.append(0)
+        else:
+            give_humanitarian_help = min(remaining, int(row["true_n_total"]))
+            allocated.append(give_humanitarian_help)
+            used_budget += give_humanitarian_help
+    
+
+    ordered_cell["allocated"] = allocated
+    ordered_cell["urgent_helped"] = np.where(
+        ordered_cell["allocated"] == 0,
+        0.0,
+        ordered_cell["allocated"] * ordered_cell["true_rate"],
+    )
+
+    ordered_cell["false_alarms"] = ordered_cell["allocated"] - ordered_cell["urgent_helped"]
+
+    if int(ordered_cell["allocated"].sum()) != budget:
+        raise ValueError(f"Allocation mismatch: {ordered_cell['allocated'].sum()} != {budget}")
+
+    total_helped = float(ordered_cell["urgent_helped"].sum())
+    total_false_alarms = float(ordered_cell["false_alarms"].sum())
+
+    by_group_df = ordered_cell.groupby("group")[["allocated", "urgent_helped","true_n_high"]].sum()
+    by_group_df["recall"] = np.where(
+        by_group_df["true_n_high"] > 0,
+        by_group_df["urgent_helped"] / by_group_df["true_n_high"],
+        0.0
+    )
+
+    by_group = {
+        group: {
+            "allocated": int(vals["allocated"]),
+            "urgent_helped": float(vals["urgent_helped"]),
+            "n_high": int(vals["true_n_high"]),
+            "recall": float(vals["recall"]),
+        }
+        for group, vals in by_group_df.iterrows()
+    }
+
+    summary =  {
+        "budget": budget,
+        "urgent_helped": total_helped,
+        "false_alarms": total_false_alarms,
+        "precision": total_helped / budget,
+        "by_group": by_group
+    }
+
+    return summary, ordered_cell
+
+
+
 
 def build_cell_table(dataset_D, scenario, include_empty=True):
     if not scenario or not isinstance(scenario, (list, tuple)):
