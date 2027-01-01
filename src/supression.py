@@ -13,6 +13,7 @@ ATTACKER_DIR = databaseConfigurations.RESULTS_DIR / "AttackerBaseline"
 SUPRESSED_COLUMNS = ["n_total", "n_high", "n_low", "rate"]
 TARGET_COLUMN = "necessity_high"
 QI_COLUMNS = list(databaseConfigurations.RISK_QI_COLUMNS)
+MINORITIES = ["Minority P", "Minority R"]
 SMALL_CELL = 5
 
 def attack_supression_tables(dataset_d, supressed_cell, probabilities, threshold, qi_columns, scenario_name, lam, k_value, l):
@@ -93,7 +94,7 @@ def attack_supression_tables(dataset_d, supressed_cell, probabilities, threshold
 def explorer_attacker(supression_cell, scenario_name, lam, k_value, l):
     results = []
 
-    for minority in ["Minority P", "Minority R"]:
+    for minority in MINORITIES:
         # cell tables
         group_cells = supression_cell[supression_cell["group"] == minority]
         real = group_cells.groupby("municipality")["true_n_total"].sum()

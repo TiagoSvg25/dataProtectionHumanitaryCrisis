@@ -1,0 +1,21 @@
+scenario,lam,level,group,geo_level,selected_area,true_municipality,contains_true_municipality,pct_group_in_selected,pct_population_in_selected
+dispersed,0.0,L0_base,Minority P,municipality,M10,M10,1,28.083333333333332,12.36
+dispersed,0.0,L0_base,Minority R,municipality,M10,M10,1,34.333333333333336,12.36
+dispersed,0.0,L1_region,Minority P,region,R3,M10,1,53.0,23.32
+dispersed,0.0,L1_region,Minority R,region,R3,M10,1,65.0,23.32
+dispersed,0.0,L2_macro,Minority P,macroregion,B,M10,1,65.0,39.0
+dispersed,0.0,L2_macro,Minority R,macroregion,B,M10,1,80.0,39.0
+dispersed,0.0,L3_region_no_age,Minority P,region,R3,M10,1,53.0,23.32
+dispersed,0.0,L3_region_no_age,Minority R,region,R3,M10,1,65.0,23.32
+dispersed,0.0,L4_macro_no_age,Minority P,macroregion,B,M10,1,65.0,39.0
+dispersed,0.0,L4_macro_no_age,Minority R,macroregion,B,M10,1,80.0,39.0
+concentrated,0.6,L0_base,Minority P,municipality,M10,M10,1,43.0,12.36
+concentrated,0.6,L0_base,Minority R,municipality,M8,M8,1,47.333333333333336,7.32
+concentrated,0.6,L1_region,Minority P,region,R3,M10,1,53.0,23.32
+concentrated,0.6,L1_region,Minority R,region,R3,M8,1,65.0,23.32
+concentrated,0.6,L2_macro,Minority P,macroregion,B,M10,1,65.0,39.0
+concentrated,0.6,L2_macro,Minority R,macroregion,B,M8,1,80.0,39.0
+concentrated,0.6,L3_region_no_age,Minority P,region,R3,M10,1,53.0,23.32
+concentrated,0.6,L3_region_no_age,Minority R,region,R3,M8,1,65.0,23.32
+concentrated,0.6,L4_macro_no_age,Minority P,macroregion,B,M10,1,65.0,39.0
+concentrated,0.6,L4_macro_no_age,Minority R,macroregion,B,M8,1,80.0,39.0
