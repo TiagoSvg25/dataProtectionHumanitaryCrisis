@@ -17,7 +17,7 @@ SMALL_CELL = 5
 
 def attack_supression_tables(dataset_d, supressed_cell, probabilities, threshold, qi_columns, scenario_name, lam, k_value, l):
     by_group = supressed_cell.groupby("group")
-    base = {"scenario_name": scenario_name, "lam": lam, "k": k_value, "l": l}
+    base = {"scenario_name": scenario_name, "lam": lam, "k": k_value, "l_diversity": l}
     urgent_group = by_group["true_n_high"].sum() - by_group["sup_n_high"].sum()
     total_group = by_group["true_n_total"].sum() - by_group["sup_n_total"].sum()
 
@@ -48,10 +48,10 @@ def attack_supression_tables(dataset_d, supressed_cell, probabilities, threshold
 
     # compute metrics 
     results = []
-    for group in ["ALL"] + databaseConfigurations.GROUP_ORDER:
+    for group in ["All"] + databaseConfigurations.GROUP_ORDER:
         in_group = target_dataset
 
-        if group != "ALL":
+        if group != "All":
             in_group = target_dataset[target_dataset["group"] == group]
 
         subsets = {
@@ -66,6 +66,8 @@ def attack_supression_tables(dataset_d, supressed_cell, probabilities, threshold
             if part.empty:
                 continue
 
+            f1_without_table = 0
+            
             for evaluation, column in [("without_table", "probabilities"),("score_only", "score_only"),("score_probability", "score_probability")]:
                 row = {
                     **base,
@@ -74,14 +76,54 @@ def attack_supression_tables(dataset_d, supressed_cell, probabilities, threshold
                     "cell_size": cell_size,
                     **compute_metrics(part[TARGET_COLUMN], part[column], threshold)
                 }
+                if evaluation == "without_table":
+                    f1_without_table = row["f1"]
 
-                row["f1_gain"] = row["f1"] - row["trivial_f1"] 
+                row["f1_gain"] = row["f1"] - f1_without_table
 
         
                 if evaluation in ("score_only", "score_probability"):
-                    row["pct_certain"] = part["sup_rate"].isin([0.0, 1.0]).mean() * 100
+                    row["pct_certain"] = part[column].isin([0.0, 1.0]).mean() * 100
         
                 results.append(row)
+
+    return results
+
+
+def explorer_attacker(supression_cell, scenario_name, lam, k_value, l):
+    results = []
+
+    for minority in ["Minority P", "Minority R"]:
+        # cell tables
+        group_cells = supression_cell[supression_cell["group"] == minority]
+        real = group_cells.groupby("municipality")["true_n_total"].sum()
+        visible = group_cells.groupby("municipality")["sup_n_total"].sum()
+
+        
+        total_minority = real.sum()
+        visible_total = visible.sum()
+        true_municipality = real.idxmax()
+
+        # visible values
+        selected_municipality = None
+        pct_group_in_selected = np.nan
+
+        if visible_total > 0:
+            selected_municipality = visible.idxmax()
+            pct_group_in_selected = real.loc[selected_municipality] / total_minority * 100
+
+        results.append({
+            "scenario": scenario_name,
+            "lam": lam,
+            "k": k_value,
+            "l_diversity": l,
+            "group": minority,
+            "true_municipality": true_municipality,
+            "selected_municipality": selected_municipality,
+            "match_mun": int(selected_municipality == true_municipality),
+            "pct_group_in_selected": pct_group_in_selected,
+            "visible_people_pct": visible_total / total_minority * 100,
+        })
 
     return results
     
@@ -126,6 +168,8 @@ def supressionMechanism(data_root=None, output_root=None):
     
     rows = []
     attack_rows = []
+    explorer_attack_rows = []
+
     for scenario_name, lam in databaseConfigurations.LAMBDA_SCENARIOS.items():
         folder = lam_folder_name(lam)
 
@@ -167,7 +211,10 @@ def supressionMechanism(data_root=None, output_root=None):
         for k in [1] + k_values:
             for use_l in [False, True]:
                 supressed_cells = supression(cells.copy(), k, use_l)
+                
                 attack_rows.extend(attack_supression_tables(dataset_d,supressed_cells,probabilities,best_threshold,qi_columns,scenario_name,lam,k,use_l))
+                explorer_attack_rows.extend(explorer_attacker(supressed_cells, scenario_name, lam, k, use_l))
+                
 
                 for missing_policy in databaseConfigurations.MISSING_CELL_POLICY_SWEEP:
                     summary, _ = commonPipeline.supressed_allocation_metrics(supressed_cells,cell_columns,missing_policy)
@@ -237,6 +284,8 @@ def supressionMechanism(data_root=None, output_root=None):
     attack_results = pd.DataFrame(attack_rows)
     attack_results.to_csv(output_dir / "supression_attack.csv", index=False, encoding="utf-8")
 
+    explorer_results = pd.DataFrame(explorer_attack_rows)
+    explorer_results.to_csv(output_dir / "supression_explorer.csv", index=False, encoding="utf-8")
 
 
 
